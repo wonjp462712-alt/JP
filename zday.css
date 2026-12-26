@@ -134,7 +134,7 @@ h2{font-family:var(--font-display);font-weight:700;font-size:clamp(26px,4.2vw,36
 .codes-table tr.expired{opacity:.66}
 .codes-table tr.expired .code-text{color:var(--dim);text-decoration:line-through}
 .code-text{font-family:var(--font-mono);font-size:18px;font-weight:700;color:var(--mint);letter-spacing:.03em;word-break:break-all;user-select:all;-webkit-user-select:all}
-.code-text.sm{font-size:15px}
+.code-text.sm{font-size:15px;white-space:nowrap;word-break:normal}
 .copy-btn{margin-left:8px;min-height:36px;padding:0 14px;border-radius:999px;border:2px solid rgba(37,99,235,.4);background:var(--accent-bg);color:var(--accent-strong);font-size:13px;font-weight:800;cursor:pointer;vertical-align:middle;transition:transform .1s,background .15s,border-color .15s}
 .copy-btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
 .copy-btn:active{transform:scale(.94)}
