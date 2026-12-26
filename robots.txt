@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wonjp462712-alt.github.io/operation-z-day-hub/sitemap.xml
+Sitemap: https://wonjp462712-alt.github.io/JP/sitemap.xml
