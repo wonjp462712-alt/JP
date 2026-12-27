@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../zday.css?v=20261227v">
+<link rel="stylesheet" href="../zday.css?v=20261227c">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="로블록스 게임 정보">
 <meta property="og:title" content="로블록스 게임 정보 — 로블록스 코드·티어표·공략 팁 (2026년 12월)">
@@ -286,14 +286,22 @@
       <input id="gameSearch" type="search" placeholder="게임 이름이나 키워드로 찾기 — 예: 코드, 티어, 무기, blox fruits, anime" autocomplete="off" data-count="{total}개 중 {shown}개 카드 표시">
       <span class="portal-search-count" id="gameSearchCount" aria-live="polite"></span>
     </div>
-    <p class="portal-empty" id="gameSearchEmpty" hidden>검색 결과가 없어요. 게임 이름(Blox Fruits, Anime Pixel Legends, Z-데이 작전)이나 <code>코드</code>, <code>티어표</code>, <code>무기</code> 같은 키워드로 다시 찾아보세요.</p>
+    <div class="cat-bar" id="catBar" role="group" aria-label="카테고리별 게임 필터">
+      <button type="button" class="cat-chip is-active" data-cat="all" aria-pressed="true">전체 <span class="cat-count">3</span></button>
+      <button type="button" class="cat-chip" data-cat="rpg-action" aria-pressed="false">RPG · 액션 <span class="cat-count">2</span></button>
+      <button type="button" class="cat-chip" data-cat="shooter-survival" aria-pressed="false">슈터 · 생존 <span class="cat-count">1</span></button>
+      <button type="button" class="cat-chip" data-cat="simulator-tycoon" aria-pressed="false">시뮬레이터 · 수집 <span class="cat-count">0</span></button>
+      <button type="button" class="cat-chip" data-cat="adventure-horror" aria-pressed="false">어드벤처 · 공포 <span class="cat-count">0</span></button>
+      <button type="button" class="cat-chip" data-cat="sports-party" aria-pressed="false">스포츠 · 파티 <span class="cat-count">0</span></button>
+    </div>
+    <p class="portal-empty" id="gameSearchEmpty" data-cat-empty="아직 {category} 공략이 없어요 — 이 카테고리의 새 공략은 매일 11:00 · 19:00 (KST)에 추가됩니다!" hidden>검색 결과가 없어요. 게임 이름(Blox Fruits, Anime Pixel Legends, Z-데이 작전)이나 <code>코드</code>, <code>티어표</code>, <code>무기</code> 같은 키워드로 다시 찾아보세요.</p>
   </section>
 
   <section class="section" id="games" aria-labelledby="games-title">
     <h2 id="games-title">게임별 공략 <span class="h2-sub">(코드 · 티어표 · 팁)</span></h2>
     <p class="lede">게임을 고르면 코드, 티어표, 빌드, 초보자 팁을 한 페이지에서 볼 수 있어요.</p>
     <div class="portal-games">
-            <a class="portal-game featured" href="games/blox-fruits.html" data-search-card data-keywords="blox fruits 블록스 프루츠 gamer robot 코드 코드목록 티어표 열매 buddha dragon kitsune control venom dough yeti light magma 각성 프래그먼트 스탯 리셋 2x exp 초보자 레벨업 루트 업데이트 31 홀리데이 이벤트">
+            <a class="portal-game featured" href="games/blox-fruits.html" data-search-card data-category="rpg-action" data-keywords="blox fruits 블록스 프루츠 gamer robot 코드 코드목록 티어표 열매 buddha dragon kitsune control venom dough yeti light magma 각성 프래그먼트 스탯 리셋 2x exp 초보자 레벨업 루트 업데이트 31 홀리데이 이벤트">
         <div class="portal-cover">
           <img class="portal-cover-img" src="../assets/blox-fruits-banner.jpg" alt="" width="768" height="432" loading="lazy" decoding="async">
           <span class="portal-cover-shade" aria-hidden="true"></span>
@@ -311,7 +319,7 @@
           <span class="portal-go"><span>공략 보기</span><span class="portal-go-arrow" aria-hidden="true">→</span></span>
         </div>
       </a>
-            <a class="portal-game featured" href="games/anime-pixel-legends.html" data-search-card data-keywords="anime pixel legends 아니메 픽셀 레전드 fairsgames 코드 코드목록 티어표 영웅 추천팀 무과금 초보자 업데이트 5 길드 리워크 masksandreapers merrychristmas pixelmas contractqueen gems awakening 공략 팁">
+            <a class="portal-game featured" href="games/anime-pixel-legends.html" data-search-card data-category="rpg-action" data-keywords="anime pixel legends 아니메 픽셀 레전드 fairsgames 코드 코드목록 티어표 영웅 추천팀 무과금 초보자 업데이트 5 길드 리워크 masksandreapers merrychristmas pixelmas contractqueen gems awakening 공략 팁">
         <div class="portal-cover">
           <img class="portal-cover-img" src="../assets/anime-pixel-legends-banner.jpg" alt="" width="768" height="432" loading="lazy" decoding="async">
           <span class="portal-cover-shade" aria-hidden="true"></span>
@@ -329,7 +337,7 @@
           <span class="portal-go"><span>공략 보기</span><span class="portal-go-arrow" aria-hidden="true">→</span></span>
         </div>
       </a>
-            <a class="portal-game zday" href="games/operation-z-day/index.html" data-search-card data-keywords="operation z-day zday z-데이 작전 좀비 jcaffie 코드 리딤코드 오퍼레이터 무기 티어표 추천 빌드 패러독스 홀리데이 이벤트 총기 secret santa garland sugarplum sleighride 15kdc 1mfavorites 1milly littlegift happyholidays ilikezombies 70kevent ronin aegis bulwark 초보자 공략 팁">
+            <a class="portal-game zday" href="games/operation-z-day/index.html" data-search-card data-category="shooter-survival" data-keywords="operation z-day zday z-데이 작전 좀비 jcaffie 코드 리딤코드 오퍼레이터 무기 티어표 추천 빌드 패러독스 홀리데이 이벤트 총기 secret santa garland sugarplum sleighride 15kdc 1mfavorites 1milly littlegift happyholidays ilikezombies 70kevent ronin aegis bulwark 초보자 공략 팁">
         <div class="portal-cover">
           <img class="portal-cover-img" src="../assets/operation-z-day-banner.jpg" alt="" width="768" height="432" loading="lazy" decoding="async">
           <span class="portal-cover-shade" aria-hidden="true"></span>
@@ -558,22 +566,69 @@
   var input = document.getElementById("gameSearch");
   if (!input) return;
   var cards = Array.prototype.slice.call(document.querySelectorAll("[data-search-card]"));
+  var games = cards.filter(function (c) { return c.hasAttribute("data-category"); });
+  var promos = cards.filter(function (c) { return !c.hasAttribute("data-category"); });
+  var bar = document.getElementById("catBar");
+  var chips = bar ? Array.prototype.slice.call(bar.querySelectorAll(".cat-chip")) : [];
   var count = document.getElementById("gameSearchCount");
   var empty = document.getElementById("gameSearchEmpty");
   var tpl = input.getAttribute("data-count") || "{shown}/{total}";
+  var searchEmptyHtml = empty ? empty.innerHTML : "";
+  var catEmptyTpl = (empty && empty.getAttribute("data-cat-empty")) || "";
+  var active = "all";
+  function chipLabel(chip) {
+    var copy = chip.cloneNode(true);
+    var badge = copy.querySelector(".cat-count");
+    if (badge && badge.parentNode) badge.parentNode.removeChild(badge);
+    return copy.textContent.trim();
+  }
+  function countFor(key) {
+    if (key === "all") return games.length;
+    return games.filter(function (g) { return g.getAttribute("data-category") === key; }).length;
+  }
+  chips.forEach(function (chip) {
+    var badge = chip.querySelector(".cat-count");
+    if (badge) badge.textContent = String(countFor(chip.getAttribute("data-cat") || "all"));
+  });
   function apply() {
     var q = input.value.trim().toLowerCase();
     var terms = q.split(/\s+/).filter(Boolean);
     var shown = 0;
-    cards.forEach(function (card) {
+    games.forEach(function (card) {
       var hay = ((card.getAttribute("data-keywords") || "") + " " + card.textContent).toLowerCase();
-      var ok = terms.every(function (t) { return hay.indexOf(t) !== -1; });
+      var okCat = active === "all" || card.getAttribute("data-category") === active;
+      var okQ = terms.every(function (t) { return hay.indexOf(t) !== -1; });
+      var ok = okCat && okQ;
       card.hidden = !ok;
       if (ok) shown += 1;
     });
-    if (count) count.textContent = q ? tpl.replace("{shown}", shown).replace("{total}", cards.length) : "";
-    if (empty) empty.hidden = !(q && shown === 0);
+    var filtering = active !== "all" || q !== "";
+    promos.forEach(function (promo) { promo.hidden = filtering; });
+    if (count) count.textContent = filtering ? tpl.replace("{shown}", String(shown)).replace("{total}", String(games.length)) : "";
+    if (empty) {
+      var none = filtering && shown === 0;
+      empty.hidden = !none;
+      if (none) {
+        if (q) {
+          empty.innerHTML = searchEmptyHtml;
+        } else {
+          var chip = chips.filter(function (c) { return c.getAttribute("data-cat") === active; })[0];
+          empty.textContent = catEmptyTpl.replace("{category}", chip ? chipLabel(chip) : "");
+        }
+      }
+    }
   }
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      active = chip.getAttribute("data-cat") || "all";
+      chips.forEach(function (c) {
+        var on = c === chip;
+        c.classList.toggle("is-active", on);
+        c.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      apply();
+    });
+  });
   input.addEventListener("input", apply);
   apply();
 })();

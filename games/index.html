@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../zday.css?v=20261227v">
+<link rel="stylesheet" href="../zday.css?v=20261227c">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Roblox Game Info">
 <meta property="og:title" content="Roblox Game Guides — Codes, Tier Lists &amp; Tips | Roblox Game Info">
@@ -247,14 +247,22 @@
       <input id="gameSearch" type="search" placeholder="Search a game or keyword — e.g. blox fruits, anime, z-day, code, tier" autocomplete="off" data-count="{shown} of {total} cards shown">
       <span class="portal-search-count" id="gameSearchCount" aria-live="polite"></span>
     </div>
-    <p class="portal-empty" id="gameSearchEmpty" hidden>No match yet. Try a game name (Blox Fruits, Anime Pixel Legends, Operation Z-Day) or a keyword like <code>code</code>, <code>tier</code> or <code>weapon</code>.</p>
+    <div class="cat-bar" id="catBar" role="group" aria-label="Filter games by category">
+      <button type="button" class="cat-chip is-active" data-cat="all" aria-pressed="true">All <span class="cat-count">3</span></button>
+      <button type="button" class="cat-chip" data-cat="rpg-action" aria-pressed="false">RPG &amp; Action <span class="cat-count">2</span></button>
+      <button type="button" class="cat-chip" data-cat="shooter-survival" aria-pressed="false">Shooter &amp; Survival <span class="cat-count">1</span></button>
+      <button type="button" class="cat-chip" data-cat="simulator-tycoon" aria-pressed="false">Simulator &amp; Collector <span class="cat-count">0</span></button>
+      <button type="button" class="cat-chip" data-cat="adventure-horror" aria-pressed="false">Adventure &amp; Horror <span class="cat-count">0</span></button>
+      <button type="button" class="cat-chip" data-cat="sports-party" aria-pressed="false">Sports &amp; Party <span class="cat-count">0</span></button>
+    </div>
+    <p class="portal-empty" id="gameSearchEmpty" data-cat-empty="Nothing in {category} yet — new guides in this category are added daily at 11:00 &amp; 19:00 KST!" hidden>No match yet. Try a game name (Blox Fruits, Anime Pixel Legends, Operation Z-Day) or a keyword like <code>code</code>, <code>tier</code> or <code>weapon</code>.</p>
   </section>
 
   <section class="section" id="guides" aria-labelledby="guides-title">
     <h2 id="guides-title">All Game Guides</h2>
     <p class="lede">One card per game. Open a card for codes, tier list, builds and beginner tips — or search above to filter.</p>
     <div class="portal-games">
-            <a class="portal-game featured" href="blox-fruits.html" data-search-card data-keywords="blox fruits bloxfruits gamer robot codes code tier list fruits best buddha dragon kitsune control venom dough yeti light magma awakening fragments stat reset 2x exp beginner leveling guide update 31 holiday event">
+            <a class="portal-game featured" href="blox-fruits.html" data-search-card data-category="rpg-action" data-keywords="blox fruits bloxfruits gamer robot codes code tier list fruits best buddha dragon kitsune control venom dough yeti light magma awakening fragments stat reset 2x exp beginner leveling guide update 31 holiday event">
         <div class="portal-cover">
           <img class="portal-cover-img" src="../assets/blox-fruits-banner.jpg" alt="" width="768" height="432" loading="lazy" decoding="async">
           <span class="portal-cover-shade" aria-hidden="true"></span>
@@ -272,7 +280,7 @@
           <span class="portal-go"><span>View Guide</span><span class="portal-go-arrow" aria-hidden="true">→</span></span>
         </div>
       </a>
-            <a class="portal-game featured" href="anime-pixel-legends.html" data-search-card data-keywords="anime pixel legends animepixel fairsgames codes code tier list heroes best team f2p beginner update 5 guild rework masksandreapers merrychristmas pixelmas contractqueen gems awakening stones tips guide">
+            <a class="portal-game featured" href="anime-pixel-legends.html" data-search-card data-category="rpg-action" data-keywords="anime pixel legends animepixel fairsgames codes code tier list heroes best team f2p beginner update 5 guild rework masksandreapers merrychristmas pixelmas contractqueen gems awakening stones tips guide">
         <div class="portal-cover">
           <img class="portal-cover-img" src="../assets/anime-pixel-legends-banner.jpg" alt="" width="768" height="432" loading="lazy" decoding="async">
           <span class="portal-cover-shade" aria-hidden="true"></span>
@@ -290,7 +298,7 @@
           <span class="portal-go"><span>View Guide</span><span class="portal-go-arrow" aria-hidden="true">→</span></span>
         </div>
       </a>
-            <a class="portal-game zday" href="operation-z-day/index.html" data-search-card data-keywords="operation z-day zday zombies jcaffie codes code operators weapons tier list best build paradox holiday event guns secret santa garland ho ho howitzer sugarplum sleighride 15kdc 1mfavorites 1milly littlegift happyholidays ilikezombies 70kevent ronin aegis bulwark beginner tips guide">
+            <a class="portal-game zday" href="operation-z-day/index.html" data-search-card data-category="shooter-survival" data-keywords="operation z-day zday zombies jcaffie codes code operators weapons tier list best build paradox holiday event guns secret santa garland ho ho howitzer sugarplum sleighride 15kdc 1mfavorites 1milly littlegift happyholidays ilikezombies 70kevent ronin aegis bulwark beginner tips guide">
         <div class="portal-cover">
           <img class="portal-cover-img" src="../assets/operation-z-day-banner.jpg" alt="" width="768" height="432" loading="lazy" decoding="async">
           <span class="portal-cover-shade" aria-hidden="true"></span>
@@ -385,22 +393,69 @@
   var input = document.getElementById("gameSearch");
   if (!input) return;
   var cards = Array.prototype.slice.call(document.querySelectorAll("[data-search-card]"));
+  var games = cards.filter(function (c) { return c.hasAttribute("data-category"); });
+  var promos = cards.filter(function (c) { return !c.hasAttribute("data-category"); });
+  var bar = document.getElementById("catBar");
+  var chips = bar ? Array.prototype.slice.call(bar.querySelectorAll(".cat-chip")) : [];
   var count = document.getElementById("gameSearchCount");
   var empty = document.getElementById("gameSearchEmpty");
   var tpl = input.getAttribute("data-count") || "{shown}/{total}";
+  var searchEmptyHtml = empty ? empty.innerHTML : "";
+  var catEmptyTpl = (empty && empty.getAttribute("data-cat-empty")) || "";
+  var active = "all";
+  function chipLabel(chip) {
+    var copy = chip.cloneNode(true);
+    var badge = copy.querySelector(".cat-count");
+    if (badge && badge.parentNode) badge.parentNode.removeChild(badge);
+    return copy.textContent.trim();
+  }
+  function countFor(key) {
+    if (key === "all") return games.length;
+    return games.filter(function (g) { return g.getAttribute("data-category") === key; }).length;
+  }
+  chips.forEach(function (chip) {
+    var badge = chip.querySelector(".cat-count");
+    if (badge) badge.textContent = String(countFor(chip.getAttribute("data-cat") || "all"));
+  });
   function apply() {
     var q = input.value.trim().toLowerCase();
     var terms = q.split(/\s+/).filter(Boolean);
     var shown = 0;
-    cards.forEach(function (card) {
+    games.forEach(function (card) {
       var hay = ((card.getAttribute("data-keywords") || "") + " " + card.textContent).toLowerCase();
-      var ok = terms.every(function (t) { return hay.indexOf(t) !== -1; });
+      var okCat = active === "all" || card.getAttribute("data-category") === active;
+      var okQ = terms.every(function (t) { return hay.indexOf(t) !== -1; });
+      var ok = okCat && okQ;
       card.hidden = !ok;
       if (ok) shown += 1;
     });
-    if (count) count.textContent = q ? tpl.replace("{shown}", shown).replace("{total}", cards.length) : "";
-    if (empty) empty.hidden = !(q && shown === 0);
+    var filtering = active !== "all" || q !== "";
+    promos.forEach(function (promo) { promo.hidden = filtering; });
+    if (count) count.textContent = filtering ? tpl.replace("{shown}", String(shown)).replace("{total}", String(games.length)) : "";
+    if (empty) {
+      var none = filtering && shown === 0;
+      empty.hidden = !none;
+      if (none) {
+        if (q) {
+          empty.innerHTML = searchEmptyHtml;
+        } else {
+          var chip = chips.filter(function (c) { return c.getAttribute("data-cat") === active; })[0];
+          empty.textContent = catEmptyTpl.replace("{category}", chip ? chipLabel(chip) : "");
+        }
+      }
+    }
   }
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      active = chip.getAttribute("data-cat") || "all";
+      chips.forEach(function (c) {
+        var on = c === chip;
+        c.classList.toggle("is-active", on);
+        c.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      apply();
+    });
+  });
   input.addEventListener("input", apply);
   apply();
 })();
