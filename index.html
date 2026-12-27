@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="zday.css?v=20261227g">
+<link rel="stylesheet" href="zday.css?v=20261227v">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Roblox Game Info">
 <meta property="og:title" content="Roblox Game Info — Roblox Codes, Tier Lists &amp; Tips (December 2026)">
@@ -186,6 +186,23 @@
 </head>
 <body id="top">
 <a class="skip-link" href="#main">Skip to content</a>
+<aside class="rail" aria-label="Quick menu">
+  <a class="rail-brand" href="index.html" aria-label="Roblox Game Info home" data-tip="Roblox Game Info home">R</a>
+  <span class="rail-sep" aria-hidden="true"></span>
+  <nav class="rail-nav" aria-label="Site menu">
+    <a class="rail-item active" href="index.html" aria-current="page" aria-label="Home" data-tip="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg></a>
+    <a class="rail-item" href="games/index.html" aria-label="Games" data-tip="Games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h4"/><path d="M8 9v4"/><path d="M15 12h.01"/><path d="M18 10h.01"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></svg></a>
+    <a class="rail-item" href="index.html#codes" aria-label="Latest Codes" data-tip="Latest Codes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1"/></svg></a>
+    <span class="rail-sep" aria-hidden="true"></span>
+    <a class="rail-item rail-game" href="games/blox-fruits.html" aria-label="Blox Fruits" data-tip="Blox Fruits"><img src="assets/blox-fruits-icon.jpg" alt="" width="30" height="30" loading="lazy" decoding="async"></a>
+    <a class="rail-item" href="games/anime-pixel-legends.html" aria-label="Anime Pixel Legends" data-tip="Anime Pixel Legends"><img src="assets/anime-pixel-legends-icon.jpg" alt="" width="30" height="30" loading="lazy" decoding="async"></a>
+    <a class="rail-item" href="games/operation-z-day/index.html" aria-label="Operation Z-Day" data-tip="Operation Z-Day"><img src="assets/operation-z-day-icon.jpg" alt="" width="30" height="30" loading="lazy" decoding="async"></a>
+    <span class="rail-sep" aria-hidden="true"></span>
+    <a class="rail-item" href="about.html" aria-label="About" data-tip="About"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></a>
+  </nav>
+  <span class="rail-spacer" aria-hidden="true"></span>
+  <a class="rail-lang" href="ko/index.html" hreflang="ko" lang="ko" aria-label="한국어" data-tip="한국어">KO</a>
+</aside>
 <nav class="quicknav" aria-label="Main navigation">
   <div class="quicknav-inner">
     <a class="qbrand" href="index.html">ROBLOX GAME <span>INFO</span></a>
@@ -201,22 +218,82 @@
     </div>
   </div>
 </nav>
-<header class="hero">
-  <div class="hero-inner">
-    <p class="eyebrow">🎮 Roblox Codes · Tier Lists · Tips — Updated Several Times a Day</p>
-    <h1>Roblox Game Info <span class="h1-sub">Roblox codes, tier lists &amp; tips — December 2026</span></h1>
-    <p class="hero-lede">Fast, clean guides for the Roblox games you are playing: <strong>working codes</strong>, <strong>tier lists</strong>, <strong>best builds</strong> and <strong>beginner tips</strong> — checked several times a day. Start with <strong>Blox Fruits</strong>, <strong>Anime Pixel Legends</strong> or <strong>Operation Z-Day: Zombies</strong>.</p>
-    <div class="hero-actions">
-      <a class="btn hero-cta lg" href="#games">View Guides</a>
-      <a class="btn lg" href="#codes">Latest Codes</a>
+<header class="hero-stage" aria-label="Featured game showcase">
+  <h1 class="sr-only">Roblox Game Info — Roblox codes, tier lists &amp; tips — December 2026</h1>
+  <div class="hero-slider" data-hero-slider data-auto="7000">
+    <div class="hero-slide is-active" id="hero-slide-0" role="group" aria-roledescription="slide" aria-label="1 / 3 · Blox Fruits">
+      <img class="hero-bg" src="assets/blox-fruits-banner.jpg" alt="" width="768" height="432" fetchpriority="high" decoding="async">
+      <span class="hero-shade" aria-hidden="true"></span>
+      <div class="hero-inner hero-slide-inner">
+        <div class="hero-kicker">
+          <img class="hero-game-ico" src="assets/blox-fruits-icon.jpg" alt="" width="56" height="56" decoding="async">
+          <span class="hero-pill">🏴‍☠️ Pirate adventure RPG · Update 31</span>
+        </div>
+        <h2 class="hero-title">Blox Fruits</h2>
+        <p class="hero-tagline">24 active codes, S &amp; A fruit tier list, level 1–3,000 route and Update 31.</p>
+        <div class="hero-actions">
+          <a class="btn hero-cta lg" href="games/blox-fruits.html">View Guide</a>
+          <a class="btn hero-ghost lg" href="games/blox-fruits.html#codes">📋 24 active codes</a>
+        </div>
+      </div>
     </div>
-    <div class="top-stats">
-      <span class="stat-chip">🎮 Games covered <b>3</b></span>
-      <span class="stat-chip">📋 Active codes tracked <b>35</b></span>
-      <span class="stat-chip">🔄 Updated <b>Dec 27, 2026</b></span>
-      <span class="stat-chip">🆕 New guides <b>11:00 &amp; 19:00 KST</b></span>
+    <div class="hero-slide" id="hero-slide-1" role="group" aria-roledescription="slide" aria-label="2 / 3 · Anime Pixel Legends" aria-hidden="true">
+      <img class="hero-bg" src="assets/anime-pixel-legends-banner.jpg" alt="" width="768" height="432" loading="lazy" decoding="async">
+      <span class="hero-shade" aria-hidden="true"></span>
+      <div class="hero-inner hero-slide-inner">
+        <div class="hero-kicker">
+          <img class="hero-game-ico" src="assets/anime-pixel-legends-icon.jpg" alt="" width="56" height="56" loading="lazy" decoding="async">
+          <span class="hero-pill">🎮 Turn-based RPG · Update 5</span>
+        </div>
+        <h2 class="hero-title">Anime Pixel Legends</h2>
+        <p class="hero-tagline">4 active codes, S+ hero tier list, F2P teams and Update 5 (Guild Rework).</p>
+        <div class="hero-actions">
+          <a class="btn hero-cta lg" href="games/anime-pixel-legends.html">View Guide</a>
+          <a class="btn hero-ghost lg" href="games/anime-pixel-legends.html#codes">📋 4 active codes</a>
+        </div>
+      </div>
     </div>
-    <p class="hero-meta">Updated <time datetime="2026-12-27">December 27, 2026</time> · Independent, unofficial Roblox fan site · <a href="about.html">About &amp; how we verify</a> · <a href="ko/index.html" hreflang="ko" lang="ko">한국어</a></p>
+    <div class="hero-slide hero-slide--bright" id="hero-slide-2" role="group" aria-roledescription="slide" aria-label="3 / 3 · Operation Z-Day: Zombies" aria-hidden="true">
+      <img class="hero-bg" src="assets/operation-z-day-banner.jpg" alt="" width="768" height="432" loading="lazy" decoding="async">
+      <span class="hero-shade" aria-hidden="true"></span>
+      <div class="hero-inner hero-slide-inner">
+        <div class="hero-kicker">
+          <img class="hero-game-ico" src="assets/operation-z-day-icon.jpg" alt="" width="56" height="56" loading="lazy" decoding="async">
+          <span class="hero-pill">🧟 Co-op zombie shooter · Holiday event</span>
+        </div>
+        <h2 class="hero-title">Operation Z-Day: Zombies</h2>
+        <p class="hero-tagline">7 active codes, 18-operator &amp; 18-weapon tier lists, Paradox build and 5 event guns.</p>
+        <div class="hero-actions">
+          <a class="btn hero-cta lg" href="games/operation-z-day/index.html">View Guide</a>
+          <a class="btn hero-ghost lg" href="games/operation-z-day/codes.html">📋 7 active codes</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-thumbs" role="tablist" aria-label="Choose a featured game">
+      <button type="button" class="hero-thumb is-active" role="tab" id="hero-tab-0" aria-selected="true" aria-controls="hero-slide-0" aria-label="Show Blox Fruits slide" data-slide-to="0">
+        <img src="assets/blox-fruits-banner.jpg" alt="" width="128" height="72" loading="lazy" decoding="async">
+        <span class="hero-thumb-label">Blox Fruits</span>
+      </button>
+      <button type="button" class="hero-thumb" role="tab" id="hero-tab-1" aria-selected="false" aria-controls="hero-slide-1" aria-label="Show Anime Pixel Legends slide" data-slide-to="1">
+        <img src="assets/anime-pixel-legends-banner.jpg" alt="" width="128" height="72" loading="lazy" decoding="async">
+        <span class="hero-thumb-label">Anime Pixel Legends</span>
+      </button>
+      <button type="button" class="hero-thumb" role="tab" id="hero-tab-2" aria-selected="false" aria-controls="hero-slide-2" aria-label="Show Operation Z-Day slide" data-slide-to="2">
+        <img src="assets/operation-z-day-banner.jpg" alt="" width="128" height="72" loading="lazy" decoding="async">
+        <span class="hero-thumb-label">Operation Z-Day</span>
+      </button>
+    </div>
+  </div>
+  <div class="hero-strip">
+    <div class="hero-strip-inner">
+      <div class="top-stats">
+        <span class="stat-chip">🎮 Games covered <b>3</b></span>
+        <span class="stat-chip">📋 Active codes tracked <b>35</b></span>
+        <span class="stat-chip">🔄 Updated <b>Dec 27, 2026</b></span>
+        <span class="stat-chip">🆕 New guides <b>11:00 &amp; 19:00 KST</b></span>
+      </div>
+      <p class="hero-meta">Updated <time datetime="2026-12-27">December 27, 2026</time> · Independent, unofficial Roblox fan site · <a href="about.html">About &amp; how we verify</a></p>
+    </div>
   </div>
 </header>
 <main class="wrap" id="main">
@@ -234,51 +311,71 @@
     <h2 id="games-title">Game Guides <span class="h2-sub">(codes · tier lists · tips)</span></h2>
     <p class="lede">Pick a game to open its full guide page — working codes, tier list, builds and beginner tips, all on one clean page.</p>
     <div class="portal-games">
-      <a class="portal-game featured" href="games/blox-fruits.html" data-search-card data-keywords="blox fruits bloxfruits gamer robot codes code tier list fruits best buddha dragon kitsune control venom dough yeti light magma awakening fragments stat reset 2x exp beginner leveling guide update 31 holiday event">
-        <div class="portal-game-top"><span class="game-badge">🏴‍☠️ Pirate adventure RPG</span><span class="game-badge mint">📋 24 active codes</span></div>
-        <h3>Blox Fruits</h3>
-        <p class="game-sub">Gamer Robot Inc · Released Jan 16, 2019 · 1,211,601 players in-game at 11:05 KST</p>
-        <p>24 working codes (2x EXP &amp; stat resets), the S and A tier fruit list, best grinding builds, the 1-3,000 leveling route and Update 31 (Venom Rework + Holiday Event).</p>
-        <div class="portal-stats">
-          <span class="stat-chip">📋 24 codes</span>
+            <a class="portal-game featured" href="games/blox-fruits.html" data-search-card data-keywords="blox fruits bloxfruits gamer robot codes code tier list fruits best buddha dragon kitsune control venom dough yeti light magma awakening fragments stat reset 2x exp beginner leveling guide update 31 holiday event">
+        <div class="portal-cover">
+          <img class="portal-cover-img" src="assets/blox-fruits-banner.jpg" alt="" width="768" height="432" loading="lazy" decoding="async">
+          <span class="portal-cover-shade" aria-hidden="true"></span>
+          <div class="portal-cover-badges"><span class="game-badge">🏴‍☠️ Pirate adventure RPG</span><span class="game-badge mint">📋 24 active codes</span></div>
+          <span class="portal-cover-tag">🆕 UPDATE 31</span>
+        </div>
+        <div class="portal-card-body">
+          <h3>Blox Fruits</h3>
+          <p class="game-sub">Gamer Robot Inc · Released Jan 16, 2019 · 1,211,601 players in-game at 11:05 KST</p>
+          <p>24 working codes (2x EXP &amp; stat resets), the S and A tier fruit list, best grinding builds, the 1-3,000 leveling route and Update 31 (Venom Rework + Holiday Event).</p>
+          <div class="portal-stats"><span class="stat-chip">📋 24 codes</span>
           <span class="stat-chip">🏆 Fruit tier list</span>
           <span class="stat-chip">🧭 Level 1-3,000 route</span>
-          <span class="stat-chip">🆕 Update 31</span>
+          <span class="stat-chip">🆕 Update 31</span></div>
+          <span class="portal-go"><span>View Guide</span><span class="portal-go-arrow" aria-hidden="true">→</span></span>
         </div>
-        <span class="portal-go">Blox Fruits codes, tier list &amp; tips ›</span>
       </a>
-      <a class="portal-game featured" href="games/anime-pixel-legends.html" data-search-card data-keywords="anime pixel legends animepixel fairsgames codes code tier list heroes best team f2p beginner update 5 guild rework masksandreapers merrychristmas pixelmas contractqueen gems awakening stones summon rarity tips guide">
-        <div class="portal-game-top"><span class="game-badge">🎮 Turn-based RPG</span><span class="game-badge mint">📋 4 active codes</span></div>
-        <h3>Anime Pixel Legends</h3>
-        <p class="game-sub">FairsGames · Released Nov 5, 2026 · 1,152,132 players in-game at 06:33 KST</p>
-        <p>Working codes, the S+ hero tier list, best F2P &amp; raid teams, and the Update 5 (Guild Rework) guide — all on one page.</p>
-        <div class="portal-stats">
-          <span class="stat-chip">📋 4 codes</span>
+            <a class="portal-game featured" href="games/anime-pixel-legends.html" data-search-card data-keywords="anime pixel legends animepixel fairsgames codes code tier list heroes best team f2p beginner update 5 guild rework masksandreapers merrychristmas pixelmas contractqueen gems awakening stones summon rarity tips guide">
+        <div class="portal-cover">
+          <img class="portal-cover-img" src="assets/anime-pixel-legends-banner.jpg" alt="" width="768" height="432" loading="lazy" decoding="async">
+          <span class="portal-cover-shade" aria-hidden="true"></span>
+          <div class="portal-cover-badges"><span class="game-badge">🎮 Turn-based RPG</span><span class="game-badge mint">📋 4 active codes</span></div>
+          <span class="portal-cover-tag">🆕 UPDATE 5</span>
+        </div>
+        <div class="portal-card-body">
+          <h3>Anime Pixel Legends</h3>
+          <p class="game-sub">FairsGames · Released Nov 5, 2026 · 1,152,132 players in-game at 06:33 KST</p>
+          <p>Working codes, the S+ hero tier list, best F2P &amp; raid teams, and the Update 5 (Guild Rework) guide — all on one page.</p>
+          <div class="portal-stats"><span class="stat-chip">📋 4 codes</span>
           <span class="stat-chip">🏆 S+ tier list</span>
           <span class="stat-chip">🌱 F2P teams</span>
-          <span class="stat-chip">🆕 Update 5</span>
+          <span class="stat-chip">🆕 Update 5</span></div>
+          <span class="portal-go"><span>View Guide</span><span class="portal-go-arrow" aria-hidden="true">→</span></span>
         </div>
-        <span class="portal-go">Anime Pixel Legends codes, tier list &amp; tips ›</span>
       </a>
-      <a class="portal-game zday" href="games/operation-z-day/index.html" data-search-card data-keywords="operation z-day zday zombies jcaffie codes code operators weapons tier list best build paradox holiday event guns secret santa garland ho ho howitzer sugarplum sleighride 15kdc 1mfavorites 1milly littlegift happyholidays ilikezombies 70kevent ronin aegis bulwark beginner tips guide">
-        <div class="portal-game-top"><span class="game-badge mint">🧟 Co-op zombie shooter</span><span class="game-badge">📋 7 active codes</span></div>
-        <h3>Operation Z-Day: Zombies</h3>
-        <p class="game-sub">jCaffie · Free to play · Holiday Mega Update Pt. 2 live until Jan 3, 2027</p>
-        <p>7 active codes, the 18-operator and 18-weapon tier list, the Paradox build, beginner tips and the 5 Holiday event guns.</p>
-        <div class="portal-stats">
-          <span class="stat-chip">📋 7 codes</span>
+            <a class="portal-game zday" href="games/operation-z-day/index.html" data-search-card data-keywords="operation z-day zday zombies jcaffie codes code operators weapons tier list best build paradox holiday event guns secret santa garland ho ho howitzer sugarplum sleighride 15kdc 1mfavorites 1milly littlegift happyholidays ilikezombies 70kevent ronin aegis bulwark beginner tips guide">
+        <div class="portal-cover">
+          <img class="portal-cover-img" src="assets/operation-z-day-banner.jpg" alt="" width="768" height="432" loading="lazy" decoding="async">
+          <span class="portal-cover-shade" aria-hidden="true"></span>
+          <div class="portal-cover-badges"><span class="game-badge mint">🧟 Co-op zombie shooter</span><span class="game-badge">📋 7 active codes</span></div>
+          <span class="portal-cover-tag">🎄 HOLIDAY EVENT</span>
+        </div>
+        <div class="portal-card-body">
+          <h3>Operation Z-Day: Zombies</h3>
+          <p class="game-sub">jCaffie · Free to play · Holiday Mega Update Pt. 2 live until Jan 3, 2027</p>
+          <p>7 active codes, the 18-operator and 18-weapon tier list, the Paradox build, beginner tips and the 5 Holiday event guns.</p>
+          <div class="portal-stats"><span class="stat-chip">📋 7 codes</span>
           <span class="stat-chip">🧑‍🚒 18 operators</span>
           <span class="stat-chip">🔫 18 weapons</span>
-          <span class="stat-chip">🎄 Event guns</span>
+          <span class="stat-chip">🎄 Event guns</span></div>
+          <span class="portal-go"><span>View Guide</span><span class="portal-go-arrow" aria-hidden="true">→</span></span>
         </div>
-        <span class="portal-go">Operation Z-Day codes, tier list &amp; guide ›</span>
       </a>
-      <a class="portal-game more" href="games/index.html" data-search-card data-keywords="all games directory list more games soon coming new guide submit suggest">
-        <div class="portal-game-top"><span class="game-badge amber">🗂️ More games</span></div>
-        <h3>More Roblox games</h3>
-        <p class="game-sub">New guides are added every day at 11:00 and 19:00 KST</p>
-        <p>See every game we cover in the games directory — or suggest a game you want a codes &amp; tips page for.</p>
-        <span class="portal-go">Open the games directory ›</span>
+            <a class="portal-game more" href="games/index.html" data-search-card data-keywords="all games directory list more games soon coming new guide submit suggest">
+        <div class="portal-cover more-cover" aria-hidden="true">
+          <span class="more-icons"><img src="assets/blox-fruits-icon.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"><img src="assets/anime-pixel-legends-icon.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"><img src="assets/operation-z-day-icon.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="more-plus">+</span></span>
+        </div>
+        <div class="portal-card-body">
+          <div class="portal-game-top"><span class="game-badge amber">🗂️ More games</span></div>
+          <h3>More Roblox games</h3>
+          <p class="game-sub">New guides are added every day at 11:00 and 19:00 KST</p>
+          <p>See every game we cover in the games directory — or suggest a game you want a codes &amp; tips page for.</p>
+          <span class="portal-go"><span>Open the games directory</span><span class="portal-go-arrow" aria-hidden="true">→</span></span>
+        </div>
       </a>
     </div>
   </section>
@@ -457,7 +554,7 @@
 <footer class="site-footer">
   <div class="footer-inner">
     <p class="footer-brand">Roblox Game Info — Codes, Tier Lists &amp; Tips</p>
-    <p class="footer-disclaimer">Independent, unofficial Roblox fan site. Not affiliated with Roblox Corporation or any game developer. No real-money trading. All game names, logos and content belong to their respective owners.</p>
+    <p class="footer-disclaimer">Independent, unofficial Roblox fan site. Not affiliated with Roblox Corporation or any game developer. No real-money trading. All game names, logos and content belong to their respective owners. Game cover images are unofficial fan-reference artwork from Roblox public game listings; all trademarks belong to their respective creators.</p>
     <nav class="footer-nav" aria-label="Site pages">
       <a href="index.html">Home</a>
       <a href="games/index.html">All Games</a>
@@ -497,6 +594,65 @@
   }
   input.addEventListener("input", apply);
   apply();
+})();
+</script>
+<script>
+(function () {
+  "use strict";
+  var root = document.querySelector("[data-hero-slider]");
+  if (!root) return;
+  var slides = Array.prototype.slice.call(root.querySelectorAll(".hero-slide"));
+  var thumbs = Array.prototype.slice.call(root.querySelectorAll(".hero-thumb"));
+  if (!slides.length) return;
+  var idx = 0;
+  var timer = null;
+  var delay = parseInt(root.getAttribute("data-auto") || "7000", 10);
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function stop() { if (timer) { clearInterval(timer); timer = null; } }
+  function start() {
+    stop();
+    if (reduce || slides.length < 2) return;
+    timer = setInterval(function () { go(idx + 1); }, delay);
+  }
+  function go(n) {
+    idx = (n + slides.length) % slides.length;
+    slides.forEach(function (s, i) {
+      var on = i === idx;
+      s.classList.toggle("is-active", on);
+      if (on) { s.removeAttribute("aria-hidden"); } else { s.setAttribute("aria-hidden", "true"); }
+    });
+    thumbs.forEach(function (t, i) {
+      var on = i === idx;
+      t.classList.toggle("is-active", on);
+      t.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    start();
+  }
+  thumbs.forEach(function (t) {
+    t.addEventListener("click", function () {
+      go(parseInt(t.getAttribute("data-slide-to"), 10) || 0);
+    });
+  });
+  root.addEventListener("mouseenter", stop);
+  root.addEventListener("mouseleave", start);
+  root.addEventListener("focusin", stop);
+  root.addEventListener("focusout", start);
+  var sx = null;
+  root.addEventListener("touchstart", function (e) { sx = e.touches[0].clientX; }, { passive: true });
+  root.addEventListener("touchend", function (e) {
+    if (sx === null) return;
+    var dx = e.changedTouches[0].clientX - sx;
+    if (Math.abs(dx) > 40) { go(idx + (dx < 0 ? 1 : -1)); }
+    sx = null;
+  }, { passive: true });
+  root.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+      e.preventDefault();
+      go(idx + (e.key === "ArrowRight" ? 1 : -1));
+      if (thumbs[idx]) thumbs[idx].focus();
+    }
+  });
+  start();
 })();
 </script>
 </body>
