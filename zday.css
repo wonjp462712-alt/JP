@@ -333,13 +333,17 @@ button.support-card{width:100%;text-align:left;font:inherit;line-height:1.5;curs
 @media (max-width:720px){
   .codes-table thead{display:none}
   .codes-table,.codes-table tbody,.codes-table tr,.codes-table td{display:block;width:100%}
-  .codes-table tr{background:#fff;border:1.5px solid var(--line);border-radius:var(--radius);padding:12px;margin:10px;width:auto;box-shadow:var(--shadow-sm)}
-  .codes-table tr:first-child{margin-top:10px}
-  .codes-table td{border:none;padding:3px 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-  .codes-table td::before{content:attr(data-label);font-family:var(--font-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);min-width:66px;flex:0 0 66px}
+  .codes-table tr{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 12px 10px;margin:0 0 10px 0;width:100%;box-shadow:var(--shadow-sm)}
+  .codes-table tr:last-child{margin-bottom:0}
+  .codes-table td{border:none;padding:3px 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0;font-size:15px;line-height:1.5}
+  .codes-table td::before{content:attr(data-label);font-family:var(--font-mono);font-size:11px;line-height:1.35;letter-spacing:.02em;text-transform:uppercase;color:var(--muted);min-width:58px;flex:0 0 58px;overflow-wrap:normal;word-break:normal;hyphens:none}
   .codes-table td[data-label="Code"]::before,.codes-table td[data-label="코드"]::before{display:none}
-  .codes-table td[data-label="Code"],.codes-table td[data-label="코드"]{margin-bottom:4px}
-  .table-wrap{background:transparent;border:none;border-radius:0;overflow:visible;margin:0 -10px;box-shadow:none}
+  .codes-table td[data-label="Code"],.codes-table td[data-label="코드"]{justify-content:space-between;align-items:center;width:100%;gap:10px;margin-bottom:4px;padding:0 0 2px;flex-wrap:nowrap}
+  .codes-table tr td[data-label="Code"]:first-child,.codes-table tr td[data-label="코드"]:first-child{padding-bottom:8px;margin-bottom:6px;border-bottom:1px dashed var(--line)}
+  .codes-table td[data-label="Code"] .code-text,.codes-table td[data-label="코드"] .code-text{font-size:16px;line-height:1.25;min-width:0}
+  .codes-table td[data-label="Code"] .code-text.sm,.codes-table td[data-label="코드"] .code-text.sm{font-size:15px}
+  .codes-table .copy-btn{margin-left:0;flex:0 0 auto}
+  .table-wrap{background:transparent;border:none;border-radius:0;overflow:visible;margin:0;box-shadow:none}
   .chip-label{display:none}
 }
 @media (max-width:420px){
@@ -439,3 +443,84 @@ a.details-btn{text-decoration:none;display:inline-block}
 .stub-card h1{margin:0 0 10px;font-family:var(--font-display);font-size:clamp(28px,5vw,40px);line-height:1.1;color:var(--text)}
 .stub-card p{margin:0 0 12px;color:var(--muted);font-size:15.5px}
 .stub-card .updated{margin-bottom:8px}
+
+/* ---------- Mobile readability pass (<=720px) ---------- */
+@media (max-width:720px){
+  /* wrapped sticky header is taller than the 58px desktop bar */
+  :root{--nav-h:96px}
+
+  /* Korean text breaks between words, never mid-syllable */
+  html[lang="ko"] body,html[lang="ko"] h1,html[lang="ko"] h2,html[lang="ko"] h3,html[lang="ko"] h4,html[lang="ko"] p,html[lang="ko"] li,html[lang="ko"] a,html[lang="ko"] td,html[lang="ko"] th,html[lang="ko"] .tag,html[lang="ko"] .stat-chip,html[lang="ko"] .rec-pill{word-break:keep-all;overflow-wrap:break-word}
+  body{overflow-wrap:break-word}
+
+  /* Quick nav: brand + language switch on row 1, scrollable pill links on row 2 */
+  .quicknav-inner{position:relative;flex-wrap:wrap;height:auto;padding:8px 12px 6px;gap:4px 10px}
+  .qbrand{display:block;min-height:36px;padding:6px 88px 6px 0;font-size:20px;line-height:1.2}
+  .qlinks{flex:1 0 100%;width:100%;gap:6px;padding:0 0 2px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .qlinks a{display:inline-flex;align-items:center;min-height:40px;padding:8px 12px;font-size:14.5px;line-height:1.2}
+  .qlinks a.qplay{margin-left:0}
+  .qlinks a.lang-switch{position:absolute;top:8px;right:12px;margin:0;min-height:36px;padding:4px 12px;font-size:13px;z-index:2}
+  html[lang="ko"] .codes-table td::before{font-size:12px;letter-spacing:.02em;line-height:1.3}
+
+  /* Heading scale */
+  h2{font-size:clamp(20px,5.6vw,25px);line-height:1.2}
+  .h2-sub{font-size:max(11.5px,.52em);margin-left:4px}
+  .tldr-title{font-size:clamp(19px,5.2vw,23px);line-height:1.25}
+  .hero h1,.page-hero h1{font-size:clamp(24px,7vw,32px);line-height:1.18}
+  .hero h1 .h1-sub,.page-hero h1 .h1-sub{font-size:.56em;line-height:1.3;margin-top:4px}
+  .portal-game h3{font-size:22px;line-height:1.2}
+  .item-name{font-size:20px;line-height:1.2}
+  .event-name{font-size:21px;line-height:1.15}
+  .sheet-title{font-size:24px;line-height:1.15}
+  .tier-title{font-size:20px}
+  .prose h3,.sub-h3,.policy-card h3{font-size:20px;line-height:1.25}
+  .faq-item h3{font-size:16.5px;line-height:1.4}
+  .link-card strong{font-size:20px}
+  .portal-tip strong{font-size:19px;line-height:1.2}
+  .event-banner h3{font-size:20px;line-height:1.2}
+  .hero-lede{font-size:15px;line-height:1.6;margin:0 0 14px}
+  .lede{font-size:15px;line-height:1.6}
+  .eyebrow{font-size:11.5px;line-height:1.5;margin-bottom:8px}
+  .hero-meta{font-size:12.5px;line-height:1.55}
+  .summary,.effect,.bullet-list,.note-box,.card-tip{font-size:15px}
+
+  /* Hero & page hero spacing */
+  .hero{padding:22px 0 18px}
+  .page-hero{padding:20px 0 18px}
+  .hero-actions{margin-bottom:14px;gap:8px}
+  .top-stats{gap:6px;margin-bottom:10px}
+  .stat-chip,.portal-stats .stat-chip{padding:4px 10px;font-size:12px}
+  .portal-go{font-size:14px;line-height:1.4}
+  .portal-game .game-sub{margin-top:-4px}
+
+  /* Card & section breathing room */
+  .wrap,.hero-inner,.footer-inner{padding:0 14px}
+  .section{padding:22px 0 8px}
+  .tldr{padding:20px 0 6px}
+  .sub-h2{margin:26px 0 10px}
+  .sub-h3{margin:20px 0 8px}
+  .portal-game,.item-card,.policy-card,.tldr-card,.event-card{padding:14px;gap:8px;border-radius:14px}
+  .portal-tip{padding:13px 14px;border-radius:14px}
+  .event-banner{padding:14px;border-radius:14px;margin-bottom:12px}
+  .support-box{padding:16px 14px;border-radius:14px}
+  .note-box{padding:13px 14px}
+  .faq-item{padding:13px 14px}
+  .steps li{padding:12px 12px 12px 48px}
+
+  /* Comfortable touch targets and inputs (16px stops iOS focus zoom) */
+  .chip{height:40px}
+  .copy-btn{min-height:40px;padding:0 14px}
+  .details-btn{min-height:40px;padding:6px 4px}
+  .more summary{padding:8px 0}
+  .footer-nav a{display:inline-block;padding:4px 0}
+  .search-box input{font-size:16px}
+
+  /* Long codes, URLs and timestamps wrap instead of pushing the page sideways */
+  .hero-meta,.breadcrumb,.code-text,.tldr-card code,.steps code,.note-box code,.prose code,.policy-card code,.portal-hint code{overflow-wrap:anywhere}
+  .codes-table td,.tldr-card,.item-card,.portal-game,.policy-card,.faq-item,.event-card,.note-box,.tldr-card p,.portal-tip{min-width:0}
+}
+@media (max-width:480px){
+  .hero-actions{flex-direction:column}
+  .hero-actions .btn{width:100%;min-height:46px;padding:0 16px;font-size:15px}
+  .btn.lg{min-height:46px;padding:0 18px;font-size:15px}
+}
