@@ -2,7 +2,7 @@
 
 Independent, unofficial Roblox guides: working codes, tier lists, builds and beginner tips — updated several times a day.
 
-Live site: https://wonjp462712-alt.github.io/JP/
+Live site: https://rblxgameinfo.com/
 
 ## Structure
 
