@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="zday.css?v=20261227c">
+<link rel="stylesheet" href="zday.css?v=20261227i">
 </head>
 <body id="top">
 <main class="wrap" id="main">
@@ -25,8 +25,69 @@
       <p><strong>Beginner Guide</strong> now lives on its own game page inside Roblox Game Info.</p>
       <p><a class="btn primary lg" href="games/operation-z-day/beginner-guide.html">Open Beginner Guide ›</a></p>
       <p><a href="index.html">Go to the Roblox Game Info home page</a></p>
+      <p class="stub-lang"><label class="lang-switch" data-lang-switch><span class="lang-globe" aria-hidden="true">🌐</span><select class="lang-select" data-lang-select aria-label="Language"><option value="games/operation-z-day/beginner-guide.html" data-lang="en" lang="en" selected>English</option><option value="ko/games/operation-z-day/index.html" data-lang="ko" lang="ko">한국어</option><option value="es/games/operation-z-day/index.html" data-lang="es" lang="es">Español</option><option value="pt/games/operation-z-day/index.html" data-lang="pt" lang="pt-BR">Português</option><option value="ja/games/operation-z-day/index.html" data-lang="ja" lang="ja">日本語</option></select></label></p>
     </div>
   </section>
 </main>
+<script>
+(function () {
+  "use strict";
+  var sel = document.querySelector("[data-lang-select]");
+  if (!sel) return;
+  sel.addEventListener("change", function () { if (sel.value) window.location.href = sel.value; });
+  var pageLang = String(document.documentElement.getAttribute("lang") || "en").toLowerCase().split("-")[0];
+  var map = {};
+  Array.prototype.forEach.call(sel.options, function (o) {
+    var code = String(o.getAttribute("data-lang") || o.lang || "").toLowerCase().split("-")[0];
+    if (code) map[code] = { url: o.value, hreflang: o.getAttribute("lang") || code };
+  });
+  var prefs = [];
+  try { if (navigator.languages && navigator.languages.length) prefs = Array.prototype.slice.call(navigator.languages); } catch (e) {}
+  if (navigator.language) prefs.push(navigator.language);
+  var MSG = {
+    en: { q: "Prefer to view this page in English?", cta: "View in English", close: "Close" },
+    ko: { q: "\uc774 \ud398\uc774\uc9c0\ub97c \ud55c\uad6d\uc5b4\ub85c \ubcf4\uc2dc\uaca0\uc5b4\uc694?", cta: "\ud55c\uad6d\uc5b4\ub85c \ubcf4\uae30", close: "\ub2eb\uae30" },
+    es: { q: "\u00bfPrefieres ver esta p\u00e1gina en Espa\u00f1ol?", cta: "Ver en Espa\u00f1ol", close: "Cerrar" },
+    pt: { q: "Prefere ver esta p\u00e1gina em Portugu\u00eas?", cta: "Ver em Portugu\u00eas", close: "Fechar" },
+    ja: { q: "\u3053\u306e\u30da\u30fc\u30b8\u3092\u65e5\u672c\u8a9e\u3067\u898b\u307e\u3059\u304b\uff1f", cta: "\u65e5\u672c\u8a9e\u3067\u898b\u308b", close: "\u9589\u3058\u308b" }
+  };
+  var want = "";
+  for (var i = 0; i < prefs.length; i++) {
+    var c = String(prefs[i] || "").toLowerCase().split("-")[0];
+    if (c && c !== pageLang && map[c] && MSG[c]) { want = c; break; }
+  }
+  if (!want) return;
+  var KEY = "rgi_lang_suggest_dismissed";
+  try { if (window.localStorage && localStorage.getItem(KEY)) return; } catch (e) {}
+  var t = map[want], m = MSG[want];
+  var bar = document.createElement("div");
+  bar.className = "lang-suggest";
+  bar.setAttribute("role", "region");
+  bar.setAttribute("aria-label", m.cta);
+  var q = document.createElement("span");
+  q.className = "lang-suggest-q";
+  q.textContent = m.q;
+  var a = document.createElement("a");
+  a.href = t.url;
+  a.setAttribute("hreflang", t.hreflang);
+  a.setAttribute("lang", t.hreflang);
+  a.textContent = m.cta;
+  var x = document.createElement("button");
+  x.type = "button";
+  x.className = "lang-suggest-close";
+  x.setAttribute("aria-label", m.close);
+  x.textContent = "\u00d7";
+  x.addEventListener("click", function () {
+    try { if (window.localStorage) localStorage.setItem(KEY, "1"); } catch (e) {}
+    bar.className = "lang-suggest";
+    setTimeout(function () { if (bar.parentNode) bar.parentNode.removeChild(bar); }, 260);
+  });
+  bar.appendChild(q);
+  bar.appendChild(a);
+  bar.appendChild(x);
+  document.body.appendChild(bar);
+  window.requestAnimationFrame(function () { bar.className = "lang-suggest is-show"; });
+})();
+</script>
 </body>
 </html>
