@@ -782,3 +782,8 @@ html[lang="es"] h1,html[lang="es"] h2,html[lang="es"] h3,html[lang="pt-BR"] h1,h
   .lang-select{max-width:98px;font-size:12.5px}
   .lang-switch{padding:0 18px 0 9px}
 }
+.page-hero.art-steal-an-egg,.hero.art-steal-an-egg{background-image:linear-gradient(90deg,rgba(6,10,16,.97) 0%,rgba(6,10,16,.94) 30%,rgba(6,10,16,.78) 58%,rgba(6,10,16,.5) 100%),linear-gradient(180deg,rgba(10,14,20,.35) 0%,rgba(10,14,20,.88) 100%),url("assets/steal-an-egg-banner.jpg")}
+.page-hero.art-steal-a-brainrot,.hero.art-steal-a-brainrot{background-image:linear-gradient(90deg,rgba(6,10,16,.97) 0%,rgba(6,10,16,.94) 30%,rgba(6,10,16,.78) 58%,rgba(6,10,16,.5) 100%),linear-gradient(180deg,rgba(10,14,20,.35) 0%,rgba(10,14,20,.88) 100%),url("assets/steal-a-brainrot-banner.jpg")}
+.page-hero.art-dress-to-impress,.hero.art-dress-to-impress{background-image:linear-gradient(90deg,rgba(6,10,16,.97) 0%,rgba(6,10,16,.94) 30%,rgba(6,10,16,.78) 58%,rgba(6,10,16,.5) 100%),linear-gradient(180deg,rgba(10,14,20,.35) 0%,rgba(10,14,20,.88) 100%),url("assets/dress-to-impress-banner.jpg")}
+.page-hero.art-fisch,.hero.art-fisch{background-image:linear-gradient(90deg,rgba(6,10,16,.97) 0%,rgba(6,10,16,.94) 30%,rgba(6,10,16,.78) 58%,rgba(6,10,16,.5) 100%),linear-gradient(180deg,rgba(10,14,20,.35) 0%,rgba(10,14,20,.88) 100%),url("assets/fisch-banner.jpg")}
+.page-hero.art-jujutsu-shenanigans,.hero.art-jujutsu-shenanigans{background-image:linear-gradient(90deg,rgba(6,10,16,.97) 0%,rgba(6,10,16,.94) 30%,rgba(6,10,16,.78) 58%,rgba(6,10,16,.5) 100%),linear-gradient(180deg,rgba(10,14,20,.35) 0%,rgba(10,14,20,.88) 100%),url("assets/jujutsu-shenanigans-banner.jpg")}
