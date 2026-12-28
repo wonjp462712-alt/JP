@@ -31,6 +31,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://rblxgameinfo.com/zh-tw/index.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://rblxgameinfo.com/de/index.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
@@ -75,6 +81,12 @@
   <url>
     <loc>https://rblxgameinfo.com/ja/games/index.html</loc>
     <lastmod>2026-12-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rblxgameinfo.com/zh-tw/games/index.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -127,6 +139,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://rblxgameinfo.com/zh-tw/games/anime-pixel-legends.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://rblxgameinfo.com/de/games/anime-pixel-legends.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
@@ -171,6 +189,12 @@
   <url>
     <loc>https://rblxgameinfo.com/ja/games/blox-fruits.html</loc>
     <lastmod>2026-12-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rblxgameinfo.com/zh-tw/games/blox-fruits.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -273,6 +297,12 @@
   <url>
     <loc>https://rblxgameinfo.com/ja/games/operation-z-day/</loc>
     <lastmod>2026-12-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rblxgameinfo.com/zh-tw/games/operation-z-day/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
