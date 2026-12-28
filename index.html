@@ -34,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('rgi_theme');document.documentElement.dataset.theme=(t==='dark')?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
-<link rel="stylesheet" href="zday.css?v=20261228m">
+<link rel="stylesheet" href="zday.css?v=20261228s">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Roblox Game Info">
 <meta property="og:title" content="Roblox Game Info — Roblox Codes, Tier Lists &amp; Tips (December 2026)">
@@ -319,40 +319,54 @@
 </header>
 <main class="wrap" id="main">
   <section class="section" id="find" aria-labelledby="find-title">
-    <h2 id="find-title" class="sr-only">Search games and tips</h2>
-    <div class="portal-search" role="search">
-      <label class="sr-only" for="gameSearch">Search games and tips</label>
-      <input id="gameSearch" type="search" placeholder="Search games, codes, tiers" autocomplete="off" data-count="{shown} of {total} cards shown">
-      <span class="portal-search-count" id="gameSearchCount" aria-live="polite"></span>
-    </div>
-    <nav class="game-jump" aria-label="Game quick jump">
-      <div class="game-jump-list">
-        <a class="game-jump-link" href="games/99-nights-in-the-forest.html" data-category="adventure-horror" aria-label="99 Nights in the Forest — active codes 3"><span class="game-jump-name">99 Nights in the Forest</span><span class="game-jump-code">3</span></a>
-        <a class="game-jump-link" href="games/anime-pixel-legends.html" data-category="rpg-action" aria-label="Anime Pixel Legends — active codes 4"><span class="game-jump-name">Anime Pixel Legends</span><span class="game-jump-code">4</span></a>
-        <a class="game-jump-link" href="games/blade-ball.html" data-category="sports-party" aria-label="Blade Ball — active codes 15"><span class="game-jump-name">Blade Ball</span><span class="game-jump-code">15</span></a>
-        <a class="game-jump-link" href="games/blox-fruits.html" data-category="rpg-action" aria-label="Blox Fruits — active codes 24"><span class="game-jump-name">Blox Fruits</span><span class="game-jump-code">24</span></a>
-        <a class="game-jump-link" href="games/doors.html" data-category="adventure-horror" aria-label="DOORS — active codes 36"><span class="game-jump-name">DOORS</span><span class="game-jump-code">36</span></a>
-        <a class="game-jump-link" href="games/dress-to-impress.html" data-category="sports-party" aria-label="Dress To Impress — active codes 24"><span class="game-jump-name">Dress To Impress</span><span class="game-jump-code">24</span></a>
-        <a class="game-jump-link" href="games/fisch.html" data-category="simulator-tycoon" aria-label="Fisch — active codes 5"><span class="game-jump-name">Fisch</span><span class="game-jump-code">5</span></a>
-        <a class="game-jump-link" href="games/jujutsu-shenanigans.html" data-category="rpg-action" aria-label="Jujutsu Shenanigans — active codes 2"><span class="game-jump-name">Jujutsu Shenanigans</span><span class="game-jump-code">2</span></a>
-        <a class="game-jump-link" href="games/king-legacy.html" data-category="rpg-action" aria-label="King Legacy — active codes 14"><span class="game-jump-name">King Legacy</span><span class="game-jump-code">14</span></a>
-        <a class="game-jump-link" href="games/operation-z-day/index.html" data-category="shooter-survival" aria-label="Operation Z-Day: Zombies — active codes 7"><span class="game-jump-name">Operation Z-Day: Zombies</span><span class="game-jump-code">7</span></a>
-        <a class="game-jump-link" href="games/pet-simulator-99.html" data-category="simulator-tycoon" aria-label="Pet Simulator 99 — Guide"><span class="game-jump-name">Pet Simulator 99</span><span class="game-jump-code is-guide">Guide</span></a>
-        <a class="game-jump-link" href="games/steal-a-brainrot.html" data-category="simulator-tycoon" aria-label="Steal a Brainrot — Guide"><span class="game-jump-name">Steal a Brainrot</span><span class="game-jump-code is-guide">Guide</span></a>
-        <a class="game-jump-link" href="games/steal-an-egg.html" data-category="simulator-tycoon" aria-label="Steal An Egg — Guide"><span class="game-jump-name">Steal An Egg</span><span class="game-jump-code is-guide">Guide</span></a>
+    <div class="search-panel">
+      <span class="sp-deco" aria-hidden="true"></span>
+      <div class="sp-head">
+        <span class="sp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258A4 4 0 0 0 17.32 5z"/></svg></span>
+        <h2 id="find-title" class="sp-title">Search games</h2>
+        <span class="sp-sep" aria-hidden="true"></span>
+        <p class="sp-sub">Find guides, codes, and tier lists by game name.</p>
       </div>
-      <p class="game-jump-empty" hidden>No matching games.</p>
-      <button type="button" class="game-jump-more" hidden aria-expanded="false" data-more-label="Show {n} more" data-less-label="Show fewer">Show more</button>
-    </nav>
-    <div class="cat-bar" id="catBar" role="group" aria-label="Filter games by category">
-      <button type="button" class="cat-chip is-active" data-cat="all" aria-pressed="true">All <span class="cat-count">13</span></button>
-      <button type="button" class="cat-chip" data-cat="rpg-action" aria-pressed="false">RPG &amp; Action <span class="cat-count">4</span></button>
-      <button type="button" class="cat-chip" data-cat="shooter-survival" aria-pressed="false">Shooter &amp; Survival <span class="cat-count">1</span></button>
-      <button type="button" class="cat-chip" data-cat="simulator-tycoon" aria-pressed="false">Simulator &amp; Collector <span class="cat-count">4</span></button>
-      <button type="button" class="cat-chip" data-cat="sports-party" aria-pressed="false">Sports &amp; Party <span class="cat-count">2</span></button>
-      <button type="button" class="cat-chip" data-cat="adventure-horror" aria-pressed="false">Adventure &amp; Horror <span class="cat-count">2</span></button>
+      <div class="portal-search" role="search">
+                                    <label class="sr-only" for="gameSearch">Search games and tips</label>
+                                    <input id="gameSearch" type="search" placeholder="Search games, codes, tiers" autocomplete="off" data-count="{shown} of {total} cards shown">
+                                    <span class="portal-search-count" id="gameSearchCount" aria-live="polite"></span>
+                                  </div>
+      <div class="sp-row sp-row--games">
+        <span class="sp-label sp-label--games"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg><span>Popular games</span></span>
+        <nav class="game-jump" aria-label="Game quick jump">
+                                              <div class="game-jump-list">
+                                                <a class="game-jump-link" href="games/99-nights-in-the-forest.html" data-category="adventure-horror" aria-label="99 Nights in the Forest — active codes 3"><span class="game-jump-name">99 Nights in the Forest</span><span class="game-jump-code">3</span></a>
+                                                <a class="game-jump-link" href="games/anime-pixel-legends.html" data-category="rpg-action" aria-label="Anime Pixel Legends — active codes 4"><span class="game-jump-name">Anime Pixel Legends</span><span class="game-jump-code">4</span></a>
+                                                <a class="game-jump-link" href="games/blade-ball.html" data-category="sports-party" aria-label="Blade Ball — active codes 15"><span class="game-jump-name">Blade Ball</span><span class="game-jump-code">15</span></a>
+                                                <a class="game-jump-link" href="games/blox-fruits.html" data-category="rpg-action" aria-label="Blox Fruits — active codes 24"><span class="game-jump-name">Blox Fruits</span><span class="game-jump-code">24</span></a>
+                                                <a class="game-jump-link" href="games/doors.html" data-category="adventure-horror" aria-label="DOORS — active codes 36"><span class="game-jump-name">DOORS</span><span class="game-jump-code">36</span></a>
+                                                <a class="game-jump-link" href="games/dress-to-impress.html" data-category="sports-party" aria-label="Dress To Impress — active codes 24"><span class="game-jump-name">Dress To Impress</span><span class="game-jump-code">24</span></a>
+                                                <a class="game-jump-link" href="games/fisch.html" data-category="simulator-tycoon" aria-label="Fisch — active codes 5"><span class="game-jump-name">Fisch</span><span class="game-jump-code">5</span></a>
+                                                <a class="game-jump-link" href="games/jujutsu-shenanigans.html" data-category="rpg-action" aria-label="Jujutsu Shenanigans — active codes 2"><span class="game-jump-name">Jujutsu Shenanigans</span><span class="game-jump-code">2</span></a>
+                                                <a class="game-jump-link" href="games/king-legacy.html" data-category="rpg-action" aria-label="King Legacy — active codes 14"><span class="game-jump-name">King Legacy</span><span class="game-jump-code">14</span></a>
+                                                <a class="game-jump-link" href="games/operation-z-day/index.html" data-category="shooter-survival" aria-label="Operation Z-Day: Zombies — active codes 7"><span class="game-jump-name">Operation Z-Day: Zombies</span><span class="game-jump-code">7</span></a>
+                                                <a class="game-jump-link" href="games/pet-simulator-99.html" data-category="simulator-tycoon" aria-label="Pet Simulator 99 — Guide"><span class="game-jump-name">Pet Simulator 99</span><span class="game-jump-code is-guide">Guide</span></a>
+                                                <a class="game-jump-link" href="games/steal-a-brainrot.html" data-category="simulator-tycoon" aria-label="Steal a Brainrot — Guide"><span class="game-jump-name">Steal a Brainrot</span><span class="game-jump-code is-guide">Guide</span></a>
+                                                <a class="game-jump-link" href="games/steal-an-egg.html" data-category="simulator-tycoon" aria-label="Steal An Egg — Guide"><span class="game-jump-name">Steal An Egg</span><span class="game-jump-code is-guide">Guide</span></a>
+                                              </div>
+                                              <p class="game-jump-empty" hidden>No matching games.</p>
+                                              <button type="button" class="game-jump-more" hidden aria-expanded="false" data-more-label="Show {n} more" data-less-label="Show fewer">Show more</button>
+                                            </nav>
+      </div>
+      <div class="sp-row sp-row--cat">
+        <span class="sp-label sp-label--cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg><span>Genres</span></span>
+        <div class="cat-bar" id="catBar" role="group" aria-label="Filter games by category">
+                                              <button type="button" class="cat-chip is-active" data-cat="all" aria-pressed="true">All <span class="cat-count">13</span></button>
+                                              <button type="button" class="cat-chip" data-cat="rpg-action" aria-pressed="false">RPG &amp; Action <span class="cat-count">4</span></button>
+                                              <button type="button" class="cat-chip" data-cat="shooter-survival" aria-pressed="false">Shooter &amp; Survival <span class="cat-count">1</span></button>
+                                              <button type="button" class="cat-chip" data-cat="simulator-tycoon" aria-pressed="false">Simulator &amp; Collector <span class="cat-count">4</span></button>
+                                              <button type="button" class="cat-chip" data-cat="sports-party" aria-pressed="false">Sports &amp; Party <span class="cat-count">2</span></button>
+                                              <button type="button" class="cat-chip" data-cat="adventure-horror" aria-pressed="false">Adventure &amp; Horror <span class="cat-count">2</span></button>
+                                            </div>
+      </div>
+      <p class="portal-empty" id="gameSearchEmpty" data-cat-empty="Nothing in {category} yet — new guides in this category are added daily at 11:00 &amp; 19:00 KST!" hidden>No match yet. Try a game name (Blox Fruits, Fisch, Dress To Impress, Steal a Brainrot) or a keyword like <code>code</code>, <code>tier</code>or <code>weapon</code>.</p>
     </div>
-    <p class="portal-empty" id="gameSearchEmpty" data-cat-empty="Nothing in {category} yet — new guides in this category are added daily at 11:00 &amp; 19:00 KST!" hidden>No match yet. Try a game name (Blox Fruits, Fisch, Dress To Impress, Steal a Brainrot) or a keyword like <code>code</code>, <code>tier</code>or <code>weapon</code>.</p>
   </section>
 
   <section class="section" id="games" aria-labelledby="games-title">
@@ -845,6 +859,27 @@
       <a class="link-card" href="contact.html"><strong>Contact &amp; Corrections</strong><span>Found an outdated code or a wrong stat? Report it through our public GitHub Issues tracker.</span><span class="link-go">Send a correction ›</span></a>
       <a class="link-card" href="gear.html"><strong>Gear &amp; Gift Cards</strong><span>Honest buying guidance for Roblox on PC and mobile, plus official Roblox Gift Cards.</span><span class="link-go">See the guide ›</span></a>
     </div>
+  </section>
+
+  <section class="section" id="howto" aria-labelledby="howto-title">
+    <h2 id="howto-title">How to use</h2>
+    <ol class="how-steps">
+      <li class="how-step">
+        <span class="how-num" aria-hidden="true">01</span>
+        <strong class="how-t">Pick a game</strong>
+        <p>Use the search bar, quick links, or genre filters above.</p>
+      </li>
+      <li class="how-step">
+        <span class="how-num" aria-hidden="true">02</span>
+        <strong class="how-t">Copy a code</strong>
+        <p>Tap <code>Copy</code> next to any verified active code.</p>
+      </li>
+      <li class="how-step">
+        <span class="how-num" aria-hidden="true">03</span>
+        <strong class="how-t">Redeem in Roblox</strong>
+        <p>Follow the menu path shown on each game's page.</p>
+      </li>
+    </ol>
   </section>
 
   <section class="section" id="faq" aria-labelledby="faq-title">

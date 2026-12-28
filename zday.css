@@ -1017,3 +1017,161 @@ html[data-theme="light"] .page-hero.has-art .breadcrumb,html[data-theme="light"]
 @media (max-width:480px){
   .qbrand{font-size:15px}
 }
+
+/* ==== SP20261228 START ==== */
+/* ==========================================================================
+   Warm search panel card (hub home #find) + 3-step How to use
+   Default (no data-theme) = dark warm charcoal; html[data-theme="light"] = cream.
+   Scoped under .search-panel so directory pages keep their existing chips.
+   ========================================================================== */
+.search-panel{
+  --sp-bg1:#1d1813; --sp-bg2:#18181b; --sp-border:#352c23;
+  --sp-title:#fff7ec; --sp-sub:#c9b8a4; --sp-label:#f3e3cf; --sp-label-icon:#e08a2e;
+  --sp-divider:rgba(255,255,255,.10);
+  --sp-input-bg:#111113; --sp-input-border:#3a3128; --sp-input-text:#f4f4f5; --sp-input-ph:#9c9186;
+  --sp-chip-bg:#221c17; --sp-chip-border:#4a3c2e; --sp-chip-text:#f4e9dc;
+  --sp-chip-hover-bg:#2a221b; --sp-chip-hover-border:#d97706;
+  --sp-code-bg:rgba(245,158,11,.14); --sp-code-text:#fbbf24;
+  --sp-active-bg:#c96b18; --sp-active-border:#c96b18; --sp-active-hover:#d97706; --sp-active-text:#ffffff;
+  --sp-active-count-bg:rgba(255,255,255,.18); --sp-active-count-border:rgba(255,255,255,.34);
+  --sp-empty-bg:rgba(255,255,255,.03); --sp-empty-border:#3a3128;
+  --sp-focus:#e08a2e; --sp-focus-ring:rgba(245,158,11,.20);
+  --sp-deco-1:rgba(245,158,11,.12); --sp-deco-2:rgba(245,158,11,.02); --sp-deco-border:rgba(245,158,11,.14);
+  --sp-fade-a:rgba(29,24,19,0); --sp-fade-b:#1d1813;
+  position:relative;margin:8px 0 0;padding:18px 20px 20px;
+  border:1px solid var(--sp-border);border-radius:16px;
+  background:linear-gradient(135deg,var(--sp-bg1) 0%,var(--sp-bg2) 100%);
+  overflow:hidden;isolation:isolate;
+}
+html[data-theme="light"] .search-panel{
+  --sp-bg1:#fff6ea; --sp-bg2:#fffaf3; --sp-border:#f0dfc8;
+  --sp-title:#2a1f14; --sp-sub:#8a6f56; --sp-label:#3b2a1a; --sp-label-icon:#d97706;
+  --sp-divider:rgba(180,120,60,.16);
+  --sp-input-bg:#ffffff; --sp-input-border:#e7d8c5; --sp-input-text:#18181b; --sp-input-ph:#a08d79;
+  --sp-chip-bg:#ffffff; --sp-chip-border:#e9d9c4; --sp-chip-text:#2f2418;
+  --sp-chip-hover-bg:#ffffff; --sp-chip-hover-border:#d97706;
+  --sp-code-bg:#fff1dd; --sp-code-text:#b45309;
+  --sp-active-bg:#c96b18; --sp-active-border:#c96b18; --sp-active-hover:#b45f12; --sp-active-text:#ffffff;
+  --sp-active-count-bg:rgba(255,255,255,.22); --sp-active-count-border:rgba(255,255,255,.38);
+  --sp-empty-bg:rgba(255,255,255,.72); --sp-empty-border:#ecdcc8;
+  --sp-focus:#d97706; --sp-focus-ring:rgba(217,119,6,.18);
+  --sp-deco-1:rgba(245,158,11,.18); --sp-deco-2:rgba(245,158,11,.06); --sp-deco-border:rgba(217,119,6,.16);
+  --sp-fade-a:rgba(255,249,241,0); --sp-fade-b:#fff9f1;
+  box-shadow:0 12px 30px rgba(180,120,50,.08);
+}
+/* very soft rotated-square accent at the top-right corner */
+.search-panel .sp-deco{position:absolute;top:-28px;right:22px;width:100px;height:100px;border-radius:20px;transform:rotate(24deg);background:linear-gradient(135deg,var(--sp-deco-1),var(--sp-deco-2));border:1px solid var(--sp-deco-border);pointer-events:none;z-index:0}
+.search-panel .sp-deco::after{content:"";position:absolute;inset:30px;border-radius:10px;border:1.5px solid var(--sp-deco-border)}
+.search-panel > *:not(.sp-deco){position:relative;z-index:1}
+/* line 1: icon + title | subtitle */
+.search-panel .sp-head{display:flex;align-items:center;flex-wrap:wrap;gap:5px 10px;margin:0 0 14px}
+.search-panel .sp-icon{display:inline-flex;align-items:center;justify-content:center;color:var(--sp-label-icon);flex:0 0 auto}
+.search-panel .sp-icon svg{display:block;width:23px;height:23px}
+.search-panel .sp-title{margin:0;font-family:var(--font-display);font-size:21px;font-weight:800;line-height:1.2;letter-spacing:-.02em;color:var(--sp-title)}
+.search-panel .sp-sep{flex:0 0 auto;width:1px;height:15px;margin:0 2px;background:var(--sp-divider)}
+.search-panel .sp-sub{margin:0;font-size:13.5px;font-weight:500;line-height:1.4;color:var(--sp-sub)}
+/* line 2: big white rounded search field */
+.search-panel .portal-search{max-width:none;margin:0}
+.search-panel .portal-search input{height:50px;padding:0 22px 0 48px;border:1px solid var(--sp-input-border);border-radius:999px;background:var(--sp-input-bg);color:var(--sp-input-text);font-size:16px;font-weight:500;box-shadow:0 1px 2px rgba(120,80,30,.05),0 6px 18px rgba(150,100,40,.06)}
+.search-panel .portal-search input::placeholder{color:var(--sp-input-ph);opacity:1}
+.search-panel .portal-search input:focus{border-color:var(--sp-focus);background:var(--sp-input-bg);box-shadow:0 0 0 4px var(--sp-focus-ring)}
+.search-panel .portal-search::before{left:19px;top:25px;width:18px;height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a1968a' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") center/contain no-repeat}
+html[data-theme="light"] .search-panel .portal-search::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238f7c66' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E")}
+html[data-theme="light"] .search-panel .portal-search input:focus{background:#ffffff;box-shadow:0 0 0 4px var(--sp-focus-ring)}
+.search-panel .portal-search-count{margin:7px 8px 0;font-size:11.5px;color:var(--sp-sub)}
+.search-panel .portal-search-count:empty{display:none}
+/* lines 3-4: label + chip rows */
+.search-panel .sp-row{display:flex;align-items:flex-start;gap:10px;min-width:0;margin:14px 0 0}
+.search-panel .sp-row--cat{padding-top:13px;border-top:1px solid var(--sp-divider)}
+.search-panel .sp-label{flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;min-height:36px;font-size:13px;font-weight:800;letter-spacing:-.01em;line-height:1.2;color:var(--sp-label);white-space:nowrap}
+.search-panel .sp-label svg{display:block;width:15px;height:15px;flex:0 0 auto;color:var(--sp-label-icon)}
+.search-panel .game-jump{flex:1 1 auto;min-width:0;margin:0}
+.search-panel .xscroll-wrap{min-width:0}
+.search-panel .sp-row--games .xscroll-wrap{flex:1 1 auto;min-width:0}
+.search-panel .sp-row--cat > .xscroll-wrap{flex:1 1 auto;min-width:0}
+.search-panel .game-jump-list{gap:4px}
+.search-panel .game-jump-link{min-height:36px;gap:5px;padding:5px 11px;background:var(--sp-chip-bg);border:1px solid var(--sp-chip-border);border-radius:999px;font-size:13px;font-weight:700;color:var(--sp-chip-text);box-shadow:0 1px 1px rgba(120,80,30,.04)}
+@media (hover:hover){.search-panel .game-jump-link:hover{background:var(--sp-chip-hover-bg);border-color:var(--sp-chip-hover-border);color:var(--sp-chip-text)}}
+.search-panel .game-jump-code{min-width:0;height:auto;padding:0;border:0;border-radius:0;background:transparent;color:var(--sp-code-text);font-size:11px;font-weight:700;opacity:.9}
+.search-panel .game-jump-code.is-guide{padding:0;font-size:10.5px}
+@media (hover:hover){.search-panel .game-jump-link:hover .game-jump-code{border-color:transparent;color:var(--sp-code-text)}}
+.search-panel .game-jump-empty{margin:6px 0 0;color:var(--sp-sub)}
+.search-panel .game-jump-more{border-color:var(--sp-chip-border);border-radius:999px;color:var(--sp-label)}
+.search-panel .cat-bar{margin:0;padding:0;gap:6px;min-width:0}
+.search-panel .cat-chip{min-height:36px;gap:6px;padding:7px 14px;background:var(--sp-chip-bg);border:1px solid var(--sp-chip-border);border-radius:999px;font-size:13.5px;font-weight:700;color:var(--sp-chip-text)}
+@media (hover:hover){.search-panel .cat-chip:hover{background:var(--sp-chip-hover-bg);border-color:var(--sp-chip-hover-border);color:var(--sp-chip-text)}}
+.search-panel .cat-count{min-width:18px;height:17px;padding:0 5px;border:0;border-radius:999px;background:transparent;color:inherit;opacity:.7;font-size:10.5px}
+.search-panel .cat-chip.is-active{background:var(--sp-active-bg);border-color:var(--sp-active-border);color:var(--sp-active-text);box-shadow:0 4px 12px rgba(201,107,24,.22)}
+@media (hover:hover){.search-panel .cat-chip.is-active:hover{background:var(--sp-active-hover);border-color:var(--sp-active-border);color:var(--sp-active-text)}}
+.search-panel .cat-chip.is-active .cat-count{background:var(--sp-active-count-bg);border:0;color:var(--sp-active-text);opacity:1}
+/* light-theme re-assertions (base light rules outrank the base panel rules) */
+html[data-theme="light"] .search-panel .cat-chip{background:var(--sp-chip-bg)}
+@media (hover:hover){html[data-theme="light"] .search-panel .cat-chip:hover{background:var(--sp-chip-hover-bg);border-color:var(--sp-chip-hover-border);color:var(--sp-chip-text)}}
+@media (hover:hover){html[data-theme="light"] .search-panel .game-jump-link:hover{background:var(--sp-chip-hover-bg);border-color:var(--sp-chip-hover-border);color:var(--sp-chip-text)}}
+html[data-theme="light"] .search-panel .cat-chip.is-active{background:var(--sp-active-bg);border-color:var(--sp-active-border);color:var(--sp-active-text)}
+@media (hover:hover){html[data-theme="light"] .search-panel .cat-chip.is-active:hover{background:var(--sp-active-hover);border-color:var(--sp-active-border);color:var(--sp-active-text)}}
+html[data-theme="light"] .search-panel .cat-chip.is-active .cat-count{background:var(--sp-active-count-bg);border-color:transparent;color:var(--sp-active-text)}
+.search-panel .portal-empty{margin:12px 0 0;padding:13px;border:1px dashed var(--sp-chip-border);border-radius:12px;background:var(--sp-empty-bg);color:var(--sp-sub);font-size:14px}
+html[data-theme="light"] .search-panel .portal-empty{background:var(--sp-empty-bg);border-color:var(--sp-empty-border)}
+
+/* ---------- 3-step How to use (right above FAQ) ---------- */
+.how-steps{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:760px){.how-steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
+.how-step{display:grid;grid-template-columns:auto 1fr;column-gap:12px;row-gap:2px;align-items:start;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.how-num{grid-row:1 / span 2;display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:34px;padding:0 8px;border:1px solid var(--accent-line);border-radius:9px;background:var(--accent-bg);font-family:var(--font-mono);font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--accent);font-variant-numeric:tabular-nums}
+.how-t{font-family:var(--font-display);font-size:16px;font-weight:800;letter-spacing:-.01em;line-height:1.35;color:var(--text)}
+.how-step p{margin:0;font-size:14px;line-height:1.55;color:var(--muted)}
+.how-step code{font-family:var(--font-mono);font-size:12.5px;font-weight:700;color:var(--accent);background:var(--accent-bg);border:1px solid var(--accent-line);border-radius:5px;padding:1px 5px}
+@media (max-width:720px){
+  .how-step{padding:12px 13px}
+  .how-num{min-width:34px;height:32px}
+  .how-t{font-size:15.5px}
+  .how-step p{font-size:13.5px}
+}
+
+/* ---------- Search panel desktop/tablet: genre chips wrap instead of hiding off-screen ---------- */
+@media (min-width:721px){
+  .search-panel .cat-bar{flex-wrap:wrap;overflow-x:visible;row-gap:6px}
+}
+
+/* ---------- Search panel tablet (721-900px): label above chips so they get the full row ---------- */
+@media (min-width:721px) and (max-width:900px){
+  .search-panel .sp-row{flex-wrap:wrap;gap:6px}
+  .search-panel .sp-label{flex:1 1 100%;min-height:0}
+  .search-panel .game-jump{flex:1 1 100%}
+  .search-panel .sp-row--cat > .xscroll-wrap{flex:1 1 100%}
+}
+
+/* ---------- Search panel mobile (<=720px) ---------- */
+@media (max-width:720px){
+  .search-panel{padding:15px 14px 16px;border-radius:14px}
+  .search-panel .sp-deco{top:-26px;right:12px;width:84px;height:84px;border-radius:16px}
+  .search-panel .sp-deco::after{inset:24px;border-radius:8px}
+  .search-panel .sp-head{gap:4px 8px;margin-bottom:11px}
+  .search-panel .sp-icon svg{width:20px;height:20px}
+  .search-panel .sp-title{font-size:18.5px}
+  .search-panel .sp-sep{display:none}
+  .search-panel .sp-sub{font-size:12.5px}
+  .search-panel .portal-search input{height:48px;padding:0 16px 0 44px;font-size:16px}
+  .search-panel .portal-search::before{left:16px;top:24px;width:17px;height:17px}
+  .search-panel .portal-search-count{margin:6px 8px 0}
+  .search-panel .sp-row{gap:8px;margin-top:12px}
+  .search-panel .sp-row--cat{padding-top:11px}
+  .search-panel .sp-label{min-height:36px;font-size:12.5px;gap:4px}
+  .search-panel .sp-label svg{width:14px;height:14px}
+  .search-panel .game-jump-list{gap:4px}
+  .search-panel .game-jump-link{min-height:36px;gap:5px;padding:5px 11px;font-size:13px}
+  .search-panel .game-jump-code{font-size:10.5px}
+  .search-panel .game-jump-code.is-guide{font-size:10px}
+  .search-panel .game-jump-more{min-height:36px}
+  .search-panel .cat-bar{gap:6px;margin:0;padding:0}
+  .search-panel .cat-chip{min-height:38px;padding:7px 13px;font-size:13px}
+  .search-panel .cat-count{min-width:18px;height:18px;font-size:10.5px}
+  .search-panel .portal-empty{padding:12px;font-size:13.5px}
+  /* edge fades match the cream / charcoal panel instead of the page background */
+  .search-panel .xfade{background:linear-gradient(to right,var(--sp-fade-a),var(--sp-fade-b))}
+  html[data-theme="light"] .search-panel .xfade{background:linear-gradient(to right,var(--sp-fade-a),var(--sp-fade-b))}
+  .search-panel .xscroll-wrap--cat > .xfade{right:0;width:42px}
+  .search-panel .xscroll-wrap--jump > .xfade{right:0;width:32px}
+}
+/* ==== SP20261228 END ==== */

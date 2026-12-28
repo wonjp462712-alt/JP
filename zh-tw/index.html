@@ -34,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('rgi_theme');document.documentElement.dataset.theme=(t==='dark')?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
-<link rel="stylesheet" href="../zday.css?v=20261228m">
+<link rel="stylesheet" href="../zday.css?v=20261228s">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Roblox 遊戲資訊">
 <meta property="og:title" content="Roblox 遊戲資訊 — Roblox 代碼、強度表與攻略（2026 年 12 月）">
@@ -234,30 +234,44 @@
 </header>
 <main class="wrap" id="main">
   <section class="section" id="find" aria-labelledby="find-title">
-    <h2 id="find-title" class="sr-only">搜尋遊戲與攻略</h2>
-    <div class="portal-search" role="search">
-      <label class="sr-only" for="gameSearch">搜尋遊戲與攻略</label>
-      <input id="gameSearch" type="search" placeholder="搜尋遊戲、代碼、強度表" autocomplete="off" data-count="顯示 {shown} / {total} 張卡片">
-      <span class="portal-search-count" id="gameSearchCount" aria-live="polite"></span>
-    </div>
-    <nav class="game-jump" aria-label="遊戲快速連結">
-      <div class="game-jump-list">
-        <a class="game-jump-link" href="games/anime-pixel-legends.html" data-category="rpg-action" aria-label="Anime Pixel Legends — 有效代碼 4"><span class="game-jump-name">Anime Pixel Legends</span><span class="game-jump-code">4</span></a>
-        <a class="game-jump-link" href="games/blox-fruits.html" data-category="rpg-action" aria-label="Blox Fruits — 有效代碼 24"><span class="game-jump-name">Blox Fruits</span><span class="game-jump-code">24</span></a>
-        <a class="game-jump-link" href="games/operation-z-day/index.html" data-category="shooter-survival" aria-label="Operation Z-Day: Zombies — 有效代碼 7"><span class="game-jump-name">Operation Z-Day: Zombies</span><span class="game-jump-code">7</span></a>
+    <div class="search-panel">
+      <span class="sp-deco" aria-hidden="true"></span>
+      <div class="sp-head">
+        <span class="sp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258A4 4 0 0 0 17.32 5z"/></svg></span>
+        <h2 id="find-title" class="sp-title">搜尋遊戲</h2>
+        <span class="sp-sep" aria-hidden="true"></span>
+        <p class="sp-sub">用遊戲名稱尋找攻略、代碼與強度表。</p>
       </div>
-      <p class="game-jump-empty" hidden>沒有符合的遊戲。</p>
-      <button type="button" class="game-jump-more" hidden aria-expanded="false" data-more-label="顯示另外 {n} 款" data-less-label="收合">顯示更多</button>
-    </nav>
-    <div class="cat-bar" id="catBar" role="group" aria-label="依分類篩選遊戲">
-      <button type="button" class="cat-chip is-active" data-cat="all" aria-pressed="true">全部 <span class="cat-count">3</span></button>
-      <button type="button" class="cat-chip" data-cat="rpg-action" aria-pressed="false">RPG · 動作 <span class="cat-count">2</span></button>
-      <button type="button" class="cat-chip" data-cat="shooter-survival" aria-pressed="false">射擊 · 生存 <span class="cat-count">1</span></button>
-      <button type="button" class="cat-chip" data-cat="simulator-tycoon" aria-pressed="false">模擬 · 收集 <span class="cat-count">0</span></button>
-      <button type="button" class="cat-chip" data-cat="sports-party" aria-pressed="false">運動 · 派對 <span class="cat-count">0</span></button>
-      <button type="button" class="cat-chip" data-cat="adventure-horror" aria-pressed="false">冒險 · 恐怖 <span class="cat-count">0</span></button>
+      <div class="portal-search" role="search">
+                                    <label class="sr-only" for="gameSearch">搜尋遊戲與攻略</label>
+                                    <input id="gameSearch" type="search" placeholder="搜尋遊戲、代碼、強度表" autocomplete="off" data-count="顯示 {shown} / {total} 張卡片">
+                                    <span class="portal-search-count" id="gameSearchCount" aria-live="polite"></span>
+                                  </div>
+      <div class="sp-row sp-row--games">
+        <span class="sp-label sp-label--games"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg><span>熱門遊戲關鍵字</span></span>
+        <nav class="game-jump" aria-label="遊戲快速連結">
+                                              <div class="game-jump-list">
+                                                <a class="game-jump-link" href="games/anime-pixel-legends.html" data-category="rpg-action" aria-label="Anime Pixel Legends — 有效代碼 4"><span class="game-jump-name">Anime Pixel Legends</span><span class="game-jump-code">4</span></a>
+                                                <a class="game-jump-link" href="games/blox-fruits.html" data-category="rpg-action" aria-label="Blox Fruits — 有效代碼 24"><span class="game-jump-name">Blox Fruits</span><span class="game-jump-code">24</span></a>
+                                                <a class="game-jump-link" href="games/operation-z-day/index.html" data-category="shooter-survival" aria-label="Operation Z-Day: Zombies — 有效代碼 7"><span class="game-jump-name">Operation Z-Day: Zombies</span><span class="game-jump-code">7</span></a>
+                                              </div>
+                                              <p class="game-jump-empty" hidden>沒有符合的遊戲。</p>
+                                              <button type="button" class="game-jump-more" hidden aria-expanded="false" data-more-label="顯示另外 {n} 款" data-less-label="收合">顯示更多</button>
+                                            </nav>
+      </div>
+      <div class="sp-row sp-row--cat">
+        <span class="sp-label sp-label--cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg><span>遊戲類型</span></span>
+        <div class="cat-bar" id="catBar" role="group" aria-label="依分類篩選遊戲">
+                                              <button type="button" class="cat-chip is-active" data-cat="all" aria-pressed="true">全部 <span class="cat-count">3</span></button>
+                                              <button type="button" class="cat-chip" data-cat="rpg-action" aria-pressed="false">RPG · 動作 <span class="cat-count">2</span></button>
+                                              <button type="button" class="cat-chip" data-cat="shooter-survival" aria-pressed="false">射擊 · 生存 <span class="cat-count">1</span></button>
+                                              <button type="button" class="cat-chip" data-cat="simulator-tycoon" aria-pressed="false">模擬 · 收集 <span class="cat-count">0</span></button>
+                                              <button type="button" class="cat-chip" data-cat="sports-party" aria-pressed="false">運動 · 派對 <span class="cat-count">0</span></button>
+                                              <button type="button" class="cat-chip" data-cat="adventure-horror" aria-pressed="false">冒險 · 恐怖 <span class="cat-count">0</span></button>
+                                            </div>
+      </div>
+      <p class="portal-empty" id="gameSearchEmpty" data-cat-empty="目前還沒有 {category} 的指南 — 此分類的新指南每天 KST 11:00 與 19:00 新增。" hidden>沒有結果。請以遊戲名稱（Blox Fruits、Anime Pixel Legends、Operation Z-Day）或關鍵字搜尋，例如： <code>代碼</code>, <code>強度表</code>, <code>武器</code>，然後再試一次。</p>
     </div>
-    <p class="portal-empty" id="gameSearchEmpty" data-cat-empty="目前還沒有 {category} 的指南 — 此分類的新指南每天 KST 11:00 與 19:00 新增。" hidden>沒有結果。請以遊戲名稱（Blox Fruits、Anime Pixel Legends、Operation Z-Day）或關鍵字搜尋，例如： <code>代碼</code>, <code>強度表</code>, <code>武器</code>，然後再試一次。</p>
   </section>
 
   <section class="section" id="games" aria-labelledby="games-title">
