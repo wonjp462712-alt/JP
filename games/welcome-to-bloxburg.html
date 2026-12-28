@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('rgi_theme');document.documentElement.dataset.theme=(t==='dark')?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
-<link rel="stylesheet" href="../zday.css?v=20261228u">
+<link rel="stylesheet" href="../zday.css?v=20261229n">
 
 <!-- Open Graph -->
 <meta property="og:type" content="article">
@@ -260,15 +260,24 @@
 <nav class="quicknav" aria-label="Main navigation">
   <div class="quicknav-inner">
     <a class="qbrand" href="../index.html">ROBLOX GAME <span>INFO</span></a>
-    <div class="qlinks">
-      <a href="../index.html">Home</a>
-      <a class="active" aria-current="true" href="index.html">Games</a>
-      <a href="../index.html#genre-rpg-action">RPG &amp; Action</a>
-      <a href="../index.html#genre-shooter-survival">FPS &amp; Shooter</a>
-      <a href="../index.html#genre-simulator-tycoon">Simulator</a>
-      <a href="../index.html#genre-sports-party">Sports &amp; Party</a>
-      <a href="../about.html">About</a>
-      <a class="qcta" href="#codes">Codes</a>
+    <button type="button" class="qmenu-btn" data-qmenu-toggle aria-controls="qnav-menu" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu"><svg class="qmenu-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="qmenu-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="qlinks" id="qnav-menu">
+      <a class="qnav-link" href="../index.html">Home</a>
+      <div class="qgenre">
+        <a class="qgenre-link" href="index.html" aria-current="true">Games</a>
+        <button type="button" class="qgenre-btn" aria-expanded="false" aria-controls="qgenre-menu" aria-label="Show game genres"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <ul class="qgenre-menu" id="qgenre-menu" aria-label="Game genres">
+          <li><a href="../index.html#genre-rpg-action">RPG &amp; Action</a></li>
+          <li><a href="../index.html#genre-shooter-survival">FPS &amp; Shooter</a></li>
+          <li><a href="../index.html#genre-simulator-tycoon">Simulator</a></li>
+          <li><a href="../index.html#genre-sports-party">Sports &amp; Party</a></li>
+          <li><a href="../index.html#genre-adventure-horror">Adventure &amp; Horror</a></li>
+        </ul>
+      </div>
+      <a class="qnav-link" href="#codes">Codes</a>
+      <a class="qnav-link" href="#tips">Guides</a>
+      <a class="qnav-link" href="../about.html">About</a>
+      <a class="qnav-link" href="../contact.html">Contact</a>
     </div>
     <div class="qnav-actions">
       <label class="lang-switch" data-lang-switch><select class="lang-select" data-lang-select aria-label="Language"><option value="welcome-to-bloxburg.html" data-lang="en" lang="en" selected>English</option><option value="../ko/games/welcome-to-bloxburg.html" data-lang="ko" lang="ko">한국어</option><option value="../es/games/index.html" data-lang="es" lang="es">Español</option><option value="../pt/games/index.html" data-lang="pt" lang="pt-BR">Português</option><option value="../ja/games/index.html" data-lang="ja" lang="ja">日本語</option><option value="../de/games/index.html" data-lang="de" lang="de">Deutsch</option><option value="../fr/games/index.html" data-lang="fr" lang="fr">Français</option><option value="../pl/games/index.html" data-lang="pl" lang="pl">Polski</option><option value="../zh-tw/games/index.html" data-lang="zh-tw" lang="zh-Hant">繁體中文</option></select></label>
@@ -746,7 +755,7 @@
 <script>
 (function () {
   "use strict";
-  if (!document.querySelector(".qlinks")) return;
+  /* scroll-edge fade hints (game jump list, category chips) */
   function hint(el, fade) {
     function upd() {
       var max = el.scrollWidth - el.clientWidth;
@@ -756,9 +765,6 @@
     el.addEventListener("scroll", upd, { passive: true });
     window.addEventListener("resize", upd);
     window.addEventListener("load", upd);
-    if (window.MutationObserver) {
-      try { new MutationObserver(upd).observe(el, { attributes: true, attributeFilter: ["hidden"], childList: true, subtree: true }); } catch (e) {}
-    }
     upd();
     return upd;
   }
@@ -775,9 +781,136 @@
     w.appendChild(f);
     hint(el, f);
   }
-  wrap(".qlinks", "xscroll-wrap--nav");
   wrap(".game-jump-list", "xscroll-wrap--jump");
   wrap(".cat-bar", "xscroll-wrap--cat");
+
+  /* ---------- Top navigation: mobile drawer + Games genre dropdown ---------- */
+  var nav = document.querySelector(".quicknav");
+  if (!nav) return;
+  var mq = window.matchMedia ? window.matchMedia("(max-width: 768px)") : null;
+  function isMobile() { return mq ? mq.matches : window.innerWidth <= 768; }
+
+  var genre = nav.querySelector(".qgenre");
+  var gbtn = genre ? genre.querySelector(".qgenre-btn") : null;
+  var gmenu = genre ? genre.querySelector(".qgenre-menu") : null;
+  var hoverOpenedAt = 0;
+
+  function genreOpen() { return !!(gbtn && gbtn.getAttribute("aria-expanded") === "true"); }
+  function setGenre(open) {
+    if (!genre || !gbtn) return;
+    genre.classList.toggle("is-open", open);
+    gbtn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+
+  var toggle = nav.querySelector("[data-qmenu-toggle]");
+  var panel = nav.querySelector(".qlinks");
+  var backdrop = null;
+  var openLabel = "Open menu";
+  var closeLabel = "Open menu";
+
+  function drawerOpen() { return !!(toggle && toggle.getAttribute("aria-expanded") === "true"); }
+  function setDrawer(open) {
+    if (!toggle) return;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.setAttribute("aria-label", open ? closeLabel : openLabel);
+    document.body.classList.toggle("qnav-open", open);
+    if (backdrop) backdrop.classList.toggle("is-open", open);
+  }
+  function closeDrawer(returnFocus) {
+    if (!drawerOpen()) return;
+    setDrawer(false);
+    if (returnFocus && toggle) toggle.focus();
+  }
+  function openDrawer() {
+    if (!panel) return;
+    setDrawer(true);
+    window.setTimeout(function () {
+      if (!drawerOpen() || !isMobile()) return;
+      var first = panel.querySelector("a[href], button:not([disabled])");
+      if (first) first.focus();
+    }, 40);
+  }
+
+  if (toggle && panel) {
+    if (!panel.id) panel.id = "qnav-menu";
+    backdrop = document.createElement("div");
+    backdrop.className = "qnav-backdrop";
+    backdrop.setAttribute("data-qmenu-close", "");
+    document.body.appendChild(backdrop);
+    openLabel = toggle.getAttribute("data-label-open") || toggle.getAttribute("aria-label") || "Open menu";
+    closeLabel = toggle.getAttribute("data-label-close") || openLabel;
+    toggle.addEventListener("click", function () {
+      if (drawerOpen()) closeDrawer(true);
+      else openDrawer();
+    });
+    backdrop.addEventListener("click", function () { closeDrawer(true); });
+    panel.addEventListener("click", function (e) {
+      var a = e.target && e.target.closest ? e.target.closest("a") : null;
+      if (a && isMobile()) closeDrawer(false);
+    });
+  }
+
+  if (genre && gbtn && gmenu) {
+    var hoverTimer = null;
+    gbtn.addEventListener("click", function (e) {
+      e.preventDefault();
+      if (genreOpen()) {
+        if (Date.now() - hoverOpenedAt < 500) return;
+        setGenre(false);
+      } else {
+        setGenre(true);
+      }
+    });
+    genre.addEventListener("mouseenter", function () {
+      if (isMobile() || !window.matchMedia || !window.matchMedia("(hover: hover)").matches) return;
+      clearTimeout(hoverTimer);
+      if (!genreOpen()) { setGenre(true); hoverOpenedAt = Date.now(); }
+    });
+    genre.addEventListener("mouseleave", function () {
+      if (isMobile()) return;
+      clearTimeout(hoverTimer);
+      hoverTimer = setTimeout(function () { setGenre(false); }, 160);
+    });
+    gbtn.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowDown") {
+        e.preventDefault();
+        setGenre(true);
+        var first = gmenu.querySelector("a");
+        if (first) first.focus();
+      }
+    });
+    genre.addEventListener("focusout", function (e) {
+      var next = e.relatedTarget;
+      if (genreOpen() && next && !genre.contains(next)) setGenre(false);
+    });
+    document.addEventListener("click", function (e) {
+      if (genreOpen() && !genre.contains(e.target)) setGenre(false);
+    });
+  }
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" || e.key === "Esc") {
+      if (genreOpen()) { setGenre(false); if (gbtn) gbtn.focus(); return; }
+      if (drawerOpen()) { closeDrawer(true); }
+      return;
+    }
+    if (e.key === "Tab" && drawerOpen() && isMobile() && panel && toggle) {
+      var f = [toggle].concat(Array.prototype.slice.call(panel.querySelectorAll("a[href], button:not([disabled])")));
+      var idx = f.indexOf(document.activeElement);
+      if (idx === -1) return;
+      if (e.shiftKey && idx === 0) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && idx === f.length - 1) { e.preventDefault(); f[0].focus(); }
+    }
+  });
+
+  function resetForWide() {
+    if (!isMobile()) {
+      if (drawerOpen()) closeDrawer(false);
+      if (genreOpen()) setGenre(false);
+    }
+  }
+  if (mq && mq.addEventListener) mq.addEventListener("change", resetForWide);
+  window.addEventListener("resize", resetForWide);
 })();
 </script>
 </body>
