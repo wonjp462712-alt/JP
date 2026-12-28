@@ -326,21 +326,51 @@
   </url>
   <url>
     <loc>https://rblxgameinfo.com/about.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://rblxgameinfo.com/privacy.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://rblxgameinfo.com/contact.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://rblxgameinfo.com/terms.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://rblxgameinfo.com/ko/about.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://rblxgameinfo.com/ko/privacy.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://rblxgameinfo.com/ko/contact.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://rblxgameinfo.com/ko/terms.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://rblxgameinfo.com/gear.html</loc>

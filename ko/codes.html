@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('rgi_theme');document.documentElement.dataset.theme=(t==='dark')?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
-<link rel="stylesheet" href="../zday.css?v=20261228t">
+<link rel="stylesheet" href="../zday.css?v=20261228u">
 </head>
 <body id="top">
 <main class="wrap" id="main">
@@ -46,15 +46,14 @@
   try { if (navigator.languages && navigator.languages.length) prefs = Array.prototype.slice.call(navigator.languages); } catch (e) {}
   if (navigator.language) prefs.push(navigator.language);
   var MSG = {
-    en: { q: "Prefer to view this page in English?", cta: "View in English", close: "Close" },
-    ko: { q: "\uc774 \ud398\uc774\uc9c0\ub97c \ud55c\uad6d\uc5b4\ub85c \ubcf4\uc2dc\uaca0\uc5b4\uc694?", cta: "\ud55c\uad6d\uc5b4\ub85c \ubcf4\uae30", close: "\ub2eb\uae30" },
-    es: { q: "\u00bfPrefieres ver esta p\u00e1gina en Espa\u00f1ol?", cta: "Ver en Espa\u00f1ol", close: "Cerrar" },
-    pt: { q: "Prefere ver esta p\u00e1gina em Portugu\u00eas?", cta: "Ver em Portugu\u00eas", close: "Fechar" },
-    ja: { q: "\u3053\u306e\u30da\u30fc\u30b8\u3092\u65e5\u672c\u8a9e\u3067\u898b\u307e\u3059\u304b\uff1f", cta: "\u65e5\u672c\u8a9e\u3067\u898b\u308b", close: "\u9589\u3058\u308b" },
-    de: { q: "Diese Seite lieber auf Deutsch lesen?", cta: "Auf Deutsch ansehen", close: "Schlie\u00dfen" },
-    fr: { q: "Pr\u00e9f\u00e9rez-vous voir cette page en fran\u00e7ais ?", cta: "Voir en fran\u00e7ais", close: "Fermer" },
-    pl: { q: "Wolisz zobaczy\u0107 t\u0119 stron\u0119 po polsku?", cta: "Zobacz po polsku", close: "Zamknij" },
-    zh: { q: "\u60f3\u7528\u7e41\u9ad4\u4e2d\u6587\u6aa2\u8996\u9019\u500b\u9801\u9762\u55ce\uff1f", cta: "\u4ee5\u7e41\u9ad4\u4e2d\u6587\u6aa2\u8996", close: "\u95dc\u9589" }
+    en: { q: "이 페이지를 영어로 보시겠어요?", cta: "영어로 보기", close: "닫기" },
+    es: { q: "이 페이지를 스페인어로 보시겠어요?", cta: "스페인어로 보기", close: "닫기" },
+    pt: { q: "이 페이지를 포르투갈어로 보시겠어요?", cta: "포르투갈어로 보기", close: "닫기" },
+    ja: { q: "이 페이지를 일본어로 보시겠어요?", cta: "일본어로 보기", close: "닫기" },
+    de: { q: "이 페이지를 독일어로 보시겠어요?", cta: "독일어로 보기", close: "닫기" },
+    fr: { q: "이 페이지를 프랑스어로 보시겠어요?", cta: "프랑스어로 보기", close: "닫기" },
+    pl: { q: "이 페이지를 폴란드어로 보시겠어요?", cta: "폴란드어로 보기", close: "닫기" },
+    zh: { q: "이 페이지를 중국어(번체)로 보시겠어요?", cta: "중국어로 보기", close: "닫기" }
   };
   var want = "";
   for (var i = 0; i < prefs.length; i++) {
