@@ -669,46 +669,26 @@ a.details-btn{text-decoration:none;display:inline-block}
 .rail-tip{position:fixed;left:0;top:0;z-index:130;transform:translateY(-50%);padding:7px 11px;border-radius:6px;background:#1c1c20;border:1px solid var(--line-strong);color:#fff;font-family:var(--font-body);font-size:13px;font-weight:700;line-height:1.2;white-space:nowrap;box-shadow:0 12px 28px rgba(0,0,0,.55);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .12s,visibility .12s}
 .rail-tip.is-show{opacity:1;visibility:visible}
 
-/* ---------- Cinematic hero showcase (home) ---------- */
-.hero-stage{position:relative;border-bottom:1px solid var(--line);background:#0e0e10;overflow:hidden}
-.hero-slider{position:relative;height:clamp(480px,44vw,570px);overflow:hidden}
-.hero-slide{position:absolute;inset:0;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .65s ease,visibility .65s}
-.hero-slide.is-active{opacity:1;visibility:visible;pointer-events:auto}
-.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
-.hero-slide.is-active .hero-bg{animation:heroDrift 9s ease-out both}
-@keyframes heroDrift{from{transform:scale(1.08);transform-origin:72% 50%}to{transform:scale(1);transform-origin:72% 50%}}
-.hero-shade{position:absolute;inset:0;pointer-events:none;background:
-  linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.93) 24%,rgba(17,17,19,.74) 46%,rgba(17,17,19,.26) 70%,rgba(17,17,19,.34) 100%),
-  linear-gradient(0deg,rgba(17,17,19,.96) 0%,rgba(17,17,19,.42) 24%,rgba(17,17,19,0) 50%),
-  linear-gradient(180deg,rgba(17,17,19,.72) 0%,rgba(17,17,19,0) 20%)}
-.hero-slide--bright .hero-shade{background:
-  linear-gradient(90deg,rgba(17,17,19,.98) 0%,rgba(17,17,19,.95) 30%,rgba(17,17,19,.85) 52%,rgba(17,17,19,.54) 76%,rgba(17,17,19,.5) 100%),
-  linear-gradient(0deg,rgba(17,17,19,.96) 0%,rgba(17,17,19,.45) 26%,rgba(17,17,19,0) 52%),
-  linear-gradient(180deg,rgba(17,17,19,.76) 0%,rgba(17,17,19,0) 22%)}
-.hero-slide-inner{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-bottom:76px;text-align:left}
-.hero-kicker{display:flex;align-items:center;gap:12px;margin:0 0 18px}
-.hero-game-ico{width:56px;height:56px;border-radius:8px;object-fit:cover;display:block;border:2px solid rgba(255,255,255,.85);box-shadow:0 12px 28px rgba(0,0,0,.55);background:#18181b;flex:0 0 auto}
-.hero-pill{display:inline-flex;align-items:center;gap:8px;padding:5px 10px;border-radius:3px;background:rgba(17,17,19,.78);border:1px solid rgba(255,255,255,.2);font-family:var(--font-mono);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#e4e4e7;line-height:1.35}
-.hero-pill::before{content:"";width:6px;height:6px;border-radius:1px;background:var(--accent);flex:0 0 auto}
-.hero-title{margin:0 0 12px;font-family:var(--font-display);font-weight:700;font-size:clamp(34px,4.5vw,58px);line-height:1.04;letter-spacing:-.03em;color:#fff;max-width:16ch;text-shadow:0 2px 12px rgba(0,0,0,.55)}
-html[lang="ko"] .hero-title,html[lang="ko"] .hero-tagline{word-break:keep-all;overflow-wrap:break-word}
-.hero-tagline{margin:0 0 24px;font-size:17px;line-height:1.55;color:#e4e4e7;max-width:620px;text-shadow:0 1px 10px rgba(0,0,0,.6)}
-.hero-slide .hero-actions{margin:0;gap:10px}
-.btn.hero-ghost{background:rgba(24,24,27,.66);border:1px solid rgba(255,255,255,.24);color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.btn.hero-ghost:hover{background:rgba(30,30,34,.92);border-color:rgba(255,255,255,.42);color:#fff}
-.hero-thumbs{position:absolute;z-index:6;right:max(20px,calc((100% - var(--wrap)) / 2 + 20px));bottom:22px;display:flex;gap:10px}
-.hero-thumb{position:relative;display:block;width:126px;aspect-ratio:16/9;padding:0;border:2px solid transparent;border-radius:6px;overflow:hidden;background:#141417;cursor:pointer;-webkit-appearance:none;appearance:none;opacity:.66;filter:saturate(.75);transition:opacity .18s,border-color .18s,transform .18s,filter .18s,box-shadow .18s;flex:0 0 auto}
-.hero-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.hero-thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(17,17,19,.88) 0%,rgba(17,17,19,.06) 58%);pointer-events:none}
-.hero-thumb-label{position:absolute;left:7px;right:7px;bottom:4px;z-index:2;display:block;font-family:var(--font-display);font-size:10.5px;font-weight:800;letter-spacing:-.01em;line-height:1.3;color:#fff;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hero-thumb:hover{opacity:.92;filter:none;transform:translateY(-2px)}
-.hero-thumb.is-active{opacity:1;filter:none;border-color:#f4f4f5;box-shadow:none}
-.hero-thumb:focus-visible{outline:3px solid rgba(245,158,11,.8);outline-offset:2px}
-.hero-strip{position:relative;z-index:3;background:#111113;border-top:1px solid var(--line)}
-.hero-strip-inner{max-width:var(--wrap);margin:0 auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap}
-.hero-strip .top-stats{margin:0}
-.hero-strip .hero-meta{margin:0}
-@media (min-width:721px) and (max-width:1023px){.hero-thumb{width:96px}}
+/* ---------- Portal masthead + game quick-jump index (home) ---------- */
+.portal-masthead{position:relative;border-bottom:1px solid var(--line);background:#0e0e10}
+.masthead-inner{max-width:var(--wrap);margin:0 auto;padding:20px 20px 16px}
+.masthead-title{margin:0 0 6px;font-family:var(--font-display);font-weight:700;font-size:clamp(26px,3.4vw,38px);line-height:1.08;letter-spacing:-.025em;color:#fff}
+.masthead-lede{margin:0 0 10px;color:var(--body);font-size:15px;line-height:1.5;max-width:74ch}
+.masthead-meta{margin:0;font-family:var(--font-mono);font-size:11.5px;font-weight:500;line-height:1.5;letter-spacing:.02em;color:var(--dim)}
+html[lang="ko"] .masthead-title,html[lang="ko"] .masthead-lede{word-break:keep-all;overflow-wrap:break-word}
+/* Clickable index of every published game title: hairline square chips, flex-wrap for 100+ games */
+.game-jump{margin:14px 0 0}
+.game-jump-list{display:flex;flex-wrap:wrap;gap:6px}
+.game-jump-link{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:6px 11px;background:var(--surface);border:1px solid var(--line-strong);border-radius:4px;font-family:var(--font-body);font-size:13.5px;font-weight:700;line-height:1.25;letter-spacing:-.005em;color:var(--text);text-decoration:none;box-shadow:none;transition:background .15s,border-color .15s,color .15s,transform .1s}
+.game-jump-link:hover{background:var(--surface-hover);border-color:var(--accent-line);color:#fff}
+.game-jump-link:active{transform:scale(.97)}
+.game-jump-name{white-space:nowrap}
+.game-jump-code{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:18px;padding:0 5px;border:1px solid var(--line);border-radius:2px;font-family:var(--font-mono);font-size:10.5px;font-weight:600;line-height:1;color:var(--dim);font-variant-numeric:tabular-nums}
+.game-jump-code.is-guide{padding:0 6px;font-family:var(--font-body);font-size:10.5px;font-weight:600;letter-spacing:0;white-space:nowrap}
+.game-jump-link:hover .game-jump-code{border-color:var(--line-strong);color:var(--accent-hover)}
+.game-jump-empty{margin:8px 0 0;font-size:13px;color:var(--dim)}
+.game-jump-more{margin:8px 0 0;appearance:none;-webkit-appearance:none;background:transparent;border:1px solid var(--line-strong);border-radius:4px;padding:6px 11px;font-family:var(--font-mono);font-size:11.5px;font-weight:600;color:var(--muted);cursor:pointer;transition:border-color .15s,color .15s}
+.game-jump-more:hover{border-color:var(--accent-line);color:var(--accent-hover)}
 
 /* ---------- Cover-art page heroes (game pages) ---------- */
 .page-hero.has-art,.hero.has-art{background-color:#121214;background-size:cover;background-position:center 32%;background-repeat:no-repeat;background-clip:padding-box}
@@ -718,23 +698,18 @@ html[lang="ko"] .hero-title,html[lang="ko"] .hero-tagline{word-break:keep-all;ov
 .page-hero.art-apl,.hero.art-apl{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/anime-pixel-legends-banner.jpg")}
 .page-hero.art-zday,.hero.art-zday{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.8) 56%,rgba(17,17,19,.42) 100%),linear-gradient(180deg,rgba(17,17,19,.3) 0%,rgba(17,17,19,.86) 100%),url("assets/operation-z-day-banner.jpg")}
 
-/* ---------- Hero showcase mobile (<=720px) ---------- */
+/* ---------- Masthead + quick-jump mobile (<=720px) ---------- */
 @media (max-width:720px){
-  .hero-slider{height:auto;overflow:hidden}
-  .hero-slide{position:absolute;inset:0}
-  .hero-slide.is-active{position:relative;inset:auto}
-  .hero-slide-inner{padding:24px 14px 98px;height:auto;justify-content:flex-start}
-  .hero-kicker{gap:10px;margin-bottom:12px}
-  .hero-game-ico{width:44px;height:44px;border-radius:8px}
-  .hero-pill{font-size:10px;padding:5px 10px;letter-spacing:.05em}
-  .hero-title{font-size:clamp(28px,7.6vw,36px);line-height:1.06;margin-bottom:10px;max-width:14ch}
-  .hero-tagline{font-size:14.5px;line-height:1.55;margin-bottom:16px;max-width:none}
-  .hero-slide .hero-actions{gap:8px;width:100%}
-  .hero-thumbs{left:14px;right:14px;bottom:12px;gap:8px}
-  .hero-thumb{flex:1 1 0;width:auto;max-width:112px}
-  .hero-thumb-label{font-size:9px;left:4px;right:4px;bottom:2px}
-  .hero-strip-inner{padding:11px 14px;gap:8px}
-  .hero-strip .hero-meta{font-size:12px}
+  .masthead-inner{padding:16px 14px 12px}
+  .masthead-title{font-size:clamp(24px,6.6vw,30px);margin-bottom:5px}
+  .masthead-lede{font-size:14px;line-height:1.5;margin-bottom:8px}
+  .masthead-meta{font-size:10.5px;letter-spacing:.01em}
+  .portal-search input{font-size:16px}
+  .game-jump{margin:10px 0 0}
+  .game-jump-list{gap:5px}
+  .game-jump-link{min-height:36px;gap:6px;padding:5px 9px;font-size:13px}
+  .game-jump-code{min-width:18px;height:17px;padding:0 4px;font-size:10px}
+  .game-jump-code.is-guide{padding:0 5px;font-size:10px}
   .page-hero.has-art,.hero.has-art{background-position:center 36%}
 }
 
