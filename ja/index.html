@@ -33,6 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('rgi_theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
 <link rel="stylesheet" href="../zday.css?v=20261228q">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ロブロックス ゲーム情報">
@@ -203,6 +204,7 @@
   </nav>
   <span class="rail-spacer" aria-hidden="true"></span>
   <details class="rail-lang-menu"><summary class="rail-lang" aria-label="言語" data-tip="言語 · 日本語"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18z"/></svg></summary><ul class="lang-list"><li><a href="../index.html" hreflang="en" lang="en">English<span class="lang-code">EN</span></a></li><li><a href="../ko/index.html" hreflang="ko" lang="ko">한국어<span class="lang-code">KO</span></a></li><li><a href="../es/index.html" hreflang="es" lang="es">Español<span class="lang-code">ES</span></a></li><li><a href="../pt/index.html" hreflang="pt-BR" lang="pt-BR">Português<span class="lang-code">PT</span></a></li><li><a href="index.html" hreflang="ja" lang="ja" aria-current="true">日本語<span class="lang-code">JA</span></a></li><li><a href="../de/index.html" hreflang="de" lang="de">Deutsch<span class="lang-code">DE</span></a></li><li><a href="../fr/index.html" hreflang="fr" lang="fr">Français<span class="lang-code">FR</span></a></li><li><a href="../pl/index.html" hreflang="pl" lang="pl">Polski<span class="lang-code">PL</span></a></li><li><a href="../zh-tw/index.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文<span class="lang-code">ZH</span></a></li></ul></details>
+  <button type="button" class="theme-toggle rail-theme" data-theme-toggle aria-label="ライトモードに切り替え" title="ライトモードに切り替え" data-label-in-dark="ライトモードに切り替え" data-label-in-light="ダークモードに切り替え"><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
 </aside>
 <nav class="quicknav" aria-label="メインメニュー">
   <div class="quicknav-inner">
@@ -217,6 +219,7 @@
       <a href="../about.html">サイトについて</a>
       <a class="qcta" href="#codes">コード</a>
       <label class="lang-switch" data-lang-switch><select class="lang-select" data-lang-select aria-label="言語"><option value="../index.html" data-lang="en" lang="en">English</option><option value="../ko/index.html" data-lang="ko" lang="ko">한국어</option><option value="../es/index.html" data-lang="es" lang="es">Español</option><option value="../pt/index.html" data-lang="pt" lang="pt-BR">Português</option><option value="index.html" data-lang="ja" lang="ja" selected>日本語</option><option value="../de/index.html" data-lang="de" lang="de">Deutsch</option><option value="../fr/index.html" data-lang="fr" lang="fr">Français</option><option value="../pl/index.html" data-lang="pl" lang="pl">Polski</option><option value="../zh-tw/index.html" data-lang="zh-tw" lang="zh-Hant">繁體中文</option></select></label>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="ライトモードに切り替え" title="ライトモードに切り替え" data-label-in-dark="ライトモードに切り替え" data-label-in-light="ダークモードに切り替え"><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
     </div>
   </div>
 </nav>
@@ -781,6 +784,32 @@
   });
   rail.addEventListener("scroll", hide, { passive: true });
   window.addEventListener("resize", hide);
+})();
+</script>
+<script>
+(function () {
+  "use strict";
+  var root = document.documentElement;
+  var KEY = "rgi_theme";
+  var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-theme-toggle]"));
+  var meta = document.querySelector('meta[name="theme-color"]');
+  function current() { return root.dataset.theme === "light" ? "light" : "dark"; }
+  function sync() {
+    var theme = current();
+    buttons.forEach(function (btn) {
+      var label = theme === "light" ? btn.getAttribute("data-label-in-light") : btn.getAttribute("data-label-in-dark");
+      if (label) { btn.setAttribute("aria-label", label); btn.setAttribute("title", label); }
+    });
+    if (meta) meta.setAttribute("content", theme === "light" ? "#fafafa" : "#111113");
+  }
+  function toggle() {
+    var next = current() === "light" ? "dark" : "light";
+    root.dataset.theme = next;
+    try { localStorage.setItem(KEY, next); } catch (e) {}
+    sync();
+  }
+  buttons.forEach(function (btn) { btn.addEventListener("click", toggle); });
+  sync();
 })();
 </script>
 </body>
