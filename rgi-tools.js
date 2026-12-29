@@ -4,6 +4,7 @@
  * 2) Recently viewed games (localStorage "rgi_recent", newest first, max 5)
  * 3) Share / copy link
  * 4) Add to Home screen banner + instructions sheet
+ * 5) Used-code ticks next to each code (localStorage "rgi_used_codes")
  * No accounts, no server, no cookies, no service worker. Everything stays in this browser.
  */
 (function () {
@@ -28,15 +29,15 @@
     return "en";
   }
   var STR = {
-    en: { copied: "Link copied", copyFail: "Couldn’t copy the link. Long-press the address bar to copy it.", remove: "Remove {name} from favorites" },
-    ko: { copied: "링크를 복사했어요", copyFail: "링크를 복사하지 못했어요. 주소창을 길게 눌러 복사해 주세요.", remove: "{name} 즐겨찾기에서 빼기" },
-    es: { copied: "¡Enlace copiado!", copyFail: "No se pudo copiar el enlace. Mantén pulsada la barra de direcciones para copiarlo.", remove: "Quitar {name} de favoritos" },
-    pt: { copied: "Link copiado!", copyFail: "Não foi possível copiar o link. Toque e segure a barra de endereço para copiar.", remove: "Remover {name} dos favoritos" },
-    ja: { copied: "リンクをコピーしました", copyFail: "リンクをコピーできませんでした。アドレスバーを長押ししてコピーしてください。", remove: "{name} をお気に入りから外す" },
-    de: { copied: "Link kopiert", copyFail: "Der Link konnte nicht kopiert werden. Adressleiste lange drücken und kopieren.", remove: "{name} aus Favoriten entfernen" },
-    fr: { copied: "Lien copié", copyFail: "Impossible de copier le lien. Appuyez longuement sur la barre d’adresse pour le copier.", remove: "Retirer {name} des favoris" },
-    pl: { copied: "Skopiowano link", copyFail: "Nie udało się skopiować linku. Przytrzymaj pasek adresu, aby go skopiować.", remove: "Usuń {name} z ulubionych" },
-    "zh-tw": { copied: "已複製連結", copyFail: "無法複製連結，請長按網址列手動複製。", remove: "從最愛移除 {name}" }
+    en: { copied: "Link copied", copyFail: "Couldn’t copy the link. Long-press the address bar to copy it.", remove: "Remove {name} from favorites", used: "Used", usedAria: "Mark {code} as used" },
+    ko: { copied: "링크를 복사했어요", copyFail: "링크를 복사하지 못했어요. 주소창을 길게 눌러 복사해 주세요.", remove: "{name} 즐겨찾기에서 빼기", used: "사용함", usedAria: "{code} 코드를 사용함으로 표시" },
+    es: { copied: "¡Enlace copiado!", copyFail: "No se pudo copiar el enlace. Mantén pulsada la barra de direcciones para copiarlo.", remove: "Quitar {name} de favoritos", used: "Usado", usedAria: "Marcar {code} como usado" },
+    pt: { copied: "Link copiado!", copyFail: "Não foi possível copiar o link. Toque e segure a barra de endereço para copiar.", remove: "Remover {name} dos favoritos", used: "Usado", usedAria: "Marcar {code} como usado" },
+    ja: { copied: "リンクをコピーしました", copyFail: "リンクをコピーできませんでした。アドレスバーを長押ししてコピーしてください。", remove: "{name} をお気に入りから外す", used: "使用済み", usedAria: "{code} を使用済みにする" },
+    de: { copied: "Link kopiert", copyFail: "Der Link konnte nicht kopiert werden. Adressleiste lange drücken und kopieren.", remove: "{name} aus Favoriten entfernen", used: "Verwendet", usedAria: "{code} als verwendet markieren" },
+    fr: { copied: "Lien copié", copyFail: "Impossible de copier le lien. Appuyez longuement sur la barre d’adresse pour le copier.", remove: "Retirer {name} des favoris", used: "Utilisé", usedAria: "Marquer {code} comme utilisé" },
+    pl: { copied: "Skopiowano link", copyFail: "Nie udało się skopiować linku. Przytrzymaj pasek adresu, aby go skopiować.", remove: "Usuń {name} z ulubionych", used: "Użyty", usedAria: "Oznacz {code} jako użyty" },
+    "zh-tw": { copied: "已複製連結", copyFail: "無法複製連結，請長按網址列手動複製。", remove: "從最愛移除 {name}", used: "已使用", usedAria: "將 {code} 標記為已使用" }
   };
   var L = STR[langKey()] || STR.en;
 
@@ -295,12 +296,106 @@
     });
   }
 
+  /* ---------- used-code ticks (game code tables, localStorage "rgi_used_codes") ---------- */
+  var USED_KEY = "rgi_used_codes";
+  var USED_MAX = 4000;
+  var USED_CODE_MAX = 60;
+  var USED_TICK = "\u2610";   /* ☐ */
+  var USED_CHECK = "\u2713";  /* ✓ */
+  function trimStr(v) { return String(v == null ? "" : v).replace(/^\s+|\s+$/g, ""); }
+  function readUsed() {
+    var out = {};
+    try {
+      var raw = window.localStorage.getItem(USED_KEY);
+      if (!raw) return out;
+      var v = JSON.parse(raw);
+      if (!v || typeof v !== "object" || typeof v.length === "number") return out;
+      var keys = Object.keys(v), n = 0;
+      for (var i = 0; i < keys.length && n < USED_MAX; i++) {
+        var k = keys[i];
+        if (k === "__proto__" || k.length < 4 || k.length > 120 || k.indexOf("::") < 1) continue;
+        if (v[k]) { out[k] = 1; n++; }
+      }
+    } catch (e) { /* ignore */ }
+    return out;
+  }
+  function writeUsed(map) {
+    try { window.localStorage.setItem(USED_KEY, JSON.stringify(map)); return true; } catch (e) { return false; }
+  }
+  function countUsed(map) {
+    var n = 0;
+    for (var k in map) if (Object.prototype.hasOwnProperty.call(map, k)) n++;
+    return n;
+  }
+  function usedRowSlug(row) {
+    var g = row && row.closest ? row.closest("[data-game]") : null;
+    if (g) return g.getAttribute("data-game") || "";
+    var fav = document.querySelector("[data-fav-toggle][data-slug]");
+    if (fav) return fav.getAttribute("data-slug") || "";
+    var p = window.location.pathname || "";
+    if (/\/games\/operation-z-day\//.test(p)) return "operation-z-day";
+    var m = p.match(/\/games\/([a-z0-9][a-z0-9-]*)\.html$/);
+    return m ? m[1] : "";
+  }
+  function syncUsed() {
+    var map = readUsed();
+    var btns = document.querySelectorAll("[data-used-toggle]");
+    for (var i = 0; i < btns.length; i++) {
+      var b = btns[i];
+      var key = b.getAttribute("data-used-key") || "";
+      var on = Object.prototype.hasOwnProperty.call(map, key);
+      b.classList.toggle("is-used", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      b.textContent = (on ? USED_CHECK : USED_TICK) + " " + L.used;
+      var row = b.closest ? b.closest("tr.code-row, li.cg-row") : null;
+      if (row) row.classList.toggle("is-used", on);
+    }
+  }
+  function toggleUsed(btn) {
+    var key = btn.getAttribute("data-used-key") || "";
+    if (!key) return;
+    var map = readUsed();
+    if (Object.prototype.hasOwnProperty.call(map, key)) delete map[key];
+    else if (countUsed(map) < USED_MAX) map[key] = 1;
+    writeUsed(map);
+    syncUsed();
+  }
+  function initUsed() {
+    var copies = document.querySelectorAll("tr.code-row [data-copy], li.cg-row [data-copy]");
+    for (var i = 0; i < copies.length; i++) {
+      var copy = copies[i];
+      var row = copy.closest ? copy.closest("tr.code-row, li.cg-row") : null;
+      if (!row) continue;
+      /* rows that already have their own redeemed tick (EN Operation Z-Day) keep that one */
+      if (row.querySelector("[data-code-used], [data-used-toggle]")) continue;
+      var code = trimStr(copy.getAttribute("data-copy"));
+      if (!code || code.length > USED_CODE_MAX) continue;
+      var slug = usedRowSlug(row);
+      if (!slug || !SLUG_RE.test(slug)) continue;
+      var aria = L.usedAria.replace("{code}", code);
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "used-btn";
+      btn.setAttribute("data-used-toggle", "");
+      btn.setAttribute("data-used-key", slug + "::" + code);
+      btn.setAttribute("aria-pressed", "false");
+      btn.setAttribute("aria-label", aria);
+      btn.setAttribute("title", aria);
+      copy.parentNode.insertBefore(btn, copy.nextSibling);
+      var cell = copy.closest ? copy.closest("td") : null;
+      if (cell) cell.classList.add("has-used");
+    }
+    syncUsed();
+  }
+
   /* ---------- global click delegation ---------- */
   document.addEventListener("click", function (e) {
     var t = e.target;
     if (!t || !t.closest) return;
     var fav = t.closest("[data-fav-toggle]");
     if (fav) { toggleFavorite(fav); return; }
+    var used = t.closest("[data-used-toggle]");
+    if (used) { toggleUsed(used); return; }
     var share = t.closest("[data-share]");
     if (share) { onShareClick(share); return; }
     var copy = t.closest("[data-copy-link]");
@@ -341,12 +436,14 @@
       syncFavButtons();
       renderStrip();
     }
+    if (!e || e.key === USED_KEY || e.key === null) syncUsed();
   });
 
   /* ---------- boot ---------- */
   recordRecent();
   syncFavButtons();
   renderStrip();
+  initUsed();
   var strip = document.querySelector("[data-rgi-personal]");
   if (strip) strip.addEventListener("click", onStripClick);
   initInstall();
