@@ -1368,6 +1368,10 @@ html[data-theme="light"] .warn-box{border-color:rgba(185,28,28,.4)}
 .page-hero.art-100-murderer,.hero.art-100-murderer{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/100-murderer-banner.jpg")}
 .page-hero.art-siren-invasion,.hero.art-siren-invasion{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/siren-invasion-banner.jpg")}
 /* ==== BATCH19 END ==== */
+/* ==== BATCH21 20261229: art heroes (102 games) ==== */
+.page-hero.art-the-last-train,.hero.art-the-last-train{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/the-last-train-banner.jpg")}
+.page-hero.art-build-an-ai,.hero.art-build-an-ai{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/build-an-ai-banner.jpg")}
+/* ==== BATCH21 END ==== */
 /* ==== BATCH20 20261229: art heroes (100 games) ==== */
 .page-hero.art-opencraft,.hero.art-opencraft{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/opencraft-banner.jpg")}
 .page-hero.art-one-tap,.hero.art-one-tap{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/one-tap-banner.jpg")}
@@ -1475,6 +1479,8 @@ html[data-theme="light"] .page-hero.art-100-murderer,html[data-theme="light"] .h
 html[data-theme="light"] .page-hero.art-siren-invasion,html[data-theme="light"] .hero.art-siren-invasion{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/siren-invasion-banner.jpg")}
 html[data-theme="light"] .page-hero.art-opencraft,html[data-theme="light"] .hero.art-opencraft{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/opencraft-banner.jpg")}
 html[data-theme="light"] .page-hero.art-one-tap,html[data-theme="light"] .hero.art-one-tap{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/one-tap-banner.jpg")}
+html[data-theme="light"] .page-hero.art-the-last-train,html[data-theme="light"] .hero.art-the-last-train{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/the-last-train-banner.jpg")}
+html[data-theme="light"] .page-hero.art-build-an-ai,html[data-theme="light"] .hero.art-build-an-ai{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/build-an-ai-banner.jpg")}
 /* ==== LIGHT THEME ART FIX END ==== */
 
 /* ==== NAV20261229 START ==== */
