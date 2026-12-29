@@ -2078,3 +2078,13 @@ html[data-theme="light"] .exp-select{background-image:url("data:image/svg+xml,%3
   .fv-table .copy-btn{margin-left:6px}
 }
 /* ==== GIFTFREE20261230 END ==== */
+
+/* ==== DEEPGUIDE20261230 START ==== */
+/* Blox Fruits fruit tier list rows: D badge plus flex-wrapped fruit chips */
+.tier-badge.D{background:rgba(148,163,184,.10);color:var(--tier-c);border-color:rgba(148,163,184,.26)}
+.tier-chips{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 18px}
+.tier-chips .rec-pill{display:inline-block;cursor:default}
+.tier-group .tier-chips{padding:10px 12px;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--surface)}
+html[data-theme="light"] .tier-chips .rec-pill{background:#ffffff;border-color:var(--line-strong);color:var(--body)}
+html[data-theme="light"] .tier-chips .rec-pill.top{background:rgba(251,191,36,.14);border-color:rgba(180,83,9,.4);color:#92400e}
+/* ==== DEEPGUIDE20261230 END ==== */
