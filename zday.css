@@ -2088,3 +2088,74 @@ html[data-theme="light"] .exp-select{background-image:url("data:image/svg+xml,%3
 html[data-theme="light"] .tier-chips .rec-pill{background:#ffffff;border-color:var(--line-strong);color:var(--body)}
 html[data-theme="light"] .tier-chips .rec-pill.top{background:rgba(251,191,36,.14);border-color:rgba(180,83,9,.4);color:#92400e}
 /* ==== DEEPGUIDE20261230 END ==== */
+
+/* ==== UPDATEHUB20261230 START ==== */
+/* 11-card practical-guide strip (2026-12-30): 1 col phones, 2 cols + full-width last card on tablets,
+   4 + 4 + 3 on desktop (12-col grid, so no empty cell) */
+@media (min-width:640px) and (max-width:1199.98px){
+  .guide-strip.guide-strip-11{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .guide-strip.guide-strip-11 > .link-card:last-child{grid-column:span 2}
+}
+@media (min-width:1200px){
+  .guide-strip.guide-strip-11{grid-template-columns:repeat(12,minmax(0,1fr))}
+  .guide-strip.guide-strip-11 > .link-card{grid-column:span 3;padding:14px}
+  .guide-strip.guide-strip-11 > .link-card:nth-child(9),
+  .guide-strip.guide-strip-11 > .link-card:nth-child(10),
+  .guide-strip.guide-strip-11 > .link-card:nth-child(11){grid-column:span 4}
+  .guide-strip.guide-strip-11 .link-card strong{font-size:15.5px;line-height:1.3}
+  .guide-strip.guide-strip-11 .link-card span{font-size:12.5px;line-height:1.5}
+}
+/* update schedule & event countdown hub (EN/KO) */
+.us-toolbar{display:flex;flex-direction:column;gap:12px;margin:0 0 4px}
+.us-search{max-width:none;margin:0}
+.us-chips{display:flex;flex-wrap:wrap;gap:8px}
+.us-chip .cat-count{font-family:var(--font-mono);font-size:11.5px;font-weight:700;padding:0 6px;border-radius:3px;border:1px solid var(--line-strong);color:var(--body);line-height:1.6}
+.us-tzbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.us-tzlabel{font-family:var(--font-mono);font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--dim)}
+.us-tzchip{min-height:38px;padding:6px 12px;font-size:13px}
+.us-tznow{font-size:13px;color:var(--muted);line-height:1.5}
+.us-result{margin:2px 0 0;font-size:13.5px;color:var(--muted)}
+.us-legend{display:grid;grid-template-columns:1fr;gap:10px;margin:0 0 14px}
+@media (min-width:640px){.us-legend{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1180px){.us-legend{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.us-legend-item{display:flex;flex-direction:column;gap:6px;align-items:flex-start;min-width:0;padding:13px 14px;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--surface)}
+.us-legend-item p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.6;overflow-wrap:anywhere}
+.us-badge{display:inline-flex;align-items:center;flex:0 0 auto;padding:2px 8px;border-radius:3px;border:1px solid var(--line-strong);font-family:var(--font-mono);font-size:11px;font-weight:700;letter-spacing:.02em;line-height:1.55;white-space:nowrap}
+.us-badge.official{color:#6ee7b7;border-color:rgba(52,211,153,.48);background:rgba(16,185,129,.12)}
+.us-badge.recurring{color:#93c5fd;border-color:rgba(96,165,250,.48);background:rgba(59,130,246,.12)}
+.us-badge.estimate{color:#fcd34d;border-color:rgba(251,191,36,.48);background:rgba(245,158,11,.12)}
+.us-badge.tba{color:#cbd5e1;border-color:var(--line-strong);background:rgba(148,163,184,.14)}
+html[data-theme="light"] .us-chip.is-active .cat-count{color:#7c2d12}
+html[data-theme="light"] .us-badge.official{color:#065f46;border-color:rgba(5,150,105,.42);background:rgba(16,185,129,.1)}
+html[data-theme="light"] .us-badge.recurring{color:#1e40af;border-color:rgba(37,99,235,.42);background:rgba(59,130,246,.1)}
+html[data-theme="light"] .us-badge.estimate{color:#92400e;border-color:rgba(180,83,9,.42);background:rgba(245,158,11,.1)}
+html[data-theme="light"] .us-badge.tba{color:#3f3f46;border-color:var(--line-strong);background:rgba(100,116,139,.1)}
+.us-grid{display:grid;grid-template-columns:1fr;gap:12px;align-items:stretch}
+@media (min-width:720px){.us-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1180px){.us-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.us-card{display:flex;flex-direction:column;gap:7px;min-width:0;padding:15px 16px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow-sm)}
+.us-card[hidden]{display:none!important}
+.us-card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+.us-game{display:inline-flex;align-items:center;gap:8px;min-width:0;font-family:var(--font-display);font-weight:800;font-size:15.5px;color:var(--text);text-decoration:none;line-height:1.3;overflow-wrap:anywhere}
+.us-game:hover{color:var(--accent);text-decoration:underline}
+.us-ico{width:26px;height:26px;border-radius:6px;object-fit:cover;flex:0 0 auto;box-shadow:0 0 0 1px var(--line-strong)}
+.us-title{margin:0;font-size:17px;font-weight:800;line-height:1.35;color:var(--text);letter-spacing:-.01em;overflow-wrap:anywhere}
+.us-when{margin:0;font-size:14.5px;color:var(--body);line-height:1.5}
+.us-whenlabel{display:inline-block;margin-right:5px;font-family:var(--font-mono);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.us-t{font-weight:700;color:var(--text)}
+.us-utc{margin:0;font-family:var(--font-mono);font-size:11.5px;color:var(--muted);line-height:1.5}
+body.us-tz-utc .us-utc{display:none}
+.us-count{margin:2px 0 0}
+.us-cd{display:inline-flex;align-items:center;min-height:34px;padding:4px 11px;border-radius:5px;border:1px solid var(--accent-line);background:var(--accent-bg);color:var(--accent-hover);font-family:var(--font-mono);font-size:15px;font-weight:700;line-height:1.35;overflow-wrap:anywhere}
+.us-cd.is-soon{border-color:rgba(248,113,113,.55);background:var(--coral-bg);color:#fca5a5}
+html[data-theme="light"] .us-cd.is-soon{color:var(--coral)}
+.us-cd.is-past{border-color:var(--line-strong);background:var(--surface-2);color:var(--muted)}
+.us-pattern{margin:0;font-size:13.5px;color:var(--body);line-height:1.55;overflow-wrap:anywhere}
+.us-note{margin:0;font-size:13.5px;color:var(--muted);line-height:1.6;overflow-wrap:anywhere}
+.us-empty{margin:14px 0 0}
+@media (max-width:720px){
+  .us-card{padding:13px 14px}
+  .us-title{font-size:16px}
+  .us-cd{font-size:14px}
+}
+/* ==== UPDATEHUB20261230 END ==== */
