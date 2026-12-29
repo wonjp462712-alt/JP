@@ -1729,6 +1729,20 @@ html[data-theme="light"] .page-hero.has-art .hero-tools .btn.is-fav,html[data-th
   .rank-row:hover .rank-go,.rank-note a:hover,.rank-more-link:hover{text-decoration:underline}
   .rank-more>summary:hover{border-color:var(--accent-line)}
 }
+.rank-delta-note{margin:-4px 0 12px;font-size:12px;line-height:1.5;color:var(--dim)}
+.rank-delta{flex:0 0 auto;display:inline-block;min-width:62px;text-align:center;padding:1px 6px;border-radius:3px;background:var(--surface-2);color:var(--muted);font-family:var(--font-mono);font-size:11.5px;font-weight:700;line-height:1.45;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rank-delta[data-dir="up"]{color:#4ade80;background:rgba(74,222,128,.13)}
+.rank-delta[data-dir="down"]{color:var(--coral);background:var(--coral-bg)}
+.rank-delta[data-dir="new"]{color:var(--accent);background:var(--accent-bg);letter-spacing:.04em}
+html[data-theme="light"] .rank-delta[data-dir="up"]{color:#166534;background:rgba(22,101,52,.08)}
+@media (max-width:560px){
+  .rank-row{display:grid;grid-template-columns:22px minmax(0,1fr) auto auto;column-gap:7px;row-gap:2px}
+  .rank-no{grid-column:1;grid-row:1;flex-basis:auto}
+  .rank-name{grid-column:2;grid-row:1}
+  .rank-play{grid-column:3;grid-row:1}
+  .rank-go{grid-column:4;grid-row:1}
+  .rank-delta{grid-column:2 / -1;grid-row:2;justify-self:start;min-width:0;font-size:11px;padding:0 5px}
+}
 @media (max-width:480px){
   .section.rank-sec{padding:22px 0 10px}
   .rank-head{gap:3px 10px}
@@ -1981,5 +1995,18 @@ html[data-theme="light"] .calc-msg.is-error{border-color:rgba(185,28,28,.4)}
 }
 @media (min-width:1040px){
   .guide-strip.guide-strip-6{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+/* 7-card practical-guide strip (2026-12-29): 1 col phones, 2 cols tablets with the last card full width, 3 + 2 + 2 on desktop */
+@media (min-width:640px) and (max-width:1039.98px){
+  .guide-strip.guide-strip-7{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .guide-strip.guide-strip-7 > .link-card:last-child{grid-column:span 2}
+}
+@media (min-width:1040px){
+  .guide-strip.guide-strip-7{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .guide-strip.guide-strip-7 > .link-card{grid-column:span 2}
+  .guide-strip.guide-strip-7 > .link-card:nth-child(4),
+  .guide-strip.guide-strip-7 > .link-card:nth-child(5),
+  .guide-strip.guide-strip-7 > .link-card:nth-child(6),
+  .guide-strip.guide-strip-7 > .link-card:nth-child(7){grid-column:span 3}
 }
 /* ==== CALC20261229 END ==== */
