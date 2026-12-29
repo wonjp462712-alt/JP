@@ -1675,3 +1675,52 @@ html[data-theme="light"] .page-hero.has-art .hero-tools .btn.is-fav,html[data-th
   .rgi-install-text span{font-size:12px}
 }
 /* ==== TOOLS20261229 END ==== */
+
+/* ==== RANK20261229 START ==== */
+/* Live snapshot sections: #trending (swipe chips) + #ranking (1-10, details 11+) and hub brief */
+.section.rank-sec{padding:26px 0 12px}
+.rank-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;margin-bottom:8px}
+.rank-head h2{margin:0;font-size:clamp(20px,2.6vw,26px)}
+.rank-note{margin:0;font-family:var(--font-mono);font-size:11.5px;line-height:1.5;color:var(--dim)}
+.rank-note a{color:var(--accent);font-weight:700}
+.rank-lede{margin:0 0 12px;color:var(--muted);font-size:14px;line-height:1.55}
+.rank-more-link{font-size:13px;font-weight:700;color:var(--accent);white-space:nowrap}
+.trend-rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding:2px 0 10px;scrollbar-width:thin}
+.trend-chip{flex:0 0 auto;width:200px;scroll-snap-align:start;display:flex;align-items:center;gap:10px;padding:9px 11px 9px 9px;background:var(--surface);border:1px solid var(--line);border-radius:6px;color:var(--text);text-decoration:none;min-height:62px;min-width:0}
+.trend-ico{width:44px;height:44px;border-radius:8px;object-fit:cover;flex:0 0 auto;display:block;background:var(--surface-3)}
+.trend-body{display:flex;flex-direction:column;min-width:0;gap:1px}
+.trend-badge{font-size:10.5px;font-weight:700;color:var(--accent);letter-spacing:.02em;line-height:1.3;white-space:nowrap}
+.trend-name{font-size:13.5px;font-weight:700;color:var(--text);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:128px}
+.trend-play{font-family:var(--font-mono);font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap}
+.rank-list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:6px;background:var(--surface);overflow:hidden}
+.rank-row{display:flex;align-items:center;gap:10px;padding:8px 12px;font-size:14px;line-height:1.35;border-top:1px solid var(--line);min-width:0}
+.rank-row:first-child{border-top:0}
+.rank-no{flex:0 0 26px;text-align:right;font-family:var(--font-mono);font-size:12.5px;font-weight:700;color:var(--dim);font-variant-numeric:tabular-nums}
+.rank-list--top .rank-row:nth-child(-n+3) .rank-no{color:var(--accent)}
+.rank-name{flex:1 1 auto;min-width:0;color:var(--text);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rank-play{flex:0 0 auto;font-family:var(--font-mono);font-size:12.5px;font-weight:600;color:var(--body);font-variant-numeric:tabular-nums}
+.rank-go{flex:0 0 auto;font-size:12px;font-weight:700;color:var(--accent);white-space:nowrap;text-decoration:none}
+.rank-more{margin-top:10px}
+.rank-more>summary{cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:8px 12px;border:1px solid var(--line-strong);border-radius:6px;background:var(--surface-2);color:var(--text);font-weight:700;font-size:13.5px;list-style:none}
+.rank-more>summary::-webkit-details-marker{display:none}
+.rank-more>summary::after{content:"\25BE";font-size:11px;color:var(--muted)}
+.rank-more[open]>summary::after{content:"\25B4"}
+.rank-more-count{font-family:var(--font-mono);font-size:11.5px;font-weight:500;color:var(--dim)}
+.rank-more .rank-list{margin-top:8px}
+@media (hover:hover){
+  .trend-chip:hover{border-color:var(--accent-line);color:var(--text)}
+  .rank-go:hover,.rank-note a:hover,.rank-more-link:hover{text-decoration:underline}
+  .rank-more>summary:hover{border-color:var(--accent-line)}
+}
+@media (max-width:480px){
+  .section.rank-sec{padding:22px 0 10px}
+  .rank-head{gap:3px 10px}
+  .rank-row{gap:7px;padding:7px 9px;font-size:13.5px}
+  .rank-no{flex-basis:22px;font-size:12px}
+  .rank-play{font-size:11.5px}
+  .rank-go{font-size:11.5px}
+  .trend-chip{width:182px;padding:8px 10px 8px 8px;gap:8px}
+  .trend-ico{width:40px;height:40px}
+  .trend-name{max-width:118px}
+}
+/* ==== RANK20261229 END ==== */
