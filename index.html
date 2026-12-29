@@ -33,11 +33,13 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://rblxgameinfo.com/zh-tw/index.html">
 <link rel="alternate" hreflang="x-default" href="https://rblxgameinfo.com/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('rgi_theme');document.documentElement.dataset.theme=(t==='dark')?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
-<link rel="stylesheet" href="zday.css?v=20261229n">
+<link rel="stylesheet" href="zday.css?v=20261229r">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Roblox Game Info">
 <meta property="og:title" content="Roblox Game Info — Roblox Codes, Tier Lists &amp; Tips (December 2026)">
@@ -785,6 +787,7 @@
   ]
 }
 </script>
+<script src="/rgi-tools.js?v=20261229r" defer></script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -1075,6 +1078,16 @@
       </div>
       <p class="portal-empty" id="gameSearchEmpty" data-cat-empty="Nothing in {category} yet — new guides in this category are added daily at 11:00 &amp; 19:00 KST!" hidden>No match yet. Try a game name (Blox Fruits, Fisch, Dress To Impress, Steal a Brainrot) or a keyword like <code>code</code>, <code>tier</code>or <code>weapon</code>.</p>
     </div>
+    <section class="rgi-mine" id="my-games" data-rgi-personal hidden aria-label="My game shortcuts">
+      <div class="rgi-mine-row" data-rgi-favs-row hidden>
+        <span class="rgi-mine-label" id="rgi-favs-label">My favorites</span>
+        <div class="rgi-chips" data-rgi-favs></div>
+      </div>
+      <div class="rgi-mine-row" data-rgi-recent-row hidden>
+        <span class="rgi-mine-label" id="rgi-recent-label">Recently viewed</span>
+        <div class="rgi-chips" data-rgi-recent></div>
+      </div>
+    </section>
   </section>
 
   <section class="section" id="games" aria-labelledby="games-title">
@@ -5533,6 +5546,27 @@
       </article>
     </div>
   </section>
+  <aside class="rgi-install" data-rgi-install hidden aria-label="Add to Home screen">
+    <div class="rgi-install-inner">
+      <img class="rgi-install-icon" src="/assets/icon-192.png" alt="" width="36" height="36" loading="lazy">
+      <div class="rgi-install-text">
+        <strong>Add to Home screen</strong>
+        <span>Open it like an app and check new codes in one tap.</span>
+      </div>
+      <button type="button" class="btn sm rgi-install-go" data-rgi-install-go>Add</button>
+      <button type="button" class="rgi-install-close" data-rgi-install-dismiss aria-label="Close">×</button>
+    </div>
+  </aside>
+  <div class="rgi-install-modal" data-rgi-install-modal hidden>
+    <div class="rgi-install-sheet" role="dialog" aria-modal="true" aria-labelledby="rgi-install-title">
+      <button type="button" class="rgi-sheet-close" data-rgi-install-close aria-label="Close">×</button>
+      <h2 class="rgi-install-title" id="rgi-install-title">Add to Home screen</h2>
+      <p class="rgi-install-step" data-install-step="ios">iPhone / iPad (Safari): tap the <b>Share</b> button, then choose <b>“Add to Home Screen”</b>.</p>
+      <p class="rgi-install-step" data-install-step="android">Android Chrome: open the <b>⋮</b> menu at the top right, then choose <b>“Add to Home screen”</b>.</p>
+      <p class="rgi-install-step" data-install-step="other">Desktop browser: click the install icon in the address bar, or choose <b>“Install app”</b> from the menu.</p>
+      <div class="rgi-install-actions"><button type="button" class="btn sm" data-rgi-install-close>Close</button></div>
+    </div>
+  </div>
 </main>
 <footer class="site-footer">
   <div class="footer-inner">

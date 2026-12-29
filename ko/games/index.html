@@ -33,11 +33,13 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://rblxgameinfo.com/zh-tw/games/index.html">
 <link rel="alternate" hreflang="x-default" href="https://rblxgameinfo.com/games/index.html">
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('rgi_theme');document.documentElement.dataset.theme=(t==='dark')?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
-<link rel="stylesheet" href="../../zday.css?v=20261229n">
+<link rel="stylesheet" href="../../zday.css?v=20261229r">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="로블록스 게임 정보">
 <meta property="og:title" content="로블록스 게임 공략 모음 — 코드·티어표·팁 | 로블록스 게임 정보">
@@ -769,6 +771,7 @@
   ]
 }
 </script>
+<script src="/rgi-tools.js?v=20261229r" defer></script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">본문으로 건너뛰기</a>
@@ -951,6 +954,16 @@
       <button type="button" class="cat-chip" data-cat="adventure-horror" aria-pressed="false">어드벤처 · 공포 <span class="cat-count">29</span></button>
     </div>
     <p class="portal-empty" id="gameSearchEmpty" data-cat-empty="아직 {category} 공략이 없어요 — 이 카테고리의 새 공략은 매일 11:00 · 19:00 (KST)에 추가됩니다!" hidden>검색 결과가 없어요. 게임 이름(Blox Fruits, Fisch, Dress To Impress, Steal a Brainrot)이나 <code>코드</code>, <code>티어표</code>, <code>무기</code>같은 키워드로 다시 찾아보세요.</p>
+    <section class="rgi-mine" id="my-games" data-rgi-personal hidden aria-label="내 게임 바로가기">
+      <div class="rgi-mine-row" data-rgi-favs-row hidden>
+        <span class="rgi-mine-label" id="rgi-favs-label">내 즐겨찾기</span>
+        <div class="rgi-chips" data-rgi-favs></div>
+      </div>
+      <div class="rgi-mine-row" data-rgi-recent-row hidden>
+        <span class="rgi-mine-label" id="rgi-recent-label">최근 본 게임</span>
+        <div class="rgi-chips" data-rgi-recent></div>
+      </div>
+    </section>
   </section>
 
   <section class="section" id="guides" aria-labelledby="guides-title">

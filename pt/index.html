@@ -33,11 +33,13 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://rblxgameinfo.com/zh-tw/index.html">
 <link rel="alternate" hreflang="x-default" href="https://rblxgameinfo.com/">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('rgi_theme');document.documentElement.dataset.theme=(t==='dark')?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
-<link rel="stylesheet" href="../zday.css?v=20261229n">
+<link rel="stylesheet" href="../zday.css?v=20261229r">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Info de Jogos Roblox">
 <meta property="og:title" content="Info de Jogos Roblox — Códigos, tier lists e dicas de Roblox (Dezembro de 2026)">
@@ -183,6 +185,7 @@
     }
   ]
 }</script>
+<script src="/rgi-tools.js?v=20261229r" defer></script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">Pular para o conteúdo</a>
@@ -376,6 +379,16 @@
       </div>
       <p class="portal-empty" id="gameSearchEmpty" data-cat-empty="Ainda não há guias de {category} — os guias novos dessa categoria entram todos os dias às 11:00 e 19:00 (KST)." hidden>Nenhum resultado. Busque pelo nome do jogo (Blox Fruits, Anime Pixel Legends, Operation Z-Day) ou por palavras-chave como <code>códigos</code>, <code>tier list</code>, <code>armas</code>e tente de novo.</p>
     </div>
+    <section class="rgi-mine" id="my-games" data-rgi-personal hidden aria-label="Meus atalhos de jogos">
+      <div class="rgi-mine-row" data-rgi-favs-row hidden>
+        <span class="rgi-mine-label" id="rgi-favs-label">Meus favoritos</span>
+        <div class="rgi-chips" data-rgi-favs></div>
+      </div>
+      <div class="rgi-mine-row" data-rgi-recent-row hidden>
+        <span class="rgi-mine-label" id="rgi-recent-label">Vistos recentemente</span>
+        <div class="rgi-chips" data-rgi-recent></div>
+      </div>
+    </section>
   </section>
 
   <section class="section" id="games" aria-labelledby="games-title">
@@ -869,6 +882,27 @@
       </article>
     </div>
   </section>
+  <aside class="rgi-install" data-rgi-install hidden aria-label="Adicionar à tela inicial">
+    <div class="rgi-install-inner">
+      <img class="rgi-install-icon" src="/assets/icon-192.png" alt="" width="36" height="36" loading="lazy">
+      <div class="rgi-install-text">
+        <strong>Adicionar à tela inicial</strong>
+        <span>Abra como um app e veja os códigos novos com um toque.</span>
+      </div>
+      <button type="button" class="btn sm rgi-install-go" data-rgi-install-go>Adicionar</button>
+      <button type="button" class="rgi-install-close" data-rgi-install-dismiss aria-label="Fechar">×</button>
+    </div>
+  </aside>
+  <div class="rgi-install-modal" data-rgi-install-modal hidden>
+    <div class="rgi-install-sheet" role="dialog" aria-modal="true" aria-labelledby="rgi-install-title">
+      <button type="button" class="rgi-sheet-close" data-rgi-install-close aria-label="Fechar">×</button>
+      <h2 class="rgi-install-title" id="rgi-install-title">Adicionar à tela inicial</h2>
+      <p class="rgi-install-step" data-install-step="ios">iPhone / iPad (Safari): toque em <b>Compartilhar</b> e escolha <b>“Adicionar à Tela de Início”</b>.</p>
+      <p class="rgi-install-step" data-install-step="android">Chrome no Android: toque no menu <b>⋮</b> no canto superior direito e escolha <b>“Adicionar à tela inicial”</b>.</p>
+      <p class="rgi-install-step" data-install-step="other">Navegador no PC: clique no ícone de instalação na barra de endereço ou escolha <b>“Instalar app”</b> no menu.</p>
+      <div class="rgi-install-actions"><button type="button" class="btn sm" data-rgi-install-close>Fechar</button></div>
+    </div>
+  </div>
 </main>
 <footer class="site-footer">
   <div class="footer-inner">

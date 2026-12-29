@@ -33,11 +33,13 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://rblxgameinfo.com/zh-tw/games/index.html">
 <link rel="alternate" hreflang="x-default" href="https://rblxgameinfo.com/games/index.html">
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('rgi_theme');document.documentElement.dataset.theme=(t==='dark')?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
-<link rel="stylesheet" href="../../zday.css?v=20261229n">
+<link rel="stylesheet" href="../../zday.css?v=20261229r">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Roblox 遊戲資訊">
 <meta property="og:title" content="Roblox 遊戲指南 — 代碼、強度表與攻略 | Roblox 遊戲資訊">
@@ -185,6 +187,7 @@
     }
   ]
 }</script>
+<script src="/rgi-tools.js?v=20261229r" defer></script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">跳至主要內容</a>
@@ -367,6 +370,16 @@
       <button type="button" class="cat-chip" data-cat="adventure-horror" aria-pressed="false">冒險 · 恐怖 <span class="cat-count">0</span></button>
     </div>
     <p class="portal-empty" id="gameSearchEmpty" data-cat-empty="目前還沒有 {category} 的指南 — 此分類的新指南每天 KST 11:00 與 19:00 新增。" hidden>沒有結果。請以遊戲名稱（Blox Fruits、Anime Pixel Legends、Operation Z-Day）或關鍵字搜尋，例如： <code>代碼</code>, <code>強度表</code>, <code>武器</code>，然後再試一次。</p>
+    <section class="rgi-mine" id="my-games" data-rgi-personal hidden aria-label="我的遊戲捷徑">
+      <div class="rgi-mine-row" data-rgi-favs-row hidden>
+        <span class="rgi-mine-label" id="rgi-favs-label">我的最愛</span>
+        <div class="rgi-chips" data-rgi-favs></div>
+      </div>
+      <div class="rgi-mine-row" data-rgi-recent-row hidden>
+        <span class="rgi-mine-label" id="rgi-recent-label">最近看過</span>
+        <div class="rgi-chips" data-rgi-recent></div>
+      </div>
+    </section>
   </section>
 
   <section class="section" id="guides" aria-labelledby="guides-title">

@@ -33,11 +33,13 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://rblxgameinfo.com/zh-tw/index.html">
 <link rel="alternate" hreflang="x-default" href="https://rblxgameinfo.com/">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('rgi_theme');document.documentElement.dataset.theme=(t==='dark')?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
-<link rel="stylesheet" href="../zday.css?v=20261229n">
+<link rel="stylesheet" href="../zday.css?v=20261229r">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="로블록스 게임 정보">
 <meta property="og:title" content="로블록스 게임 정보 — 로블록스 코드·티어표·공략 팁 (2026년 12월)">
@@ -767,6 +769,7 @@
   ]
 }
 </script>
+<script src="/rgi-tools.js?v=20261229r" defer></script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">본문으로 건너뛰기</a>
@@ -1057,6 +1060,16 @@
       </div>
       <p class="portal-empty" id="gameSearchEmpty" data-cat-empty="아직 {category} 공략이 없어요 — 이 카테고리의 새 공략은 매일 11:00 · 19:00 (KST)에 추가됩니다!" hidden>검색 결과가 없어요. 게임 이름(Blox Fruits, Fisch, Dress To Impress, Steal a Brainrot)이나 <code>코드</code>, <code>티어표</code>, <code>무기</code>같은 키워드로 다시 찾아보세요.</p>
     </div>
+    <section class="rgi-mine" id="my-games" data-rgi-personal hidden aria-label="내 게임 바로가기">
+      <div class="rgi-mine-row" data-rgi-favs-row hidden>
+        <span class="rgi-mine-label" id="rgi-favs-label">내 즐겨찾기</span>
+        <div class="rgi-chips" data-rgi-favs></div>
+      </div>
+      <div class="rgi-mine-row" data-rgi-recent-row hidden>
+        <span class="rgi-mine-label" id="rgi-recent-label">최근 본 게임</span>
+        <div class="rgi-chips" data-rgi-recent></div>
+      </div>
+    </section>
   </section>
 
   <section class="section" id="games" aria-labelledby="games-title">
@@ -5515,6 +5528,27 @@
       </article>
     </div>
   </section>
+  <aside class="rgi-install" data-rgi-install hidden aria-label="홈 화면에 추가">
+    <div class="rgi-install-inner">
+      <img class="rgi-install-icon" src="/assets/icon-192.png" alt="" width="36" height="36" loading="lazy">
+      <div class="rgi-install-text">
+        <strong>홈 화면에 추가</strong>
+        <span>앱처럼 바로 열고 새 코드를 한 번에 확인하세요.</span>
+      </div>
+      <button type="button" class="btn sm rgi-install-go" data-rgi-install-go>추가하기</button>
+      <button type="button" class="rgi-install-close" data-rgi-install-dismiss aria-label="닫기">×</button>
+    </div>
+  </aside>
+  <div class="rgi-install-modal" data-rgi-install-modal hidden>
+    <div class="rgi-install-sheet" role="dialog" aria-modal="true" aria-labelledby="rgi-install-title">
+      <button type="button" class="rgi-sheet-close" data-rgi-install-close aria-label="닫기">×</button>
+      <h2 class="rgi-install-title" id="rgi-install-title">홈 화면에 추가</h2>
+      <p class="rgi-install-step" data-install-step="ios">아이폰·아이패드(사파리): 아래 <b>공유</b> 버튼을 누르고 <b>‘홈 화면에 추가’</b>를 선택하세요.</p>
+      <p class="rgi-install-step" data-install-step="android">안드로이드 크롬: 오른쪽 위 <b>⋮</b> 메뉴에서 <b>‘홈 화면에 추가’</b>를 선택하세요.</p>
+      <p class="rgi-install-step" data-install-step="other">PC 브라우저: 주소창 옆 설치 아이콘을 누르거나 메뉴에서 <b>‘앱 설치’</b>를 선택하세요.</p>
+      <div class="rgi-install-actions"><button type="button" class="btn sm" data-rgi-install-close>닫기</button></div>
+    </div>
+  </div>
 </main>
 <footer class="site-footer">
   <div class="footer-inner">

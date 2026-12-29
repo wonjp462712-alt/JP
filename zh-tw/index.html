@@ -33,11 +33,13 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://rblxgameinfo.com/zh-tw/index.html">
 <link rel="alternate" hreflang="x-default" href="https://rblxgameinfo.com/">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('rgi_theme');document.documentElement.dataset.theme=(t==='dark')?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
-<link rel="stylesheet" href="../zday.css?v=20261229n">
+<link rel="stylesheet" href="../zday.css?v=20261229r">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Roblox 遊戲資訊">
 <meta property="og:title" content="Roblox 遊戲資訊 — Roblox 代碼、強度表與攻略（2026 年 12 月）">
@@ -183,6 +185,7 @@
     }
   ]
 }</script>
+<script src="/rgi-tools.js?v=20261229r" defer></script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">跳至主要內容</a>
@@ -376,6 +379,16 @@
       </div>
       <p class="portal-empty" id="gameSearchEmpty" data-cat-empty="目前還沒有 {category} 的指南 — 此分類的新指南每天 KST 11:00 與 19:00 新增。" hidden>沒有結果。請以遊戲名稱（Blox Fruits、Anime Pixel Legends、Operation Z-Day）或關鍵字搜尋，例如： <code>代碼</code>, <code>強度表</code>, <code>武器</code>，然後再試一次。</p>
     </div>
+    <section class="rgi-mine" id="my-games" data-rgi-personal hidden aria-label="我的遊戲捷徑">
+      <div class="rgi-mine-row" data-rgi-favs-row hidden>
+        <span class="rgi-mine-label" id="rgi-favs-label">我的最愛</span>
+        <div class="rgi-chips" data-rgi-favs></div>
+      </div>
+      <div class="rgi-mine-row" data-rgi-recent-row hidden>
+        <span class="rgi-mine-label" id="rgi-recent-label">最近看過</span>
+        <div class="rgi-chips" data-rgi-recent></div>
+      </div>
+    </section>
   </section>
 
   <section class="section" id="games" aria-labelledby="games-title">
@@ -869,6 +882,27 @@
       </article>
     </div>
   </section>
+  <aside class="rgi-install" data-rgi-install hidden aria-label="加到主畫面">
+    <div class="rgi-install-inner">
+      <img class="rgi-install-icon" src="/assets/icon-192.png" alt="" width="36" height="36" loading="lazy">
+      <div class="rgi-install-text">
+        <strong>加到主畫面</strong>
+        <span>像 App 一樣開啟，一眼查看最新代碼。</span>
+      </div>
+      <button type="button" class="btn sm rgi-install-go" data-rgi-install-go>加入</button>
+      <button type="button" class="rgi-install-close" data-rgi-install-dismiss aria-label="關閉">×</button>
+    </div>
+  </aside>
+  <div class="rgi-install-modal" data-rgi-install-modal hidden>
+    <div class="rgi-install-sheet" role="dialog" aria-modal="true" aria-labelledby="rgi-install-title">
+      <button type="button" class="rgi-sheet-close" data-rgi-install-close aria-label="關閉">×</button>
+      <h2 class="rgi-install-title" id="rgi-install-title">加到主畫面</h2>
+      <p class="rgi-install-step" data-install-step="ios">iPhone・iPad（Safari）：點<b>分享</b>按鈕，再選<b>「加入主畫面」</b>。</p>
+      <p class="rgi-install-step" data-install-step="android">Android Chrome：點右上角 <b>⋮</b> 選單，再選<b>「加到主畫面」</b>。</p>
+      <p class="rgi-install-step" data-install-step="other">電腦瀏覽器：點網址列的安裝圖示，或在選單選<b>「安裝應用程式」</b>。</p>
+      <div class="rgi-install-actions"><button type="button" class="btn sm" data-rgi-install-close>關閉</button></div>
+    </div>
+  </div>
 </main>
 <footer class="site-footer">
   <div class="footer-inner">

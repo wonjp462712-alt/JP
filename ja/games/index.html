@@ -33,11 +33,13 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://rblxgameinfo.com/zh-tw/games/index.html">
 <link rel="alternate" hreflang="x-default" href="https://rblxgameinfo.com/games/index.html">
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('rgi_theme');document.documentElement.dataset.theme=(t==='dark')?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
-<link rel="stylesheet" href="../../zday.css?v=20261229n">
+<link rel="stylesheet" href="../../zday.css?v=20261229r">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ロブロックス ゲーム情報">
 <meta property="og:title" content="ロブロックス ゲーム攻略まとめ — コード・ティア表・ヒント | ロブロックス ゲーム情報">
@@ -185,6 +187,7 @@
     }
   ]
 }</script>
+<script src="/rgi-tools.js?v=20261229r" defer></script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">本文へスキップ</a>
@@ -367,6 +370,16 @@
       <button type="button" class="cat-chip" data-cat="adventure-horror" aria-pressed="false">アドベンチャー · ホラー <span class="cat-count">0</span></button>
     </div>
     <p class="portal-empty" id="gameSearchEmpty" data-cat-empty="まだ{category}の攻略はありません — このカテゴリーの新規攻略は毎日11:00・19:00（KST）に追加されます！" hidden>検索結果はありません。ゲーム名（Blox Fruits、Anime Pixel Legends、Z-デイ作戦）や <code>コード</code>, <code>ティア表</code>, <code>武器</code>などのキーワードでもう一度探してみてください。</p>
+    <section class="rgi-mine" id="my-games" data-rgi-personal hidden aria-label="マイゲーム ショートカット">
+      <div class="rgi-mine-row" data-rgi-favs-row hidden>
+        <span class="rgi-mine-label" id="rgi-favs-label">お気に入り</span>
+        <div class="rgi-chips" data-rgi-favs></div>
+      </div>
+      <div class="rgi-mine-row" data-rgi-recent-row hidden>
+        <span class="rgi-mine-label" id="rgi-recent-label">最近見たゲーム</span>
+        <div class="rgi-chips" data-rgi-recent></div>
+      </div>
+    </section>
   </section>
 
   <section class="section" id="guides" aria-labelledby="guides-title">

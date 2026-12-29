@@ -33,11 +33,13 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://rblxgameinfo.com/zh-tw/games/index.html">
 <link rel="alternate" hreflang="x-default" href="https://rblxgameinfo.com/games/index.html">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('rgi_theme');document.documentElement.dataset.theme=(t==='dark')?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
-<link rel="stylesheet" href="../zday.css?v=20261229n">
+<link rel="stylesheet" href="../zday.css?v=20261229r">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Roblox Game Info">
 <meta property="og:title" content="Roblox Game Guides — Codes, Tier Lists &amp; Tips | Roblox Game Info">
@@ -787,6 +789,7 @@
   ]
 }
 </script>
+<script src="/rgi-tools.js?v=20261229r" defer></script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -969,6 +972,16 @@
       <button type="button" class="cat-chip" data-cat="adventure-horror" aria-pressed="false">Adventure &amp; Horror <span class="cat-count">29</span></button>
     </div>
     <p class="portal-empty" id="gameSearchEmpty" data-cat-empty="Nothing in {category} yet — new guides in this category are added daily at 11:00 &amp; 19:00 KST!" hidden>No match yet. Try a game name (Blox Fruits, Fisch, Dress To Impress, Steal a Brainrot) or a keyword like <code>code</code>, <code>tier</code>or <code>weapon</code>.</p>
+    <section class="rgi-mine" id="my-games" data-rgi-personal hidden aria-label="My game shortcuts">
+      <div class="rgi-mine-row" data-rgi-favs-row hidden>
+        <span class="rgi-mine-label" id="rgi-favs-label">My favorites</span>
+        <div class="rgi-chips" data-rgi-favs></div>
+      </div>
+      <div class="rgi-mine-row" data-rgi-recent-row hidden>
+        <span class="rgi-mine-label" id="rgi-recent-label">Recently viewed</span>
+        <div class="rgi-chips" data-rgi-recent></div>
+      </div>
+    </section>
   </section>
 
   <section class="section" id="guides" aria-labelledby="guides-title">
