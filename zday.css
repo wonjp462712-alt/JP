@@ -1544,6 +1544,12 @@ html[data-theme="light"] .qgenre-menu{background:#ffffff;box-shadow:0 18px 44px 
   .qnav-actions .theme-toggle{width:30px;height:28px;min-width:30px;min-height:28px}
 }
 
+/* 7-item nav (fee calculator added 2026-12-29): keep long menus such as JA / DE on one line at 769-820px */
+@media (min-width:769px) and (max-width:820px){
+  .qlinks .qnav-link,.qlinks .qgenre-link{padding:8px 3px}
+  .qlinks .qnav-link[aria-current]::after,.qlinks .qgenre-link[aria-current]::after{left:3px;right:3px}
+}
+
 /* mobile drawer (<=768px) */
 @media (max-width:768px){
   :root{--nav-h:56px}
