@@ -1831,3 +1831,38 @@ html[data-theme="light"] .footer-guides a{text-decoration-color:rgba(24,24,27,.2
   .redeem-table .rt-kind{margin-left:6px}
 }
 /* ==== GUIDES20261229 END ==== */
+/* ==== STATUS20261229 START ==== */
+/* game detail: creator + Place ID line under the hero meta */
+.game-id-line{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:12px 0 0;width:fit-content;max-width:100%;padding:5px 12px;border:1px solid rgba(255,255,255,.16);border-radius:14px;background:rgba(255,255,255,.06);font-size:12.5px;line-height:1.5;color:#c4c4cc}
+.game-id-line .gil-label{color:#a1a1aa;font-weight:600}
+.game-id-line strong{color:#f4f4f5;font-weight:700;overflow-wrap:anywhere}
+.game-id-line a{color:#e4e4e7;text-decoration:underline;text-decoration-color:rgba(255,255,255,.3);text-underline-offset:2px}
+.game-id-line a:hover{color:#fbbf24}
+.game-id-line a.gil-warn{color:#fbbf24;text-decoration-color:rgba(251,191,36,.45)}
+.game-id-line .gil-sep{color:#a1a1aa}
+@media (max-width:720px){.game-id-line{width:auto;border-radius:10px;padding:6px 10px;font-size:12px}}
+/* game detail: 3 similar popular games */
+.similar-lede{margin:0 0 14px;font-size:14.5px;color:var(--muted);line-height:1.6}
+.similar-grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:720px){.similar-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.similar-card{display:flex;align-items:center;gap:12px;min-width:0;padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);text-decoration:none;color:var(--text);transition:border-color .15s,background .15s}
+.similar-card:hover,.similar-card:focus-visible{border-color:var(--line-strong);background:var(--surface-hover);color:var(--text)}
+.similar-icon{flex:0 0 auto;width:52px;height:52px;border-radius:8px;object-fit:cover;background:var(--surface-3)}
+.similar-body{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 auto}
+.similar-body strong{font-family:var(--font-display);font-size:15.5px;font-weight:700;color:var(--text);line-height:1.3;overflow-wrap:anywhere}
+.similar-meta{font-size:12.5px;color:var(--muted);line-height:1.45}
+.similar-go{flex:0 0 auto;color:var(--accent);font-weight:700;font-size:17px;line-height:1}
+.similar-more{margin:12px 0 0;font-size:13.5px;font-weight:700}
+.similar-more a{color:var(--accent);text-decoration:none}
+.similar-more a:hover{text-decoration:underline}
+@media (max-width:720px){.similar-icon{width:48px;height:48px}.similar-go{font-size:16px}}
+/* 4-card practical-guide strip: 2x2 on desktop, single column on mobile */
+@media (min-width:720px){.guide-strip.guide-strip-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Roblox server status page */
+.status-official{display:flex;flex-direction:column;gap:10px;margin:0 0 14px;padding:16px 18px;border:1px solid var(--accent-line);border-radius:var(--radius);background:var(--accent-bg)}
+.status-official p{margin:0;font-size:14.5px;line-height:1.62;color:var(--body)}
+.status-official strong{color:var(--text)}
+.status-official .hero-actions{margin:2px 0;align-items:center}
+.status-official .hero-actions .btn{min-height:48px}
+@media (max-width:720px){.status-official{padding:14px 13px}.status-official .hero-actions .btn{width:100%}}
+/* ==== STATUS20261229 END ==== */
