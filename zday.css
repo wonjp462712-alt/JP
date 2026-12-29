@@ -1693,11 +1693,15 @@ html[data-theme="light"] .page-hero.has-art .hero-tools .btn.is-fav,html[data-th
 .trend-name{font-size:13.5px;font-weight:700;color:var(--text);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:128px}
 .trend-play{font-family:var(--font-mono);font-size:11.5px;color:var(--muted);line-height:1.3;white-space:nowrap}
 .rank-list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:6px;background:var(--surface);overflow:hidden}
-.rank-row{display:flex;align-items:center;gap:10px;padding:8px 12px;font-size:14px;line-height:1.35;border-top:1px solid var(--line);min-width:0}
+.rank-row{position:relative;display:flex;align-items:center;gap:10px;padding:8px 12px;font-size:14px;line-height:1.35;border-top:1px solid var(--line);min-width:0}
 .rank-row:first-child{border-top:0}
 .rank-no{flex:0 0 26px;text-align:right;font-family:var(--font-mono);font-size:12.5px;font-weight:700;color:var(--dim);font-variant-numeric:tabular-nums}
 .rank-list--top .rank-row:nth-child(-n+3) .rank-no{color:var(--accent)}
-.rank-name{flex:1 1 auto;min-width:0;color:var(--text);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rank-name{flex:1 1 auto;min-width:0;color:var(--text);font-weight:600;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rank-name::after{content:"";position:absolute;inset:0}
+.rank-name:focus-visible{outline:none}
+.rank-name:focus-visible::after{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.rank-name:active::after{background:var(--surface-2)}
 .rank-play{flex:0 0 auto;font-family:var(--font-mono);font-size:12.5px;font-weight:600;color:var(--body);font-variant-numeric:tabular-nums}
 .rank-go{flex:0 0 auto;font-size:12px;font-weight:700;color:var(--accent);white-space:nowrap;text-decoration:none}
 .rank-more{margin-top:10px}
@@ -1709,7 +1713,8 @@ html[data-theme="light"] .page-hero.has-art .hero-tools .btn.is-fav,html[data-th
 .rank-more .rank-list{margin-top:8px}
 @media (hover:hover){
   .trend-chip:hover{border-color:var(--accent-line);color:var(--text)}
-  .rank-go:hover,.rank-note a:hover,.rank-more-link:hover{text-decoration:underline}
+  .rank-row:hover .rank-name{color:var(--accent)}
+  .rank-row:hover .rank-go,.rank-note a:hover,.rank-more-link:hover{text-decoration:underline}
   .rank-more>summary:hover{border-color:var(--accent-line)}
 }
 @media (max-width:480px){
