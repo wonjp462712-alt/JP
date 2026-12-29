@@ -2010,3 +2010,48 @@ html[data-theme="light"] .calc-msg.is-error{border-color:rgba(185,28,28,.4)}
   .guide-strip.guide-strip-7 > .link-card:nth-child(7){grid-column:span 3}
 }
 /* ==== CALC20261229 END ==== */
+/* ==== EXPIRED20261230 START ==== */
+/* 8-card practical-guide strip (2026-12-30): 1 column on phones, 2 x 4 on tablets, 4 x 2 on desktop */
+@media (min-width:640px) and (max-width:1039.98px){
+  .guide-strip.guide-strip-8{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:1040px){
+  .guide-strip.guide-strip-8{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+/* expired codes archive (EN/KO): search panel, game filter and grouped result cards */
+.exp-notice{margin:0 0 16px}
+.exp-notice p + p{margin-top:8px}
+.exp-panel{margin:0 0 4px}
+.exp-panel .portal-search-count.exp-count{display:block;margin:7px 8px 0;font-size:13px;font-weight:700;color:var(--sp-label)}
+.exp-controls{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0 0;padding-top:13px;border-top:1px solid var(--sp-divider)}
+@media (min-width:720px){.exp-controls{grid-template-columns:minmax(0,300px) minmax(0,1fr);align-items:start;gap:18px}}
+.exp-field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.exp-field > label,.exp-field .chip-label{font-family:var(--font-mono);font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--sp-label);line-height:1.4;white-space:nowrap}
+.exp-select{width:100%;min-height:44px;padding:0 38px 0 12px;border:1px solid var(--sp-input-border);border-radius:8px;background-color:var(--sp-input-bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c9b8a4' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:15px;color:var(--sp-input-text);font-family:var(--font-body);font-size:14.5px;font-weight:700;cursor:pointer;appearance:none;-webkit-appearance:none}
+.exp-select:focus{outline:none;border-color:var(--sp-focus);box-shadow:0 0 0 3px var(--sp-focus-ring)}
+html[data-theme="light"] .exp-select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237d6a55' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")}
+.exp-chips-wrap{min-width:0}
+.exp-chips{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.exp-chips .cat-chip{min-height:38px;padding:6px 12px;font-size:13px}
+.exp-chips .cat-chip.exp-reset-chip{font-family:var(--font-mono);font-size:11.5px;font-weight:700}
+.exp-empty{margin:12px 0 0}
+.exp-group{margin:0 0 12px;padding:12px 15px 4px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow-sm);scroll-margin-top:calc(var(--nav-h) + 14px)}
+.exp-group-head{display:flex;align-items:baseline;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;margin:0 0 2px}
+.exp-group-head h3{margin:0;font-family:var(--font-display);font-size:18px;font-weight:800;letter-spacing:-.01em;line-height:1.3}
+.exp-group-head h3 a{color:var(--text);text-decoration:none}
+.exp-group-head h3 a:hover{color:var(--accent);text-decoration:underline}
+.exp-gcount{font-family:var(--font-mono);font-size:11.5px;font-weight:700;color:var(--muted);white-space:nowrap}
+.exp-list{list-style:none;margin:0;padding:0}
+.exp-item{display:flex;flex-direction:column;gap:5px;min-width:0;padding:11px 0 12px;border-top:1px solid var(--line)}
+.exp-item[hidden]{display:none!important}
+.exp-item-top{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;min-width:0}
+.exp-code{font-family:var(--font-mono);font-size:15px;font-weight:700;line-height:1.35;color:var(--text);overflow-wrap:anywhere;word-break:break-all}
+.exp-item-top .copy-btn{margin-left:0;min-height:32px;padding:0 11px;flex:0 0 auto}
+.exp-badge{margin-left:auto;flex:0 0 auto}
+.exp-meta{margin:0;font-size:13.5px;line-height:1.5;color:var(--muted);overflow-wrap:anywhere}
+.exp-meta strong{display:inline-block;margin:0 6px 0 0;font-family:var(--font-mono);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+@media (min-width:920px){
+  .exp-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:26px}
+}
+.exp-stats{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 4px}
+/* ==== EXPIRED20261230 END ==== */
