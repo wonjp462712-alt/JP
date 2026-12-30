@@ -2159,3 +2159,20 @@ html[data-theme="light"] .us-cd.is-soon{color:var(--coral)}
   .us-cd{font-size:14px}
 }
 /* ==== UPDATEHUB20261230 END ==== */
+
+/* ==== A2HSTOP20261230 ==== */
+.rgi-install--top{margin:0 0 12px}
+.rgi-install--top .rgi-install-inner{display:flex;align-items:center;gap:8px;min-height:40px;padding:4px 4px 4px 12px;border-radius:999px}
+.rgi-install--top .rgi-install-icon{display:none}
+.rgi-install--top .rgi-install-text{flex-direction:row;align-items:center;flex:1 1 auto;min-width:0}
+.rgi-install--top .rgi-install-text strong{display:inline-flex;align-items:center;gap:6px;min-width:0;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rgi-install--top .rgi-install-text strong::before{content:"📲";flex:0 0 auto;font-size:15px;line-height:1}
+.rgi-install--top .rgi-install-text span{display:none}
+.rgi-install--top .rgi-install-go{flex:0 0 auto;min-height:30px;padding:0 12px;border-radius:999px;font-size:12.5px;white-space:nowrap}
+.rgi-install--top .rgi-install-close{width:30px;height:30px;font-size:18px}
+@media (max-width:420px){
+  .rgi-install--top .rgi-install-inner{gap:6px;padding-left:11px}
+  .rgi-install--top .rgi-install-text strong{font-size:13px}
+  .rgi-install--top .rgi-install-go{padding:0 10px}
+}
+/* ==== A2HSTOP20261230 END ==== */

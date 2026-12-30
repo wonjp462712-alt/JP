@@ -5,6 +5,7 @@
  * 3) Share / copy link
  * 4) Add to Home screen banner + instructions sheet
  * 5) Used-code ticks next to each code (localStorage "rgi_used_codes")
+ * 6) Privacy-safe GA4 button events (no personal data, no free-typed text)
  * No accounts, no server, no cookies, no service worker. Everything stays in this browser.
  */
 (function () {
@@ -71,6 +72,83 @@
   function indexOfSlug(list, slug) {
     for (var i = 0; i < list.length; i++) if (list[i].slug === slug) return i;
     return -1;
+  }
+
+  /* ---------- privacy-safe GA4 events (no personal data, no free text) ---------- */
+  function pagePath() {
+    var p = (window.location && window.location.pathname) || "/";
+    return p.length > 120 ? p.slice(0, 120) : p;
+  }
+  function trackEvent(name, params) {
+    try {
+      if (typeof window.gtag !== "function") return;
+      var data = { page_path: pagePath() };
+      if (params) {
+        for (var k in params) {
+          if (Object.prototype.hasOwnProperty.call(params, k) && params[k] !== "" && params[k] != null) data[k] = params[k];
+        }
+      }
+      window.gtag("event", name, data);
+    } catch (e) { /* analytics must never break the page */ }
+  }
+  function slugParam(v) {
+    var s = String(v == null ? "" : v);
+    return SLUG_RE.test(s) ? s : "";
+  }
+  function codeParam(btn) {
+    var c = trimStr(btn && btn.getAttribute ? btn.getAttribute("data-copy") : "").replace(/\s+/g, " ");
+    if (!c || c.length > 60) return "";
+    return c;
+  }
+  function gameSlugFor(el) {
+    var g = el && el.closest ? el.closest("[data-game]") : null;
+    if (g) {
+      var s = slugParam(g.getAttribute("data-game"));
+      if (s) return s;
+    }
+    var fav = document.querySelector("[data-fav-toggle][data-slug]");
+    if (fav) {
+      var s2 = slugParam(fav.getAttribute("data-slug"));
+      if (s2) return s2;
+    }
+    var p = (window.location && window.location.pathname) || "";
+    if (/\/games\/operation-z-day\//.test(p)) return "operation-z-day";
+    var m = p.match(/\/games\/([a-z0-9][a-z0-9-]*)\.html$/);
+    return m ? slugParam(m[1]) : "";
+  }
+  function calcModeName(v) {
+    return String(v) === "40" ? "pls_donate_40" : "standard_30";
+  }
+  function outboundHost(href) {
+    try {
+      var u = new URL(href, window.location.href);
+      return (u.hostname || "").toLowerCase();
+    } catch (e) { return ""; }
+  }
+  function outboundType(host, href) {
+    var h = String(host || "").toLowerCase();
+    if (!/(^|\.)roblox\.com$/.test(h)) return "other";
+    var path = "";
+    try { path = new URL(href, window.location.href).pathname || ""; } catch (e) { path = ""; }
+    if (h === "www.roblox.com" || h === "roblox.com" || h === "web.roblox.com") {
+      if (/^\/games(\/|$)/.test(path)) return "roblox_game";
+      if (/^\/support(\/|$)/.test(path)) return "roblox_support";
+      return "other";
+    }
+    if (/(^|\.)help\.roblox\.com$/.test(h) || h === "status.roblox.com") return "roblox_support";
+    return "other";
+  }
+  function trackOutbound(link) {
+    var href = link && link.getAttribute ? link.getAttribute("href") || "" : "";
+    if (!/^https?:\/\//i.test(href)) return;
+    var host = outboundHost(href);
+    var here = (window.location && window.location.hostname ? window.location.hostname : "").toLowerCase();
+    if (!host || host === here || /(^|\.)rblxgameinfo\.com$/.test(host)) return;
+    trackEvent("outbound_link_click", {
+      link_host: host,
+      link_type: outboundType(host, href),
+      game_slug: gameSlugFor(link)
+    });
   }
 
   /* ---------- favorites toggle (game pages) ---------- */
@@ -179,6 +257,7 @@
     if (!btn) return;
     var slug = btn.getAttribute("data-fav-remove");
     writeList(FAVS_KEY, readList(FAVS_KEY).filter(function (x) { return x.slug !== slug; }));
+    trackEvent("fav_toggle", { game_slug: slugParam(slug), fav: false });
     renderStrip();
     syncFavButtons();
   }
@@ -279,8 +358,17 @@
     document.body.classList.remove("modal-open");
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
+  function placeInstallTop(banner) {
+    var main = document.getElementById("main") || document.querySelector("main");
+    if (!main) return;
+    banner.classList.add("rgi-install--top");
+    if (banner.parentNode !== main || main.firstChild !== banner) {
+      main.insertBefore(banner, main.firstChild);
+    }
+  }
   function initInstall() {
     var banner = document.querySelector("[data-rgi-install]");
+    if (banner) placeInstallTop(banner);
     if (banner && !isStandalone()) banner.hidden = false;
     window.addEventListener("beforeinstallprompt", function (e) {
       if (e && e.preventDefault) e.preventDefault();
@@ -290,6 +378,7 @@
     window.addEventListener("appinstalled", function () {
       deferredPrompt = null;
       if (banner) banner.hidden = true;
+      trackEvent("a2hs_installed", {});
     });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" || e.key === "Esc") closeInstallModal();
@@ -392,17 +481,59 @@
   document.addEventListener("click", function (e) {
     var t = e.target;
     if (!t || !t.closest) return;
+    var outLink = t.closest("a[href]");
+    if (outLink) trackOutbound(outLink);
     var fav = t.closest("[data-fav-toggle]");
-    if (fav) { toggleFavorite(fav); return; }
+    if (fav) {
+      toggleFavorite(fav);
+      trackEvent("fav_toggle", {
+        game_slug: slugParam(fav.getAttribute("data-slug")) || gameSlugFor(fav),
+        fav: fav.getAttribute("aria-pressed") === "true"
+      });
+      return;
+    }
     var used = t.closest("[data-used-toggle]");
-    if (used) { toggleUsed(used); return; }
+    if (used) {
+      toggleUsed(used);
+      var ukey = used.getAttribute("data-used-key") || "";
+      trackEvent("code_used_toggle", {
+        game_slug: slugParam(ukey.split("::")[0]) || gameSlugFor(used),
+        used: used.classList.contains("is-used")
+      });
+      return;
+    }
     var share = t.closest("[data-share]");
-    if (share) { onShareClick(share); return; }
+    if (share) {
+      trackEvent("share_click", { method: "share" });
+      onShareClick(share);
+      return;
+    }
     var copy = t.closest("[data-copy-link]");
-    if (copy) { copyText(pageUrl()); return; }
+    if (copy) {
+      trackEvent("share_click", { method: "copy_link" });
+      copyText(pageUrl());
+      return;
+    }
+    var codeBtn = t.closest("[data-copy]");
+    if (codeBtn) {
+      trackEvent("code_copy", {
+        game_slug: gameSlugFor(codeBtn),
+        code_name: codeParam(codeBtn)
+      });
+    }
+    var calcMode = t.closest("[data-calc-mode]");
+    if (calcMode) {
+      trackEvent("robux_calc_use", { mode: calcModeName(calcMode.getAttribute("data-calc-mode")) });
+    }
+    var calcPreset = t.closest("[data-calc-preset]");
+    if (calcPreset) {
+      var activeMode = document.querySelector('[data-calc-mode][aria-pressed="true"]');
+      trackEvent("robux_calc_use", { mode: calcModeName(activeMode ? activeMode.getAttribute("data-calc-mode") : "30") });
+    }
     var go = t.closest("[data-rgi-install-go]");
     if (go) {
       if (deferredPrompt && deferredPrompt.prompt) {
+        trackEvent("a2hs_click", { method: "prompt" });
         var p = deferredPrompt;
         deferredPrompt = null;
         p.prompt();
@@ -415,6 +546,7 @@
           }, function () {});
         }
       } else {
+        trackEvent("a2hs_click", { method: "ios_guide" });
         openInstallModal();
       }
       return;
@@ -425,10 +557,24 @@
       if (b2) b2.hidden = true;
       return;
     }
+    var installBanner = t.closest("[data-rgi-install]");
+    if (installBanner) {
+      trackEvent("a2hs_click", { method: "banner" });
+      return;
+    }
     var close = t.closest("[data-rgi-install-close]");
     if (close) { closeInstallModal(); return; }
     var modal = installModal();
     if (modal && !modal.hidden && t === modal) closeInstallModal();
+  });
+
+  document.addEventListener("change", function (e) {
+    var t = e.target;
+    if (!t || !t.matches || !t.matches("input[data-code-used]")) return;
+    trackEvent("code_used_toggle", {
+      game_slug: gameSlugFor(t),
+      used: !!t.checked
+    });
   });
 
   window.addEventListener("storage", function (e) {
