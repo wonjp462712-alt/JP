@@ -2197,3 +2197,9 @@ html[data-theme="light"] .cp-section .cp-disclosure{color:#3f3f46}
   .cp-name{font-size:15px}
 }
 /* ==== COUPANG20261230 END ==== */
+
+/* ==== AMAZONASSOC20261230 START ==== */
+/* Amazon Associates block (EN pages only): 3-card grid modifier so the 3 cards fill the row evenly */
+.cp-grid.rgi-gear-grid-3{grid-template-columns:1fr}
+@media (min-width:860px){.cp-grid.rgi-gear-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* ==== AMAZONASSOC20261230 END ==== */
