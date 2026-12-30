@@ -2203,3 +2203,18 @@ html[data-theme="light"] .cp-section .cp-disclosure{color:#3f3f46}
 .cp-grid.rgi-gear-grid-3{grid-template-columns:1fr}
 @media (min-width:860px){.cp-grid.rgi-gear-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* ==== AMAZONASSOC20261230 END ==== */
+
+/* ==== KOFI20261231 START ==== */
+/* Ko-fi support: light footer link (all pages) + compact 1-line support bar (4 key pages).
+   Pure HTML + inline SVG icon with currentColor. No Ko-fi script, no widget, no popup. */
+.footer-meta .rgi-kofi-link{display:inline-flex;align-items:center;gap:4px;color:var(--accent);font-weight:700;text-decoration:none;white-space:nowrap}
+.footer-meta .rgi-kofi-link:hover{color:var(--accent-hover);text-decoration:underline}
+.footer-meta .rgi-kofi-link svg{width:13px;height:13px;flex:0 0 auto}
+.rgi-kofi-bar{margin:16px 0 0}
+.rgi-kofi-bar + .section{border-top:1px solid var(--line)}
+.rgi-kofi-btn{display:inline-flex;align-items:center;gap:9px;max-width:100%;min-height:42px;padding:9px 18px;border-radius:999px;border:1px solid var(--accent-line);background:var(--accent-bg);color:var(--accent-hover);font-family:var(--font-display);font-size:14.5px;font-weight:700;line-height:1.4;text-align:left;text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.rgi-kofi-btn svg{width:18px;height:18px;flex:0 0 auto}
+@media (hover:hover){.rgi-kofi-btn:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}}
+.rgi-kofi-btn:focus-visible{border-color:var(--accent-line)}
+@media (max-width:720px){.rgi-kofi-btn{font-size:14px;padding:8px 15px}}
+/* ==== KOFI20261231 END ==== */
