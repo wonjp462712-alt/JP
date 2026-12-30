@@ -2175,3 +2175,25 @@ html[data-theme="light"] .us-cd.is-soon{color:var(--coral)}
 }
 /* ==== UPDATEHUB20261230 END ==== */
 
+
+/* ==== COUPANG20261230 START ==== */
+/* Coupang Partners gaming-gear block (KO pages only): disclosure at the top, 4-card responsive grid */
+.cp-section{border-top:1px solid var(--line)}
+.cp-section .cp-disclosure{margin:0 0 10px;padding:10px 13px;border:1px solid var(--accent-line);border-left:3px solid var(--accent);border-radius:var(--radius-sm);background:var(--accent-bg);color:var(--body);font-size:13.5px;font-weight:600;line-height:1.55;overflow-wrap:anywhere}
+html[data-theme="light"] .cp-section .cp-disclosure{color:#3f3f46}
+.cp-lede{margin:0 0 14px;color:var(--muted);font-size:14.5px;line-height:1.65;max-width:82ch}
+.cp-grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media (min-width:640px){.cp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1180px){.cp-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.cp-card{display:flex;flex-direction:column;gap:8px;min-width:0;padding:15px 16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);color:var(--text);text-decoration:none;box-shadow:var(--shadow-sm);transition:border-color .15s,background .15s}
+@media (hover:hover){.cp-card:hover{border-color:var(--accent-line);background:var(--surface-hover);color:var(--text)}}
+.cp-card:focus-visible{border-color:var(--accent-line)}
+.cp-tag{align-self:flex-start;display:inline-block;padding:2px 8px;border-radius:3px;border:1px solid var(--line-strong);background:var(--surface-2);color:var(--muted);font-family:var(--font-mono);font-size:11px;font-weight:700;letter-spacing:.01em;line-height:1.6;overflow-wrap:anywhere}
+.cp-name{display:block;font-family:var(--font-display);font-size:15.5px;font-weight:700;line-height:1.4;color:var(--text);letter-spacing:-.01em;overflow-wrap:anywhere}
+.cp-cta{display:block;margin-top:auto;padding-top:4px;color:var(--accent);font-size:13.5px;font-weight:700}
+.cp-note{margin:12px 0 0;font-size:12.5px;color:var(--muted);line-height:1.6;overflow-wrap:anywhere}
+@media (max-width:720px){
+  .cp-card{padding:13px 14px}
+  .cp-name{font-size:15px}
+}
+/* ==== COUPANG20261230 END ==== */
