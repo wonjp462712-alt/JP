@@ -1657,15 +1657,26 @@ html[data-theme="light"] .page-hero.has-art .hero-tools .btn.is-fav,html[data-th
 /* Copy-link toast (wraps on narrow phones) */
 .rgi-toast{max-width:min(92vw,420px);white-space:normal;text-align:center;line-height:1.4}
 
-/* Add to Home screen: compact banner + instructions sheet */
-.rgi-install{margin:6px 0 22px}
-.rgi-install-inner{display:flex;align-items:center;gap:12px;padding:10px 10px 10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:6px}
-.rgi-install-icon{width:36px;height:36px;border-radius:8px;flex:0 0 auto;display:block}
-.rgi-install-text{display:flex;flex-direction:column;min-width:0;flex:1 1 auto}
-.rgi-install-text strong{font-family:var(--font-display);font-size:14.5px;font-weight:700;line-height:1.35;color:var(--text)}
-.rgi-install-text span{font-size:12.5px;line-height:1.4;color:var(--muted)}
-.rgi-install-go{flex:0 0 auto}
-.rgi-install-close{appearance:none;-webkit-appearance:none;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:0;border-radius:4px;background:transparent;color:var(--muted);font-size:20px;line-height:1;cursor:pointer}
+/* Add to Home screen: compact masthead action button + instructions sheet */
+.rgi-install-btn{appearance:none;-webkit-appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:40px;margin:0;padding:0 16px 0 13px;border:1px solid rgba(245,158,11,.6);border-radius:999px;background:var(--surface-2);color:var(--accent-hover);font-family:var(--font-display);font-size:13.5px;font-weight:700;line-height:1.2;letter-spacing:-.005em;white-space:nowrap;cursor:pointer;box-shadow:none;transition:background .15s,border-color .15s,color .15s,transform .1s}
+.rgi-install-btn-ic{width:16px;height:16px;flex:0 0 auto;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.masthead-inner > .rgi-install-btn{margin:10px 0 0}
+@media (hover:hover){
+  .rgi-install-btn:hover{background:var(--accent-bg);border-color:var(--accent);color:#fcd34d}
+}
+.rgi-install-btn:active{transform:scale(.98);background:var(--accent-bg)}
+.rgi-install-btn:focus-visible{outline:3px solid rgba(245,158,11,.75);outline-offset:2px}
+html[data-theme="light"] .rgi-install-btn{background:#fffbeb;border-color:var(--accent);color:var(--accent)}
+@media (hover:hover){
+  html[data-theme="light"] .rgi-install-btn:hover{background:#ffedd5;border-color:var(--accent-hover);color:var(--accent-hover)}
+}
+html[data-theme="light"] .rgi-install-btn:active{background:#fde3bd;color:var(--accent-hover)}
+html[data-theme="light"] .rgi-install-btn:focus-visible{outline-color:rgba(180,83,9,.7)}
+@media (min-width:721px){
+  .masthead-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:28px;align-items:center}
+  .masthead-inner > .masthead-title,.masthead-inner > .masthead-lede,.masthead-inner > .masthead-meta{grid-column:1}
+  .masthead-inner > .rgi-install-btn{grid-column:2;grid-row:1 / span 3;align-self:center;justify-self:end;margin:0}
+}
 .rgi-install-modal{position:fixed;inset:0;z-index:90;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.58)}
 .rgi-install-sheet{position:relative;width:100%;max-width:460px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:12px 12px 0 0;padding:20px 18px 16px}
 .rgi-install-title{margin:0 36px 10px 0;font-size:20px;line-height:1.25;font-weight:700;color:var(--text)}
@@ -1674,17 +1685,15 @@ html[data-theme="light"] .page-hero.has-art .hero-tools .btn.is-fav,html[data-th
 .rgi-install-actions{display:flex;justify-content:flex-end;margin-top:6px}
 .rgi-sheet-close{position:absolute;top:10px;right:10px;appearance:none;-webkit-appearance:none;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:0;border-radius:4px;background:transparent;color:var(--muted);font-size:22px;line-height:1;cursor:pointer}
 @media (hover:hover){
-  .rgi-install-close:hover,.rgi-sheet-close:hover{color:var(--accent-hover);background:var(--surface-hover)}
+  .rgi-sheet-close:hover{color:var(--accent-hover);background:var(--surface-hover)}
 }
 @media (min-width:680px){
   .rgi-install-modal{align-items:center;padding:24px}
   .rgi-install-sheet{border-radius:8px}
 }
-@media (max-width:480px){
-  .rgi-install-inner{gap:10px}
-  .rgi-install-go{padding:0 12px}
-  .rgi-install-text strong{font-size:14px}
-  .rgi-install-text span{font-size:12px}
+@media (max-width:720px){
+  .masthead-inner > .rgi-install-btn{margin:8px 0 0;min-height:36px;padding:0 14px 0 11px;gap:6px;font-size:13px}
+  .masthead-inner > .rgi-install-btn .rgi-install-btn-ic{width:15px;height:15px}
 }
 /* ==== TOOLS20261229 END ==== */
 
@@ -2160,19 +2169,3 @@ html[data-theme="light"] .us-cd.is-soon{color:var(--coral)}
 }
 /* ==== UPDATEHUB20261230 END ==== */
 
-/* ==== A2HSTOP20261230 ==== */
-.rgi-install--top{margin:0 0 12px}
-.rgi-install--top .rgi-install-inner{display:flex;align-items:center;gap:8px;min-height:40px;padding:4px 4px 4px 12px;border-radius:999px}
-.rgi-install--top .rgi-install-icon{display:none}
-.rgi-install--top .rgi-install-text{flex-direction:row;align-items:center;flex:1 1 auto;min-width:0}
-.rgi-install--top .rgi-install-text strong{display:inline-flex;align-items:center;gap:6px;min-width:0;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.rgi-install--top .rgi-install-text strong::before{content:"📲";flex:0 0 auto;font-size:15px;line-height:1}
-.rgi-install--top .rgi-install-text span{display:none}
-.rgi-install--top .rgi-install-go{flex:0 0 auto;min-height:30px;padding:0 12px;border-radius:999px;font-size:12.5px;white-space:nowrap}
-.rgi-install--top .rgi-install-close{width:30px;height:30px;font-size:18px}
-@media (max-width:420px){
-  .rgi-install--top .rgi-install-inner{gap:6px;padding-left:11px}
-  .rgi-install--top .rgi-install-text strong{font-size:13px}
-  .rgi-install--top .rgi-install-go{padding:0 10px}
-}
-/* ==== A2HSTOP20261230 END ==== */

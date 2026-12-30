@@ -358,17 +358,8 @@
     document.body.classList.remove("modal-open");
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
-  function placeInstallTop(banner) {
-    var main = document.getElementById("main") || document.querySelector("main");
-    if (!main) return;
-    banner.classList.add("rgi-install--top");
-    if (banner.parentNode !== main || main.firstChild !== banner) {
-      main.insertBefore(banner, main.firstChild);
-    }
-  }
   function initInstall() {
     var banner = document.querySelector("[data-rgi-install]");
-    if (banner) placeInstallTop(banner);
     if (banner && !isStandalone()) banner.hidden = false;
     window.addEventListener("beforeinstallprompt", function (e) {
       if (e && e.preventDefault) e.preventDefault();
