@@ -1384,6 +1384,10 @@ html[data-theme="light"] .warn-box{border-color:rgba(185,28,28,.4)}
 .page-hero.art-squid-game-x,.hero.art-squid-game-x{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/squid-game-x-banner.jpg")}
 .page-hero.art-dont-get-kicked,.hero.art-dont-get-kicked{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/dont-get-kicked-banner.jpg")}
 /* ==== BATCH23 END ==== */
+/* ==== BATCH24 20261231: art heroes (108 games) ==== */
+.page-hero.art-meme-defense,.hero.art-meme-defense{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/meme-defense-banner.jpg")}
+.page-hero.art-one-armed-drivers,.hero.art-one-armed-drivers{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/one-armed-drivers-banner.jpg")}
+/* ==== BATCH24 END ==== */
 
 
 /* ==== LIGHT THEME ART FIX 20261229: keep hero art when data-theme="light" ==== */
@@ -1493,6 +1497,8 @@ html[data-theme="light"] .page-hero.art-superhero-sim,html[data-theme="light"] .
 html[data-theme="light"] .page-hero.art-truck-driver,html[data-theme="light"] .hero.art-truck-driver{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/truck-driver-banner.jpg")}
 html[data-theme="light"] .page-hero.art-squid-game-x,html[data-theme="light"] .hero.art-squid-game-x{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/squid-game-x-banner.jpg")}
 html[data-theme="light"] .page-hero.art-dont-get-kicked,html[data-theme="light"] .hero.art-dont-get-kicked{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/dont-get-kicked-banner.jpg")}
+html[data-theme="light"] .page-hero.art-meme-defense,html[data-theme="light"] .hero.art-meme-defense{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/meme-defense-banner.jpg")}
+html[data-theme="light"] .page-hero.art-one-armed-drivers,html[data-theme="light"] .hero.art-one-armed-drivers{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/one-armed-drivers-banner.jpg")}
 /* ==== LIGHT THEME ART FIX END ==== */
 
 /* ==== NAV20261229 START ==== */
