@@ -1,0 +1,49 @@
+# Roblox Game Info (로블록스 게임 정보)
+
+> Independent, unofficial fan guide to Roblox games — verified redeem codes, tier lists, beginner guides and strategy tips for 111 games, written in English and Korean (plus Spanish, Portuguese, Japanese, German, French, Polish and Traditional Chinese). Updated twice a day.
+
+Roblox Game Info (rblxgameinfo.com) is a free fan site for Roblox players aged 8–17. It is not affiliated with Roblox Corporation or any game developer, and it does not sell Robux, accounts, items or "code generators". Every code carries one of five status labels — Confirmed active, New · unverified, Disputed, Expired or Joke — and only Confirmed active codes are counted in the active-code totals.
+
+## Main hubs
+
+- [Home (English)](https://rblxgameinfo.com/): trending Roblox games, active codes, tier lists and guides
+- [홈 (한국어)](https://rblxgameinfo.com/ko/): 로블록스 게임 정보, 최신 코드, 티어표, 게임 공략
+- [All games (English)](https://rblxgameinfo.com/games/): every game guide and tier list, A–Z
+- [전체 게임 (한국어)](https://rblxgameinfo.com/ko/games/): 모든 게임 코드·티어표·공략 목록
+
+## Featured game guides
+
+- [Blox Fruits](https://rblxgameinfo.com/games/blox-fruits.html): codes, fruit tier list, builds, events FAQ
+- [Operation Z-Day: Zombies](https://rblxgameinfo.com/games/operation-z-day/index.html): codes, operator & weapon tier list, builds, beginner guide
+- [Type Soul](https://rblxgameinfo.com/games/type-soul.html): codes, tier list
+- [Basketball: Zero](https://rblxgameinfo.com/games/basketball-zero.html): codes, tier list
+- [Fruit Battlegrounds](https://rblxgameinfo.com/games/fruit-battlegrounds.html): codes, tier list
+
+## Guides & tools
+
+- [Gear guide (English)](https://rblxgameinfo.com/gear.html): Roblox gear and accessories guide
+- [장비 가이드 (한국어)](https://rblxgameinfo.com/ko/gear.html): 로블록스 장비·아이템 가이드
+
+## Site information
+
+- [About & editorial policy](https://rblxgameinfo.com/about.html): who we are and how codes are verified
+- [Privacy policy](https://rblxgameinfo.com/privacy.html): data, cookies and affiliate disclosures
+- [Contact](https://rblxgameinfo.com/contact.html): corrections, feedback and partnership inquiries
+
+## Official social profiles
+
+- [YouTube](https://www.youtube.com/@jpw6027): Roblox code and tier list shorts, twice a day
+- [TikTok](https://www.tiktok.com/@jp.w189): Roblox code shorts in English and Korean
+- [Instagram](https://www.instagram.com/rblxgameinfo/): Roblox Game Info updates
+- [X](https://x.com/JPW548483129231): Roblox Game Info updates
+
+## Verification policy
+
+- Codes and game data are refreshed twice a day against the official Roblox API (game details, descriptions and announcements).
+- A code is marked "Confirmed active" only when the developer's own game description or announcement lists it, or at least two independent sources agree and none marks it expired.
+- Unverified, disputed, expired and joke codes are listed separately and never counted in the active-code totals.
+- Sources and last-checked dates are shown on each game page; corrections can be sent through the contact page.
+
+## Sitemap
+
+- [sitemap.xml](https://rblxgameinfo.com/sitemap.xml): every English and localized page on rblxgameinfo.com (322 URLs)
