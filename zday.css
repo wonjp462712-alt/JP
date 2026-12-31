@@ -2224,3 +2224,14 @@ html[data-theme="light"] .cp-section .cp-disclosure{color:#3f3f46}
 .rgi-kofi-btn:focus-visible{border-color:var(--accent-line)}
 @media (max-width:720px){.rgi-kofi-btn{font-size:14px;padding:8px 15px}}
 /* ==== KOFI20261231 END ==== */
+
+/* ==== BLOXFRUITHUB20261231 START ==== */
+/* Blox Fruits hub: 4-tab sub navigation (Codes / Fruit Tier List / Best Builds / Events & FAQ) */
+.bf-hub-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0}
+.bf-hub-tab{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);font-family:var(--font-body);font-size:14px;font-weight:700;line-height:1.25;letter-spacing:-.005em;color:var(--text);text-decoration:none;box-shadow:none;transition:background .15s,border-color .15s,color .15s,transform .1s}
+@media (hover:hover){.bf-hub-tab:hover{background:var(--surface-hover);border-color:var(--accent-line);color:var(--accent-hover)}}
+.bf-hub-tab:active{transform:scale(.97)}
+.bf-hub-tab:focus-visible{border-color:var(--accent-line)}
+.bf-hub-tab[aria-current="page"]{background:var(--accent-bg);border-color:var(--accent-line);color:var(--accent-hover)}
+@media (max-width:720px){.bf-hub-tabs{gap:6px;margin-bottom:14px}.bf-hub-tab{flex:1 1 auto;justify-content:center;min-height:38px;padding:7px 10px;font-size:13.5px}}
+/* ==== BLOXFRUITHUB20261231 END ==== */
