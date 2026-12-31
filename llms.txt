@@ -1,6 +1,6 @@
 # Roblox Game Info (로블록스 게임 정보)
 
-> Independent, unofficial fan guide to Roblox games — verified redeem codes, tier lists, beginner guides and strategy tips for 111 games, written in English and Korean (plus Spanish, Portuguese, Japanese, German, French, Polish and Traditional Chinese). Updated twice a day.
+> Independent, unofficial fan guide to Roblox games — verified redeem codes, tier lists, beginner guides and strategy tips for 112 games, written in English and Korean (plus Spanish, Portuguese, Japanese, German, French, Polish and Traditional Chinese). Updated twice a day.
 
 Roblox Game Info (rblxgameinfo.com) is a free fan site for Roblox players aged 8–17. It is not affiliated with Roblox Corporation or any game developer, and it does not sell Robux, accounts, items or "code generators". Every code carries one of five status labels — Confirmed active, New · unverified, Disputed, Expired or Joke — and only Confirmed active codes are counted in the active-code totals.
 
@@ -18,6 +18,7 @@ Roblox Game Info (rblxgameinfo.com) is a free fan site for Roblox players aged 8
 - [Type Soul](https://rblxgameinfo.com/games/type-soul.html): codes, tier list
 - [Basketball: Zero](https://rblxgameinfo.com/games/basketball-zero.html): codes, tier list
 - [Fruit Battlegrounds](https://rblxgameinfo.com/games/fruit-battlegrounds.html): codes, tier list
+- [Soul Civilization](https://rblxgameinfo.com/games/soul-civilization.html): developer-announced codes, races & beginner guide
 
 ## Guides & tools
 
@@ -46,4 +47,4 @@ Roblox Game Info (rblxgameinfo.com) is a free fan site for Roblox players aged 8
 
 ## Sitemap
 
-- [sitemap.xml](https://rblxgameinfo.com/sitemap.xml): every English and localized page on rblxgameinfo.com (322 URLs)
+- [sitemap.xml](https://rblxgameinfo.com/sitemap.xml): every English and localized page on rblxgameinfo.com (324 URLs)
