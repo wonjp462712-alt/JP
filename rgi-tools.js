@@ -138,17 +138,38 @@
     if (/(^|\.)help\.roblox\.com$/.test(h) || h === "status.roblox.com") return "roblox_support";
     return "other";
   }
+  function outboundPartner(host) {
+    var h = String(host || "").toLowerCase();
+    if (/(^|\.)coupang\.com$/.test(h)) return "coupang";
+    if (h === "link.amazon" || h === "amzn.to" || /(^|\.)amazon\.com$/.test(h)) return "amazon";
+    if (/(^|\.)ko-fi\.com$/.test(h)) return "kofi";
+    return "other";
+  }
+  var PARTNER_EVENTS = {
+    coupang: "affiliate_click_coupang",
+    amazon: "affiliate_click_amazon",
+    kofi: "support_click_kofi"
+  };
   function trackOutbound(link) {
     var href = link && link.getAttribute ? link.getAttribute("href") || "" : "";
     if (!/^https?:\/\//i.test(href)) return;
     var host = outboundHost(href);
     var here = (window.location && window.location.hostname ? window.location.hostname : "").toLowerCase();
     if (!host || host === here || /(^|\.)rblxgameinfo\.com$/.test(host)) return;
+    var partner = outboundPartner(host);
+    var slug = gameSlugFor(link);
     trackEvent("outbound_link_click", {
       link_host: host,
       link_type: outboundType(host, href),
-      game_slug: gameSlugFor(link)
+      partner: partner,
+      game_slug: slug
     });
+    if (PARTNER_EVENTS[partner]) {
+      trackEvent(PARTNER_EVENTS[partner], {
+        link_host: host,
+        game_slug: slug
+      });
+    }
   }
 
   /* ---------- favorites toggle (game pages) ---------- */
