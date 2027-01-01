@@ -1396,6 +1396,10 @@ html[data-theme="light"] .warn-box{border-color:rgba(185,28,28,.4)}
 /* ==== BATCH26 20270101: art heroes (112 games) ==== */
 .page-hero.art-soul-civilization,.hero.art-soul-civilization{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/soul-civilization-banner.jpg")}
 /* ==== BATCH26 END ==== */
+/* ==== BATCH27 20270101: art heroes (114 games) ==== */
+.page-hero.art-slayers-2,.hero.art-slayers-2{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/slayers-2-banner.jpg")}
+.page-hero.art-shindo-life,.hero.art-shindo-life{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/shindo-life-banner.jpg")}
+/* ==== BATCH27 END ==== */
 
 
 /* ==== LIGHT THEME ART FIX 20261229: keep hero art when data-theme="light" ==== */
@@ -1511,6 +1515,8 @@ html[data-theme="light"] .page-hero.art-type-soul,html[data-theme="light"] .hero
 html[data-theme="light"] .page-hero.art-basketball-zero,html[data-theme="light"] .hero.art-basketball-zero{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/basketball-zero-banner.jpg")}
 html[data-theme="light"] .page-hero.art-fruit-battlegrounds,html[data-theme="light"] .hero.art-fruit-battlegrounds{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/fruit-battlegrounds-banner.jpg")}
 html[data-theme="light"] .page-hero.art-soul-civilization,html[data-theme="light"] .hero.art-soul-civilization{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/soul-civilization-banner.jpg")}
+html[data-theme="light"] .page-hero.art-slayers-2,html[data-theme="light"] .hero.art-slayers-2{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/slayers-2-banner.jpg")}
+html[data-theme="light"] .page-hero.art-shindo-life,html[data-theme="light"] .hero.art-shindo-life{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/shindo-life-banner.jpg")}
 /* ==== LIGHT THEME ART FIX END ==== */
 
 /* ==== NAV20261229 START ==== */
