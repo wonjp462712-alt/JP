@@ -1404,6 +1404,9 @@ html[data-theme="light"] .warn-box{border-color:rgba(185,28,28,.4)}
 .page-hero.art-anime-squadron,.hero.art-anime-squadron{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/anime-squadron-banner.jpg")}
 .page-hero.art-command-an-army,.hero.art-command-an-army{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/command-an-army-banner.jpg")}
 /* ==== BATCH28 END ==== */
+/* ==== BATCH29 20270102: art heroes (117 games) ==== */
+.page-hero.art-phonk-chess,.hero.art-phonk-chess{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/phonk-chess-banner.jpg")}
+/* ==== BATCH29 END ==== */
 
 
 /* ==== LIGHT THEME ART FIX 20261229: keep hero art when data-theme="light" ==== */
@@ -1523,6 +1526,7 @@ html[data-theme="light"] .page-hero.art-slayers-2,html[data-theme="light"] .hero
 html[data-theme="light"] .page-hero.art-shindo-life,html[data-theme="light"] .hero.art-shindo-life{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/shindo-life-banner.jpg")}
 html[data-theme="light"] .page-hero.art-anime-squadron,html[data-theme="light"] .hero.art-anime-squadron{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/anime-squadron-banner.jpg")}
 html[data-theme="light"] .page-hero.art-command-an-army,html[data-theme="light"] .hero.art-command-an-army{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/command-an-army-banner.jpg")}
+html[data-theme="light"] .page-hero.art-phonk-chess,html[data-theme="light"] .hero.art-phonk-chess{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/phonk-chess-banner.jpg")}
 /* ==== LIGHT THEME ART FIX END ==== */
 
 /* ==== NAV20261229 START ==== */
@@ -2265,3 +2269,23 @@ html[data-theme="light"] .cp-section .cp-disclosure{color:#3f3f46}
 .bf-hub-tab[aria-current="page"]{background:var(--accent-bg);border-color:var(--accent-line);color:var(--accent-hover)}
 @media (max-width:720px){.bf-hub-tabs{gap:6px;margin-bottom:14px}.bf-hub-tab{flex:1 1 auto;justify-content:center;min-height:38px;padding:7px 10px;font-size:13.5px}}
 /* ==== BLOXFRUITHUB20261231 END ==== */
+/* ==== NEWYEAR2027BANNER 20270102: home new-year code callout ==== */
+.ny-banner{margin:14px 0 0;padding:14px 16px;border:1px solid var(--accent-line);border-radius:var(--radius);background:var(--accent-bg)}
+.ny-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-bottom:10px}
+.ny-kicker{font-family:var(--font-mono);font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.ny-title{margin:0;font-size:15.5px;line-height:1.35;color:var(--text)}
+.ny-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ny-card{display:flex;flex-direction:column;gap:3px;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--surface);color:var(--body);text-decoration:none;transition:border-color .15s,background .15s}
+@media (hover:hover){.ny-card:hover{border-color:var(--accent-line);background:var(--surface-hover)}}
+.ny-game{font-size:12px;font-weight:700;color:var(--muted)}
+.ny-code{font-family:var(--font-mono);font-size:16px;font-weight:700;letter-spacing:.02em;color:var(--accent);overflow-wrap:anywhere}
+.ny-meta{font-size:12.5px;line-height:1.5;color:var(--muted);overflow-wrap:anywhere}
+.ny-go{font-size:12.5px;font-weight:700;color:var(--accent);margin-top:2px}
+@media (max-width:640px){.ny-grid{grid-template-columns:minmax(0,1fr)}.ny-banner{padding:12px}.ny-title{font-size:14.5px}}
+/* ==== NEWYEAR2027BANNER END ==== */
+/* ==== SOCIALFOOTER 20270102: visible official channel links ==== */
+.rgi-social{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:10px 0 4px;font-size:12.5px;line-height:1.5}
+.rgi-social-label{font-weight:700;color:var(--muted);margin-right:2px}
+.rgi-social a{display:inline-flex;align-items:center;max-width:100%;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);text-decoration:none;font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+@media (hover:hover){.rgi-social a:hover{color:var(--accent);border-color:var(--accent-line)}}
+/* ==== SOCIALFOOTER END ==== */
