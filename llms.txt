@@ -1,6 +1,6 @@
 # Roblox Game Info (로블록스 게임 정보)
 
-> Independent, unofficial fan guide to Roblox games — verified redeem codes, tier lists, beginner guides and strategy tips for 114 games, written in English and Korean (plus Spanish, Portuguese, Japanese, German, French, Polish and Traditional Chinese). Updated twice a day.
+> Independent, unofficial fan guide to Roblox games — verified redeem codes, tier lists, beginner guides and strategy tips for 116 games, written in English and Korean (plus Spanish, Portuguese, Japanese, German, French, Polish and Traditional Chinese). Updated twice a day.
 
 Roblox Game Info (rblxgameinfo.com) is a free fan site for Roblox players aged 8–17. It is not affiliated with Roblox Corporation or any game developer, and it does not sell Robux, accounts, items or "code generators". Every code carries one of five status labels — Confirmed active, New · unverified, Disputed, Expired or Joke — and only Confirmed active codes are counted in the active-code totals.
 
@@ -21,6 +21,8 @@ Roblox Game Info (rblxgameinfo.com) is a free fan site for Roblox players aged 8
 - [Soul Civilization](https://rblxgameinfo.com/games/soul-civilization.html): developer-confirmed codes with rewards, redeem steps, races & beginner guide
 - [Slayers 2](https://rblxgameinfo.com/games/slayers-2.html): codes, tier list (clans, Breathing Styles, Demon Arts, weapons)
 - [Shindo Life](https://rblxgameinfo.com/games/shindo-life.html): codes, tier list (bloodlines, elements, sub-abilities, tailed spirits)
+- [Anime Squadron](https://rblxgameinfo.com/games/anime-squadron.html): codes, unit, trait &amp; team tier list (UPD 5)
+- [Command An Army](https://rblxgameinfo.com/games/command-an-army.html): codes, unit, gate &amp; upgrade tier list
 
 ## Guides & tools
 
@@ -49,4 +51,4 @@ Roblox Game Info (rblxgameinfo.com) is a free fan site for Roblox players aged 8
 
 ## Sitemap
 
-- [sitemap.xml](https://rblxgameinfo.com/sitemap.xml): every English and localized page on rblxgameinfo.com (332 URLs)
+- [sitemap.xml](https://rblxgameinfo.com/sitemap.xml): every English and localized page on rblxgameinfo.com (340 URLs)
