@@ -1,6 +1,6 @@
 # Roblox Game Info (로블록스 게임 정보)
 
-> Independent, unofficial fan guide to Roblox games — verified redeem codes, tier lists, beginner guides and strategy tips for 117 games, written in English and Korean (plus Spanish, Portuguese, Japanese, German, French, Polish and Traditional Chinese). Updated twice a day.
+> Independent, unofficial fan guide to Roblox games — verified redeem codes, tier lists, beginner guides and strategy tips for 119 games, written in English and Korean (plus Spanish, Portuguese, Japanese, German, French, Polish and Traditional Chinese). Updated twice a day.
 
 Roblox Game Info (rblxgameinfo.com) is a free fan site for Roblox players of all ages. It is not affiliated with Roblox Corporation or any game developer, and it does not sell Robux, accounts, items or "code generators". Every code carries one of five status labels — Confirmed active, New · unverified, Disputed, Expired or Joke — and only Confirmed active codes are counted in the active-code totals.
 
@@ -23,6 +23,8 @@ Roblox Game Info (rblxgameinfo.com) is a free fan site for Roblox players of all
 - [Shindo Life](https://rblxgameinfo.com/games/shindo-life.html): codes, tier list (bloodlines, elements, sub-abilities, tailed spirits)
 - [Anime Squadron](https://rblxgameinfo.com/games/anime-squadron.html): codes, unit, trait &amp; team tier list (UPD 5)
 - [Command An Army](https://rblxgameinfo.com/games/command-an-army.html): codes, unit, gate &amp; upgrade tier list
+- [The Forge](https://rblxgameinfo.com/games/the-forge.html): codes, race, weapon &amp; ore tier list (1.12 Frostforge), official Discord and wiki
+- [Ninja Time](https://rblxgameinfo.com/games/ninja-time.html): codes, clan, element &amp; family tier list, official Discord, Trello and wiki
 - [Phonk Chess](https://rblxgameinfo.com/games/phonk-chess.html): no codes yet (no code box), Quick Play, Phonk Edits and a beginner chess guide
 
 ## Guides & tools
@@ -52,4 +54,4 @@ Roblox Game Info (rblxgameinfo.com) is a free fan site for Roblox players of all
 
 ## Sitemap
 
-- [sitemap.xml](https://rblxgameinfo.com/sitemap.xml): every English and localized page on rblxgameinfo.com (342 URLs)
+- [sitemap.xml](https://rblxgameinfo.com/sitemap.xml): every English and localized page on rblxgameinfo.com (350 URLs)

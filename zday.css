@@ -1407,6 +1407,10 @@ html[data-theme="light"] .warn-box{border-color:rgba(185,28,28,.4)}
 /* ==== BATCH29 20270102: art heroes (117 games) ==== */
 .page-hero.art-phonk-chess,.hero.art-phonk-chess{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/phonk-chess-banner.jpg")}
 /* ==== BATCH29 END ==== */
+/* ==== BATCH30 20270102: art heroes (119 games) ==== */
+.page-hero.art-the-forge,.hero.art-the-forge{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/the-forge-banner.jpg")}
+.page-hero.art-ninja-time,.hero.art-ninja-time{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/ninja-time-banner.jpg")}
+/* ==== BATCH30 END ==== */
 
 
 /* ==== LIGHT THEME ART FIX 20261229: keep hero art when data-theme="light" ==== */
@@ -1527,6 +1531,8 @@ html[data-theme="light"] .page-hero.art-shindo-life,html[data-theme="light"] .he
 html[data-theme="light"] .page-hero.art-anime-squadron,html[data-theme="light"] .hero.art-anime-squadron{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/anime-squadron-banner.jpg")}
 html[data-theme="light"] .page-hero.art-command-an-army,html[data-theme="light"] .hero.art-command-an-army{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/command-an-army-banner.jpg")}
 html[data-theme="light"] .page-hero.art-phonk-chess,html[data-theme="light"] .hero.art-phonk-chess{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/phonk-chess-banner.jpg")}
+html[data-theme="light"] .page-hero.art-the-forge,html[data-theme="light"] .hero.art-the-forge{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/the-forge-banner.jpg")}
+html[data-theme="light"] .page-hero.art-ninja-time,html[data-theme="light"] .hero.art-ninja-time{background-image:linear-gradient(90deg,rgba(17,17,19,.97) 0%,rgba(17,17,19,.94) 30%,rgba(17,17,19,.78) 58%,rgba(17,17,19,.5) 100%),linear-gradient(180deg,rgba(17,17,19,.35) 0%,rgba(17,17,19,.88) 100%),url("assets/ninja-time-banner.jpg")}
 /* ==== LIGHT THEME ART FIX END ==== */
 
 /* ==== NAV20261229 START ==== */
